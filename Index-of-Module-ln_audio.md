@@ -8,6 +8,6 @@ This is the module description
 
 | Function | Short Description |
 |:--------:|-------------------|
-| [(audiofile-load name)](Function-29.md) | _placeholder, please help expand!_ |
-| [(audiofile-play id)](Function-30.md) | _placeholder, please help expand!_ |
-| [(audiofile-forceplay id)](Function-31.md) | _placeholder, please help expand!_ |
+| [(audiofile-load name)](Function-29) | _placeholder, please help expand!_ |
+| [(audiofile-play id)](Function-30) | _placeholder, please help expand!_ |
+| [(audiofile-forceplay id)](Function-31) | _placeholder, please help expand!_ |

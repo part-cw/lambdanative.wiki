@@ -8,6 +8,6 @@ This is the module description
 
 | Function | Short Description |
 |:--------:|-------------------|
-| [(settings-init defaults)](Function-432.md) | _placeholder, please help expand!_ |
-| [(settings-set! key value)](Function-433.md) | _placeholder, please help expand!_ |
-| [(settings-ref key . fback)](Function-434.md) | _placeholder, please help expand!_ |
+| [(settings-init defaults)](Function-432) | _placeholder, please help expand!_ |
+| [(settings-set! key value)](Function-433) | _placeholder, please help expand!_ |
+| [(settings-ref key . fback)](Function-434) | _placeholder, please help expand!_ |

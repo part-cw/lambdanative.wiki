@@ -8,9 +8,9 @@ This is the module description
 
 | Function | Short Description |
 |:--------:|-------------------|
-| [(serial-try devname baudrate databits parity stopbits testproc)](Function-426.md) | _placeholder, please help expand!_ |
-| [(serial-tryfile filepath)](Function-427.md) | _placeholder, please help expand!_ |
-| [(serial-autodetect devname testproc)](Function-428.md) | _placeholder, please help expand!_ |
-| [(serial-cache-setup dev char1 char2)](Function-429.md) | _placeholder, please help expand!_ |
-| [(serial-cache-clear dev)](Function-430.md) | _placeholder, please help expand!_ |
-| [(serial-cache-read dev . hook)](Function-431.md) | _placeholder, please help expand!_ |
+| [(serial-try devname baudrate databits parity stopbits testproc)](Function-426) | _placeholder, please help expand!_ |
+| [(serial-tryfile filepath)](Function-427) | _placeholder, please help expand!_ |
+| [(serial-autodetect devname testproc)](Function-428) | _placeholder, please help expand!_ |
+| [(serial-cache-setup dev char1 char2)](Function-429) | _placeholder, please help expand!_ |
+| [(serial-cache-clear dev)](Function-430) | _placeholder, please help expand!_ |
+| [(serial-cache-read dev . hook)](Function-431) | _placeholder, please help expand!_ |

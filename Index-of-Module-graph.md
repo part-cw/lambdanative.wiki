@@ -8,8 +8,8 @@ This is the module description
 
 | Function | Short Description |
 |:--------:|-------------------|
-| [(graph-reset t)](Function-18.md) | _placeholder, please help expand!_ |
-| [(graph-clear t)](Function-19.md) | _placeholder, please help expand!_ |
-| [(graph-new w h . xtra)](Function-20.md) | _placeholder, please help expand!_ |
-| [(graph? g)](Function-21.md) | _placeholder, please help expand!_ |
-| [(graph-output g type . xtra)](Function-22.md) | _placeholder, please help expand!_ |
+| [(graph-reset t)](Function-18) | _placeholder, please help expand!_ |
+| [(graph-clear t)](Function-19) | _placeholder, please help expand!_ |
+| [(graph-new w h . xtra)](Function-20) | _placeholder, please help expand!_ |
+| [(graph? g)](Function-21) | _placeholder, please help expand!_ |
+| [(graph-output g type . xtra)](Function-22) | _placeholder, please help expand!_ |

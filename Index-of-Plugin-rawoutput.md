@@ -8,8 +8,8 @@ This is the plugin description
 
 | Function  | Short Description |
 |:----------:|------------------|
-| [(rawoutput-init store instance)](Function-441.md) | _placeholder, please help expand!_ |
-| [(rawoutput-caseinit store instance)](Function-442.md) | _placeholder, please help expand!_ |
-| [(rawoutput-run store instance)](Function-443.md) | _placeholder, please help expand!_ |
-| [(rawoutput-caseend store instance)](Function-444.md) | _placeholder, please help expand!_ |
-| [(rawoutput-end store instance)](Function-445.md) | _placeholder, please help expand!_ |
+| [(rawoutput-init store instance)](Function-441) | _placeholder, please help expand!_ |
+| [(rawoutput-caseinit store instance)](Function-442) | _placeholder, please help expand!_ |
+| [(rawoutput-run store instance)](Function-443) | _placeholder, please help expand!_ |
+| [(rawoutput-caseend store instance)](Function-444) | _placeholder, please help expand!_ |
+| [(rawoutput-end store instance)](Function-445) | _placeholder, please help expand!_ |

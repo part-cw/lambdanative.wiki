@@ -8,8 +8,8 @@ This is the plugin description
 
 | Function  | Short Description |
 |:----------:|------------------|
-| [(waveoutput-init store instance)](Function-451.md) | _placeholder, please help expand!_ |
-| [(waveoutput-caseinit store instance)](Function-452.md) | _placeholder, please help expand!_ |
-| [(waveoutput-run store instance)](Function-453.md) | _placeholder, please help expand!_ |
-| [(waveoutput-caseend store instance)](Function-454.md) | _placeholder, please help expand!_ |
-| [(waveoutput-end store instance)](Function-455.md) | _placeholder, please help expand!_ |
+| [(waveoutput-init store instance)](Function-451) | _placeholder, please help expand!_ |
+| [(waveoutput-caseinit store instance)](Function-452) | _placeholder, please help expand!_ |
+| [(waveoutput-run store instance)](Function-453) | _placeholder, please help expand!_ |
+| [(waveoutput-caseend store instance)](Function-454) | _placeholder, please help expand!_ |
+| [(waveoutput-end store instance)](Function-455) | _placeholder, please help expand!_ |

@@ -8,8 +8,8 @@ This is the module description
 
 | Function | Short Description |
 |:--------:|-------------------|
-| [(event-push t x y)](Function-13.md) | _placeholder, please help expand!_ |
-| [(event-pop)](Function-14.md) | _placeholder, please help expand!_ |
-| [(make-window w h)](Function-15.md) | _placeholder, please help expand!_ |
-| [(main p1 p2 p3 . px)](Function-16.md) | _placeholder, please help expand!_ |
-| [(terminate)](Function-17.md) | _placeholder, please help expand!_ |
+| [(event-push t x y)](Function-13) | _placeholder, please help expand!_ |
+| [(event-pop)](Function-14) | _placeholder, please help expand!_ |
+| [(make-window w h)](Function-15) | _placeholder, please help expand!_ |
+| [(main p1 p2 p3 . px)](Function-16) | _placeholder, please help expand!_ |
+| [(terminate)](Function-17) | _placeholder, please help expand!_ |

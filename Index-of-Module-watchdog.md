@@ -8,4 +8,4 @@ This is the module description
 
 | Function | Short Description |
 |:--------:|-------------------|
-| [(watchdog . thunk)](Function-435.md) | _placeholder, please help expand!_ |
+| [(watchdog . thunk)](Function-435) | _placeholder, please help expand!_ |

@@ -8,5 +8,5 @@ This is the module description
 
 | Function | Short Description |
 |:--------:|-------------------|
-| [(csv-read file)](Function-11.md) | _placeholder, please help expand!_ |
-| [(csv-write file output)](Function-12.md) | _placeholder, please help expand!_ |
+| [(csv-read file)](Function-11) | _placeholder, please help expand!_ |
+| [(csv-write file output)](Function-12) | _placeholder, please help expand!_ |

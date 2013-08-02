@@ -8,9 +8,9 @@ This is the module description
 
 | Function | Short Description |
 |:--------:|-------------------|
-| [(httpsclient-open host . port)](Function-23.md) | _placeholder, please help expand!_ |
-| [(httpsclient-key-open host certchain key password . port)](Function-24.md) | _placeholder, please help expand!_ |
-| [(httpsclient-send buf)](Function-25.md) | _placeholder, please help expand!_ |
-| [(httpsclient-recv buf)](Function-26.md) | _placeholder, please help expand!_ |
-| [(httpsclient-recv-reentrant buf)](Function-27.md) | _placeholder, please help expand!_ |
-| [(httpsclient-test host file)](Function-28.md) | _placeholder, please help expand!_ |
+| [(httpsclient-open host . port)](Function-23) | _placeholder, please help expand!_ |
+| [(httpsclient-key-open host certchain key password . port)](Function-24) | _placeholder, please help expand!_ |
+| [(httpsclient-send buf)](Function-25) | _placeholder, please help expand!_ |
+| [(httpsclient-recv buf)](Function-26) | _placeholder, please help expand!_ |
+| [(httpsclient-recv-reentrant buf)](Function-27) | _placeholder, please help expand!_ |
+| [(httpsclient-test host file)](Function-28) | _placeholder, please help expand!_ |
