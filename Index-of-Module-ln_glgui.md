@@ -11,7 +11,7 @@ This is the module description
 | [(glgui-battery g x y w h v)](Function-289) | Adds a battery icon to the screen |
 | [(gui-battery g . args)](Function-290) | _placeholder, please help expand!_ |
 | [(gui-box g . args)](Function-291) | _placeholder, please help expand!_ |
-| [(glgui-box g x y w h c)](Function-292) | _placeholder, please help expand!_ |
+| [(glgui-box g x y w h c)](Function-292) | Plots a filled rectangle in color c |
 | [(glgui-box-dragable g x y w h color cb)](Function-293) | _placeholder, please help expand!_ |
 | [(glgui-button-arrow g x y w h l img callback)](Function-294) | _placeholder, please help expand!_ |
 | [(glgui-button-arrow-string g x y w h l str fnt callback)](Function-295) | _placeholder, please help expand!_ |
