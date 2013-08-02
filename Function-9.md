@@ -1,14 +1,10 @@
 # [(system-buildepoch)](../blob/master/modules/config/config.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
-
-|Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+Returns the compile time unix timestamp (epoch).
 
 ### Example
 
-This is the example
-
+```
+> (system-buildepoch)
+1375481957
+```
