@@ -1,14 +1,7 @@
 # [(glgui-height-get)](../blob/master/modules/ln_glgui/glgui.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
-
-|Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+glgui-height-get returns the GUI width
 
 ### Example
+Example 1: Find the y-coordinate half way up the screen
 
-This is the example
-
+    (/ (glgui-height-get) 2.)
