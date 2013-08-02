@@ -1,14 +1,7 @@
 # [(glgui-width-get)](../blob/master/modules/ln_glgui/glgui.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
-
-|Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+glgui-width-get returns the GUI width
 
 ### Example
+Example 1: Find the x-coordinate one quarter across the screen
 
-This is the example
-
+    (/ (glgui-width-get) 4.)
