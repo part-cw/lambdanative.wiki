@@ -9,3 +9,7 @@ make-glgui creates GUI object to add widgets
 Example1: The most common way a gui is made in LambdaNative apps
 
     (set! gui (make-glgui))
+
+Example 2: Make a gui where the reference coordinates start at global x=60 and y=20;
+
+    (set! gui (make-glgui 60 40))
