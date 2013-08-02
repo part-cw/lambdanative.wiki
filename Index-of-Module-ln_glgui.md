@@ -25,8 +25,8 @@ This is the module description
 | [(glgui-resume)](Function-303) | _placeholder, please help expand!_ |
 | [(glgui-modal-set! v)](Function-304) | _placeholder, please help expand!_ |
 | [(glgui-orientation-set! o)](Function-305) | _placeholder, please help expand!_ |
-| [(glgui-width-get)](Function-306) | _placeholder, please help expand!_ |
-| [(glgui-height-get)](Function-307) | _placeholder, please help expand!_ |
+| [(glgui-width-get)](Function-306) | Get GUI width |
+| [(glgui-height-get)](Function-307) | Get GUI height |
 | [(glgui-renderloop g1 . gx)](Function-308) | _placeholder, please help expand!_ |
 | [(glgui-render g1 . gx)](Function-309) | _placeholder, please help expand!_ |
 | [(glgui-inputloop t x0 y0 . gs)](Function-310) | _placeholder, please help expand!_ |
