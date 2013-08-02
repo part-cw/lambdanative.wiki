@@ -7,7 +7,7 @@ This is the module description
 ### Functions in this module:
 
 | Function | Short Description |
-|:--------:|-------------------|
+|----------|-------------------|
 | [(glgui-battery g x y w h v)](Function-289) | _placeholder, please help expand!_ |
 | [(gui-battery g . args)](Function-290) | _placeholder, please help expand!_ |
 | [(gui-box g . args)](Function-291) | _placeholder, please help expand!_ |
