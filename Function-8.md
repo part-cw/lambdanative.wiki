@@ -1,14 +1,11 @@
 # [(system-buildhash)](../blob/master/modules/config/config.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
-
-|Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+Returns the compile time git hash for all frameworks (main and shadowed) separated by commas.
 
 ### Example
 
-This is the example
+```
+> (system-buildhash)
+"lambdanative: 191b4b7, sattelite: 823af39"
+```
 
