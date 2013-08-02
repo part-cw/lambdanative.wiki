@@ -9,10 +9,9 @@ Returns the first command line argument on Linux, Windows and Mac OS X, `#f` if 
 DemoConsole
 > (system-cmdarg)
 "arg1"
-> ,q
+
 ../DemoConsole.app/DemoConsole
 DemoConsole
 > (system-cmdarg)
 #f
-> ,q
 ```
