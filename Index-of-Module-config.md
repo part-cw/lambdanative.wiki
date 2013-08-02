@@ -8,7 +8,7 @@ This is the module description
 
 | Function | Short Description |
 |:--------:|-------------------|
-| [(system-pathseparator)](Function-1) | _placeholder, please help expand!_ |
+| [(system-pathseparator)](Function-1) | Returns the platform path separator |
 | [(system-directory)](Function-2) | _placeholder, please help expand!_ |
 | [(system-appdirectory)](Function-3) | _placeholder, please help expand!_ |
 | [(system-platform)](Function-4) | _placeholder, please help expand!_ |
