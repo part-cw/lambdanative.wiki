@@ -1,14 +1,11 @@
 # [(system-appdirectory)](../blob/master/modules/config/config.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
-
-|Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
-
+Returns the application directory (as opposed to the iTunes accessible document directory) on iOS devices, `#f` otherwise.
+ 
 ### Example
 
-This is the example
+```
+> (system-appdirectory)
+#f
+```
 
