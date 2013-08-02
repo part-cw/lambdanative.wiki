@@ -1,14 +1,10 @@
 # [(system-directory)](../blob/master/modules/config/config.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
-
-|Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+Returns the app system directory. The location of this varies from platform to platform. On Android it is `/sdcard/<appname>`, on iOS it is the iTunes accessible application document directory. On platforms that does not have special requirements it defaults to the directory from which the app was started. 
 
 ### Example
 
-This is the example
-
+```
+> (system-directory)
+"/Users/jdoe/myapplications/DemoConsole.app"
+```
