@@ -62,7 +62,7 @@ This is the module description
 | [(make-glgui . offset)](Function-340) | Creates GUI object to add widgets |
 | [(glgui-widget-add g . args)](Function-341) | _placeholder, please help expand!_ |
 | [(glgui-widget-delete g w)](Function-342) | _placeholder, please help expand!_ |
-| [(glgui-widget-get g w id)](Function-343) | _placeholder, please help expand!_ |
+| [(glgui-widget-get g w id)](Function-343) | Extract parameters from a widget |
 | [(glgui-widget-get-dyn g w id)](Function-344) | _placeholder, please help expand!_ |
 | [(glgui-widget-set! g w id val)](Function-345) | Sets a parameter of a widget |
 | [(glgui-widget-setglobal! g id val)](Function-346) | _placeholder, please help expand!_ |
