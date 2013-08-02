@@ -1,14 +1,11 @@
 # [(system-platform)](../blob/master/modules/config/config.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
-
-|Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+Return a string identifying the current platform, either "macosx", "linux", "openbsd", "win32", "android" or "ios".
 
 ### Example
 
-This is the example
+```
+> (system-platform)
+"macosx"
+```
 
