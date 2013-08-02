@@ -1,14 +1,11 @@
 # [(system-pathseparator)](../blob/master/modules/config/config.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
-
-|Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+Returns the path separator ("/" or "\") for the current platform.
 
 ### Example
 
-This is the example
+```
+> (system-pathseparator)
+"/"
+```
 
