@@ -1,10 +1,11 @@
 # Module: [accelerometer](../blob/master/modules/accelerometer)
 
-_this is a placeholder, please help expand it!_
-
-This is the module description
+Access acceleration sensor readings on Android and iOS devices.
 
 ### Functions in this module:
 
 | Function | Short Description |
 |:--------:|-------------------|
+|accel-x| Returns X acceleration value|
+|accel-y| Returns Y acceleration value |
+|accel-z| Returns Z acceleration value |
