@@ -64,6 +64,6 @@ This is the module description
 | [(glgui-widget-delete g w)](Function-342) | _placeholder, please help expand!_ |
 | [(glgui-widget-get g w id)](Function-343) | _placeholder, please help expand!_ |
 | [(glgui-widget-get-dyn g w id)](Function-344) | _placeholder, please help expand!_ |
-| [(glgui-widget-set! g w id val)](Function-345) | _placeholder, please help expand!_ |
+| [(glgui-widget-set! g w id val)](Function-345) | Sets a parameter of a widget |
 | [(glgui-widget-setglobal! g id val)](Function-346) | _placeholder, please help expand!_ |
 | [(gui-widget-set! w . args)](Function-347) | _placeholder, please help expand!_ |
