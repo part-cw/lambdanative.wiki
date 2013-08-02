@@ -1,7 +1,7 @@
 
 *Modules*
 
-+ [accelerometer](Index-of-Module-accelerometer)
++ [accelerometer](wiki/Index-of-Module-accelerometer)
 + [config](Index-of-Module-config.md)
 + [csv](Index-of-Module-csv.md)
 + [eventloop](Index-of-Module-eventloop.md)
