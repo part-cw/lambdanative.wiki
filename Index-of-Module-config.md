@@ -14,5 +14,5 @@ The config module provides information about the application version, name, dire
 | [(system-appversion)](Function-6) | Returns application version string |
 | [(system-cmdarg)](Function-7) | _placeholder, please help expand!_ |
 | [(system-buildhash)](Function-8) | Returns the compile time git hash of all frameworks |
-| [(system-buildepoch)](Function-9) | _placeholder, please help expand!_ |
+| [(system-buildepoch)](Function-9) | Returns the compile time unix timestamp |
 | [(system-builddate)](Function-10) | _placeholder, please help expand!_ |
