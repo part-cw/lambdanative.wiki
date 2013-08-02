@@ -1,6 +1,7 @@
 ## Documentation Status
 
 Welcome to the LambdaNative Wiki!
+
 Please bear with us as we complete the LambdaNative 450+ API wiki entries!
 
 | Date | Status |
