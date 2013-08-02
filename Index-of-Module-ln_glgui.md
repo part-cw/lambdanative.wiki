@@ -59,7 +59,7 @@ This is the module description
 | [(glgui-verticalvaluelabel g x y img fnt color)](Function-337) | _placeholder, please help expand!_ |
 | [(glgui-get g id . fb)](Function-338) | _placeholder, please help expand!_ |
 | [(glgui-set! g id val)](Function-339) | _placeholder, please help expand!_ |
-| [(make-glgui . offset)](Function-340) | _placeholder, please help expand!_ |
+| [(make-glgui . offset)](Function-340) | Creates GUI object to add widgets |
 | [(glgui-widget-add g . args)](Function-341) | _placeholder, please help expand!_ |
 | [(glgui-widget-delete g w)](Function-342) | _placeholder, please help expand!_ |
 | [(glgui-widget-get g w id)](Function-343) | _placeholder, please help expand!_ |
