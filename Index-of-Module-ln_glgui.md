@@ -8,7 +8,7 @@ This is the module description
 
 | Function | Short Description |
 |----------|-------------------|
-| [(glgui-battery g x y w h v)](Function-289) | _placeholder, please help expand!_ |
+| [(glgui-battery g x y w h v)](Function-289) | Adds a battery icon to the screen |
 | [(gui-battery g . args)](Function-290) | _placeholder, please help expand!_ |
 | [(gui-box g . args)](Function-291) | _placeholder, please help expand!_ |
 | [(glgui-box g x y w h c)](Function-292) | _placeholder, please help expand!_ |
