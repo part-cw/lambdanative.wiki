@@ -2,7 +2,7 @@
 *Modules*
 
 + [accelerometer](wiki/Index-of-Module-accelerometer)
-+ [config](wiki/Index-of-Module-config)
++ [config](Index-of-Module-config)
 + [csv](wiki/Index-of-Module-csv)
 + [eventloop](wiki/Index-of-Module-eventloop)
 + [gps](wiki/Index-of-Module-gps)
