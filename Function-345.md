@@ -11,6 +11,7 @@ glgui-widget-set! sets a parameter of a widget
 
 ### Example
 Example from HelloWorld. Toggle the widget color of widget1 between white and red
+
     (define (button-callback g w t x y)
       (glgui-widget-set! g w 'color (if (= (glgui-widget-get g w 'color) White) Red White)))
     (set! gui (make-glgui))
