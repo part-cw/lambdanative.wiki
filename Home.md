@@ -1,7 +1,6 @@
-Welcome to the LambdaNative Wiki!
-
 ## Documentation Status
 
+Welcome to the LambdaNative Wiki!
 Please bear with us as we complete the LambdaNative 450+ API wiki entries!
 
 | Date | Status |
@@ -120,4 +119,3 @@ Documentation is vitally important for the success of
 LambdaNative. Please help contribute corrections and
 missing information about API calls. It is 
 much appreciated!
-
