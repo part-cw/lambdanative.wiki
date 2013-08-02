@@ -6,6 +6,6 @@ Returns the compile time git hash for all frameworks (main and shadowed) separat
 
 ```
 > (system-buildhash)
-"lambdanative: 191b4b7, sattelite: 823af39"
+"lambdanative: 191b4b7, satellite: 823af39"
 ```
 
