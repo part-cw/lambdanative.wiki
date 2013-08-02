@@ -1,14 +1,10 @@
 # [(system-appname)](../blob/master/modules/config/config.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
-
-|Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+Returns application name as a string. This is identical to the corresponding directory name in the `apps` directory of the framework.
 
 ### Example
 
-This is the example
-
+```
+> (system-appname)
+"DemoConsole"
+```
