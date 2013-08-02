@@ -1,8 +1,6 @@
 # Module: [config](../blob/master/modules/config)
 
-_this is a placeholder, please help expand it!_
-
-This is the module description
+The config module provides information about the application version, name, directory and other configuration related details.
 
 ### Functions in this module:
 
