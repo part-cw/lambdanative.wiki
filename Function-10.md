@@ -1,14 +1,10 @@
 # [(system-builddate)](../blob/master/modules/config/config.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
-
-|Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+Returns the compile time date as a string "YYYY-MM-DD" format.
 
 ### Example
 
-This is the example
-
+```
+> (system-builddate) 
+"2013-08-02"
+```
