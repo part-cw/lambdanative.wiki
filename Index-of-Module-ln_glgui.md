@@ -34,10 +34,10 @@ This is the module description
 | [(glgui-image g x y w h image color . bgcolor)](Function-312) | _placeholder, please help expand!_ |
 | [(gui-image g . args)](Function-313) | _placeholder, please help expand!_ |
 | [(glgui-keypad g x y w h fnt . keypad)](Function-314) | _placeholder, please help expand!_ |
-| [(glgui-label g x y w h label fnt color . bgcolor)](Function-315) | _placeholder, please help expand!_ |
+| [(glgui-label g x y w h label fnt color . bgcolor)](Function-315) | Create a label widget from a string |
 | [(gui-label g . args)](Function-316) | _placeholder, please help expand!_ |
-| [(glgui-inputlabel g x y w h label fnt color . bgcolor)](Function-317) | _placeholder, please help expand!_ |
-| [(glgui-label-wrapped g x y w h label fnt color . bgcolor)](Function-318) | _placeholder, please help expand!_ |
+| [(glgui-inputlabel g x y w h label fnt color . bgcolor)](Function-317) | Create a label widget from a string, which takes focus on being clicked, thus makes it changeable |
+| [(glgui-label-wrapped g x y w h label fnt color . bgcolor)](Function-318) | Create a wrapping label widget from a string |
 | [(glgui-list g x y w h dh lst cb . kcb)](Function-319) | _placeholder, please help expand!_ |
 | [(glgui-list-reset g wgt newlist)](Function-320) | _placeholder, please help expand!_ |
 | [(make-glgui-lockpane x y w h splash fnt callback)](Function-321) | _placeholder, please help expand!_ |
