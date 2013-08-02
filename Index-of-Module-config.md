@@ -11,7 +11,7 @@ The config module provides information about the application version, name, dire
 | [(system-appdirectory)](Function-3) | Returns iOS application directory |
 | [(system-platform)](Function-4) | Returns platform OS identifier |
 | [(system-appname)](Function-5) | Returns application name |
-| [(system-appversion)](Function-6) | _placeholder, please help expand!_ |
+| [(system-appversion)](Function-6) | Returns application version string |
 | [(system-cmdarg)](Function-7) | _placeholder, please help expand!_ |
 | [(system-buildhash)](Function-8) | _placeholder, please help expand!_ |
 | [(system-buildepoch)](Function-9) | _placeholder, please help expand!_ |
