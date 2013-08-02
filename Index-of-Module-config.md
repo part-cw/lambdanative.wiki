@@ -5,7 +5,7 @@ The config module provides information about the application version, name, dire
 ### Functions in this module:
 
 | Function | Short Description |
-|:--------:|-------------------|
+|--------|-------------------|
 | [(system-pathseparator)](Function-1) | Returns the platform path separator |
 | [(system-directory)](Function-2) | Returns the applications working directory |
 | [(system-appdirectory)](Function-3) | Returns iOS application directory |
