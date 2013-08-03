@@ -42,7 +42,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-menubar g x y w h)](Function-322) | Draws a shaded menubar |
 | [(glgui-modal g img color)](Function-323) | _placeholder, please help expand!_ |
 | [(glgui-numberwheel g x y w h vmin vmax icon coloricon colorvalue colorshade font1 font2 icon2 . steps)](Function-324) | _placeholder, please help expand!_ |
-| [(glgui-pixmap g x y img . stretch)](Function-325) | _placeholder, please help expand!_ |
+| [(glgui-pixmap g x y img . stretch)](Function-325) | Creates a pixmap image |
 | [(gui-pixmap g . args)](Function-326) | _placeholder, please help expand!_ |
 | [(string-split-width str w fnt)](Function-327) | _placeholder, please help expand!_ |
 | [(glgui-screenindicator g x y w h c)](Function-328) | Create a screen indicator, mainly to indicate screen that can be navigated to using sliding motions |
@@ -50,9 +50,9 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-sprite g . args)](Function-330) | Create a sprite, with optional parameter arguments |
 | [(glgui-timewheels-set-time g w hours minutes)](Function-331) | _placeholder, please help expand!_ |
 | [(glgui-timewheels g x y w h colorvalue colorshade selfont unselfont)](Function-332) | _placeholder, please help expand!_ |
-| [(glgui-trace g x y w h trace color . lim)](Function-333) | _placeholder, please help expand!_ |
+| [(glgui-trace g x y w h trace color . lim)](Function-333) | Creates a widget that traces/draws waveform data |
 | [(glgui-trace-slider g x y w h trace color popup-fnt . lim)](Function-334) | _placeholder, please help expand!_ |
-| [(glgui-valuelabel g x y img fnt color)](Function-335) | _placeholder, please help expand!_ |
+| [(glgui-valuelabel g x y img fnt color)](Function-335) | Creates a value/label indicator composed of a right aligned number and a left aligned label |
 | [(glgui-verticalnumberwheel g x y w h vmin vmax icon coloricon colorvalue colorshade font1 font2 icon2 . steps)](Function-336) | _placeholder, please help expand!_ |
 | [(glgui-verticalvaluelabel g x y img fnt color)](Function-337) | _placeholder, please help expand!_ |
 | [(glgui-get g id . fb)](Function-338) | _placeholder, please help expand!_ |
