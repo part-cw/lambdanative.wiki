@@ -13,8 +13,8 @@ This is the module description
 | [(gui-box g . args)](Function-291) | _placeholder, please help expand!_ |
 | [(glgui-box g x y w h c)](Function-292) | Plots a filled rectangle in color c |
 | [(glgui-box-dragable g x y w h color cb)](Function-293) | A special version of glgui-box that triggers a callback when dragged |
-| [(glgui-button-arrow g x y w h l img callback)](Function-294) | _placeholder, please help expand!_ |
-| [(glgui-button-arrow-string g x y w h l str fnt callback)](Function-295) | _placeholder, please help expand!_ |
+| [(glgui-button-arrow g x y w h l img callback)](Function-294) | Creates a clickable arrow button |
+| [(glgui-button-arrow-string g x y w h l str fnt callback)](Function-295) | Creates a clickable arrow button with a string label |
 | [(glgui-button g x y w h img callback)](Function-296) | _placeholder, please help expand!_ |
 | [(glgui-button-string g x y w h str fnt callback . icon)](Function-297) | _placeholder, please help expand!_ |
 | [(gui-button g . args)](Function-298) | _placeholder, please help expand!_ |
