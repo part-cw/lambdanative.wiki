@@ -1,14 +1,13 @@
 # [(audiofile-load name)](../blob/master/modules/ln_audio/audiofile.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+audiofile-load loads a sound file and return the corresponding id. Do not specify a file name extension.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| name | Filename without extension |
 
 ### Example
+Example from [apps/uSquish/main.scm](../blob/master/apps/uSquish/main.scm) to play sounds/win.wav
 
-This is the example
-
+    (audiofile-init)
+    (set! sound-win (audiofile-load "win"))
+    (audiofile-play sound-win)
