@@ -47,7 +47,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(string-split-width str w fnt)](Function-327) | _placeholder, please help expand!_ |
 | [(glgui-screenindicator g x y w h c)](Function-328) | Create a screen indicator, mainly to indicate screen that can be navigated to using sliding motions |
 | [(glgui-slider g x y w h vmin vmax icon coloricon colorvalue colorhandle bgcolor font1 font2 icon2 coloricon2 . steps)](Function-329) | Create a slider widget |
-| [(glgui-sprite g . args)](Function-330) | _placeholder, please help expand!_ |
+| [(glgui-sprite g . args)](Function-330) | Create a sprite, with optional parameter arguments |
 | [(glgui-timewheels-set-time g w hours minutes)](Function-331) | _placeholder, please help expand!_ |
 | [(glgui-timewheels g x y w h colorvalue colorshade selfont unselfont)](Function-332) | _placeholder, please help expand!_ |
 | [(glgui-trace g x y w h trace color . lim)](Function-333) | _placeholder, please help expand!_ |
@@ -58,7 +58,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-get g id . fb)](Function-338) | _placeholder, please help expand!_ |
 | [(glgui-set! g id val)](Function-339) | _placeholder, please help expand!_ |
 | [(make-glgui . offset)](Function-340) | Creates GUI object to add widgets |
-| [(glgui-widget-add g . args)](Function-341) | _placeholder, please help expand!_ |
+| [(glgui-widget-add g . args)](Function-341) | Adds a widget to a GUI object |
 | [(glgui-widget-delete g w)](Function-342) | _placeholder, please help expand!_ |
 | [(glgui-widget-get g w id)](Function-343) | Extract parameters from a widget |
 | [(glgui-widget-get-dyn g w id)](Function-344) | _placeholder, please help expand!_ |
