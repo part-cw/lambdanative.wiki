@@ -18,8 +18,8 @@ This is the module description
 | [(glgui-button g x y w h img callback)](Function-296) | Creates a button with an image texture. Supports toggle buttons with a list of images |
 | [(glgui-button-string g x y w h str fnt callback . icon)](Function-297) | Creates a button with a string label. Supports toggle buttons using a list of strings. |
 | [(gui-button g . args)](Function-298) | _placeholder, please help expand!_ |
-| [(glgui-chat g x y w h dh lst fnt cb)](Function-299) | _placeholder, please help expand!_ |
-| [(glgui-container g x y w h)](Function-300) | _placeholder, please help expand!_ |
+| [(glgui-chat g x y w h dh lst fnt cb)](Function-299) |  Adds a chat dialog (list) to the screen |
+| [(glgui-container g x y w h)](Function-300) | Minimal container widget |
 | [(glgui-datewheels g x y w h datemin datemax colorvalue colorshade numfont1 numfont2 monthfont1 monthfont2)](Function-301) | _placeholder, please help expand!_ |
 | [(glgui-propagate-set! p)](Function-302) | _placeholder, please help expand!_ |
 | [(glgui-resume)](Function-303) | _placeholder, please help expand!_ |
