@@ -1,8 +1,10 @@
-# [(gps-latitude)](../blob/master/modules/gps/gps.scm)
-Return current device location latitude, or 0 if not supported on current platform.
+# [(accel-x)](../blob/master/modules/accelerometer/accelerometer.scm)
+
+Return current X accelerometer reading, or 0 if not supported on current platform.
 
 ### Example
-Example 1: Log current gps location in all three dimensions, as well as location accuracy
 
-    (log-status "LNG:" (float->choppedstring (gps-longitude) 6) " LAT:" (float->choppedstring (gps-latitude) 6) 
-                " [" (float->choppedstring (gps-accuracy) 4) "] ALT:" (float->choppedstring (gps-altitude) 5))
+```
+> (accel-x)
+0.23123
+````
