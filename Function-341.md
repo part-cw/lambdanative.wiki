@@ -8,7 +8,7 @@ glgui-widget-add adds a widget to a GUI object.
 
 ### Example
 Example 1: This example demonstrates the use of (glgui-widget-add) in a procedure definition of 
-[(gui-box g . args)](../blob/master/modules/ln_glgui/box.scm)
+[(glgui-box g x y w h c)](../blob/master/modules/ln_glgui/box.scm)
 
     (define (glgui-box g x y w h c)
       (glgui-widget-add g
