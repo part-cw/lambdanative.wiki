@@ -17,7 +17,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(gui-button g . args)](Function-298) | _placeholder, please help expand!_ |
 | [(glgui-chat g x y w h dh lst fnt cb)](Function-299) |  Adds a chat dialog (list) to the screen |
 | [(glgui-container g x y w h)](Function-300) | Minimal container widget. Used to move or hide many grouped elements together. |
-| [(glgui-datewheels g x y w h datemin datemax colorvalue colorshade numfont1 numfont2 monthfont1 monthfont2)](Function-301) | _placeholder, please help expand!_ |
+| [(glgui-datewheels g x y w h datemin datemax colorvalue colorshade numfont1 numfont2 monthfont1 monthfont2)](Function-301) | Creates a date entry widget with YYYY MM DD wheels |
 | [(glgui-propagate-set! p)](Function-302) | Controls whether events are sent to all widgets, or only the first one keeping it |
 | [(glgui-resume)](Function-303) | Resume rendering of GUI elements after previous suspend |
 | [(glgui-suspend)](Function-465) | Suspend rendering of GUI elements, e.g. if moved to background |
@@ -48,7 +48,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-screenindicator g x y w h c)](Function-328) | Create a screen indicator, mainly to indicate screen that can be navigated to using sliding motions |
 | [(glgui-slider g x y w h vmin vmax icon coloricon colorvalue colorhandle bgcolor font1 font2 icon2 coloricon2 . steps)](Function-329) | Create a slider widget |
 | [(glgui-sprite g . args)](Function-330) | Create a sprite, with optional parameter arguments |
-| [(glgui-timewheels-set-time g w hours minutes)](Function-331) | _placeholder, please help expand!_ |
+| [(glgui-timewheels-set-time g w hours minutes)](Function-331) | Creates a time entry widget with HH and MM wheels |
 | [(glgui-timewheels g x y w h colorvalue colorshade selfont unselfont)](Function-332) | _placeholder, please help expand!_ |
 | [(glgui-trace g x y w h trace color . lim)](Function-333) | Creates a widget that traces/draws waveform data |
 | [(glgui-trace-slider g x y w h trace color popup-fnt . lim)](Function-334) | _placeholder, please help expand!_ |
@@ -59,7 +59,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-set! g id val)](Function-339) | _placeholder, please help expand!_ |
 | [(make-glgui . offset)](Function-340) | Creates GUI object to add widgets |
 | [(glgui-widget-add g . args)](Function-341) | Adds a widget to a GUI object |
-| [(glgui-widget-delete g w)](Function-342) | _placeholder, please help expand!_ |
+| [(glgui-widget-delete g w)](Function-342) | Deletes a widget, used only temporarily, during application runtime |
 | [(glgui-widget-get g w id)](Function-343) | Extracts parameters from a widget |
 | [(glgui-widget-get-dyn g w id)](Function-344) | Extracts dynamic parameters, such as procedures, from a widget |
 | [(glgui-widget-set! g w id val)](Function-345) | Sets a parameter of a widget |
