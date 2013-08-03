@@ -38,7 +38,7 @@ This is the module description
 | [(gui-label g . args)](Function-316) | _placeholder, please help expand!_ |
 | [(glgui-inputlabel g x y w h label fnt color . bgcolor)](Function-317) | Create a label widget from a string, which takes focus on being clicked, thus makes it changeable |
 | [(glgui-label-wrapped g x y w h label fnt color . bgcolor)](Function-318) | Create a wrapping label widget from a string |
-| [(glgui-list g x y w h dh lst cb . kcb)](Function-319) | _placeholder, please help expand!_ |
+| [(glgui-list g x y w h dh lst cb . kcb)](Function-319) | Creates a list containing elements composed of other widgets. |
 | [(glgui-list-reset g wgt newlist)](Function-320) | _placeholder, please help expand!_ |
 | [(make-glgui-lockpane x y w h splash fnt callback)](Function-321) | _placeholder, please help expand!_ |
 | [(glgui-menubar g x y w h)](Function-322) | _placeholder, please help expand!_ |
