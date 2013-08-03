@@ -1,7 +1,7 @@
 # Module: [ln_glcore](../blob/master/modules/ln_glcore)
 The module ln_glcore provides the an absolutely minimal OpenGL (ES) interface for rendering gui elements. This module is **REQUIRED** for any application with a GUI.
 
-Note: _Unless you are developing new widgets with special features, you will never need to modify or even look at this code_ The only exceptions are gltrace related functions, which are used in combination when a glgui-trace widget is setup and updated.
+_Note_: **Unless you are developing new widgets with special features, you will never need to modify or even look at this code.** The only exceptions are gltrace related functions, which are used in combination when a glgui-trace widget is setup and updated.
 
 ### Functions in this module:
 
