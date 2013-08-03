@@ -1,14 +1,14 @@
 # [(glgui-widget-get-dyn g w id)](../blob/master/modules/ln_glgui/widget.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+glgui-widget-get-dyn extracts dynamic parameters from a widget. (glgui-widget-get-dyn g w id) is similar to [(glgui-widget-get g w id)](Function-343), but it can also extract procedures.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| g | Graphical User Interface (GUI) for this widget |
+| w | Width of the element in pixels |
+| id | The desired parameter of the widget |
 
 ### Example
+Example 1: Extract the x-value from the widget wgt and store it in x
 
-This is the example
+    (x (glgui-widget-get-dyn g wgt 'x))
 
