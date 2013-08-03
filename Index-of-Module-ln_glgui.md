@@ -29,9 +29,9 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-render g1 . gx)](Function-309) | _placeholder, please help expand!_ |
 | [(glgui-inputloop t x0 y0 . gs)](Function-310) | _placeholder, please help expand!_ |
 | [(glgui-event guis t x0 y0)](Function-311) | _placeholder, please help expand!_ |
-| [(glgui-image g x y w h image color . bgcolor)](Function-312) | _placeholder, please help expand!_ |
+| [(glgui-image g x y w h image color . bgcolor)](Function-312) | Creates an image with given dimensions |
 | [(gui-image g . args)](Function-313) | _placeholder, please help expand!_ |
-| [(glgui-keypad g x y w h fnt . keypad)](Function-314) | _placeholder, please help expand!_ |
+| [(glgui-keypad g x y w h fnt . keypad)](Function-314) | A simple keypad/keyboard widget |
 | [(glgui-label g x y w h label fnt color . bgcolor)](Function-315) | Create a label widget from a string |
 | [(gui-label g . args)](Function-316) | _placeholder, please help expand!_ |
 | [(glgui-inputlabel g x y w h label fnt color . bgcolor)](Function-317) | Create a label widget from a string, which takes focus on being clicked, thus makes it changeable |
@@ -45,7 +45,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-pixmap g x y img . stretch)](Function-325) | _placeholder, please help expand!_ |
 | [(gui-pixmap g . args)](Function-326) | _placeholder, please help expand!_ |
 | [(string-split-width str w fnt)](Function-327) | _placeholder, please help expand!_ |
-| [(glgui-screenindicator g x y w h c)](Function-328) | _placeholder, please help expand!_ |
+| [(glgui-screenindicator g x y w h c)](Function-328) | Create a slider widget |
 | [(glgui-slider g x y w h vmin vmax icon coloricon colorvalue colorhandle bgcolor font1 font2 icon2 coloricon2 . steps)](Function-329) | _placeholder, please help expand!_ |
 | [(glgui-sprite g . args)](Function-330) | _placeholder, please help expand!_ |
 | [(glgui-timewheels-set-time g w hours minutes)](Function-331) | _placeholder, please help expand!_ |
