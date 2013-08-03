@@ -1,4 +1,4 @@
-*Modules*
+###Modules###
 
 + [[accelerometer|Index-of-Module-accelerometer]]
 + [[config|Index-of-Module-config]]
@@ -22,7 +22,7 @@
 + [[settings|Index-of-Module-settings]]
 + [[watchdog|Index-of-Module-watchdog]]
 
-*Plugins*
+###Plugins###
 
 + [[dse|Index-of-Plugin-dse]]
 + [[rawoutput|Index-of-Plugin-rawoutput]]
