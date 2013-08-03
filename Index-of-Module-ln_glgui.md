@@ -48,7 +48,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-timewheels-set-time g w hours minutes)](Function-331) | _placeholder, please help expand!_ |
 | [(glgui-timewheels g x y w h colorvalue colorshade selfont unselfont)](Function-332) | Creates a time entry widget with HH and MM wheels |
 | [(glgui-trace g x y w h trace color . lim)](Function-333) | Creates a widget that traces/draws waveform data |
-| [(glgui-trace-slider g x y w h trace color popup-fnt . lim)](Function-334) | _placeholder, please help expand!_ |
+| [(glgui-trace-slider g x y w h trace color popup-fnt . lim)](Function-334) | Creates a widget that traces/draws waveform data and calls out values when pointed to |
 | [(glgui-valuelabel g x y img fnt color)](Function-335) | Creates a value/label indicator composed of a right aligned number and a left aligned label |
 | [(glgui-verticalnumberwheel g x y w h vmin vmax icon coloricon colorvalue colorshade font1 font2 icon2 . steps)](Function-336) | Creates a vertical oriented number/text wheel widget |
 | [(glgui-verticalvaluelabel g x y img fnt color)](Function-337) | _placeholder, please help expand!_ |
