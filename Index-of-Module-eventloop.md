@@ -5,8 +5,7 @@ The eventloop module is **REQUIRED** for all non-standalone applications. It def
 
 | Function | Short Description |
 |:--------:|-------------------|
-| [(event-push t x y)](Function-13) | _placeholder, please help expand!_ |
-| [(event-pop)](Function-14) | _placeholder, please help expand!_ |
-| [(make-window w h)](Function-15) | _placeholder, please help expand!_ |
+| [(event-push t x y)](Function-13) | Insert a fake event into the runloop |
+| [(make-window w h)](Function-15) | Changes default window size and prevents application from going full screen |
 | [(main p1 p2 p3 . px)](Function-16) | The declaration structure of all non-standalone applications |
 | [(terminate)](Function-17) |  Tell the main program loop to exit nicely |
