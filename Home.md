@@ -1,10 +1,8 @@
-## Documentation Status
-
 Welcome to the LambdaNative Wiki!
 
 Please bear with us as we complete the LambdaNative 450+ API wiki entries!
 
-| Date | Status |
+| Date | Documentation status |
 |:----:|--------|
 |2013-08-02 |  First push of API skeleton |
 
