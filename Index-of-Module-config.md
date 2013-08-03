@@ -1,6 +1,6 @@
 # Module: [config](../blob/master/modules/config)
 
-The config module provides information about the application version, name, directory and other configuration related details.
+The config module provides information about the application version, name, directory and other configuration related details. This module is **REQUIRED** for most if not all applications.
 
 ### Functions in this module:
 
