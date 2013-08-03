@@ -1,5 +1,5 @@
 # Module: [ln_core](../blob/master/modules/ln_core)
-The ln_core module provides basic functionality used by all applications. E.g. math routines, string manipulation routines, time routines, sorting algorithms, logging infrastructure, among others.
+The ln_core module provides basic functionality used by all applications. E.g. math routines, string manipulation routines, time routines, sorting algorithms, logging infrastructure, among others. This module is **REQUIRED** for most if not all application.
 
 ### Functions in this module:
 
