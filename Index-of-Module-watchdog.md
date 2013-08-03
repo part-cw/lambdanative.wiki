@@ -1,11 +1,8 @@
 # Module: [watchdog](../blob/master/modules/watchdog)
-
-_this is a placeholder, please help expand it!_
-
-This is the module description
+The watchdog module provides a primitive watchdog mechanism
 
 ### Functions in this module:
 
 | Function | Short Description |
 |:--------:|-------------------|
-| [(watchdog . thunk)](Function-435) | _placeholder, please help expand!_ |
+| [(watchdog . thunk)](Function-435) | Place (watchdog) in thread loops to watch |
