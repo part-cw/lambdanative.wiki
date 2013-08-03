@@ -1,8 +1,5 @@
 # Module: [ln_glgui](../blob/master/modules/ln_glgui)
-
-_this is a placeholder, please help expand it!_
-
-This is the module description
+The module ln_glgui provides a primitive GUI management system and all the regular widgets used in LambdaNative. This module is REQUIRED for any application with a GUI.
 
 ### Functions in this module:
 
