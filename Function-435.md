@@ -1,14 +1,9 @@
 # [(watchdog . thunk)](../blob/master/modules/watchdog/watchdog.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+Watchdog watches thread loops and terminates them if not called in the last 5 seconds. 
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| _thunk_ | Function to be called when the watchdog triggers and terminates the application |
 
 ### Example
-
-This is the example
-
+To use place (watchdog) in thread loops to watch.
