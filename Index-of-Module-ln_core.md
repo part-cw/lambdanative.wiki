@@ -22,8 +22,6 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(rgb->hsv rgb)](Function-46) | _placeholder, please help expand!_ |
 | [(hsv->rgb hsv)](Function-47) | _placeholder, please help expand!_ |
 | [(color-mixhsv c1 c2 w)](Function-48) | _placeholder, please help expand!_ |
-| [(csv-read file)](Function-49) | _placeholder, please help expand!_ |
-| [(csv-write file output)](Function-50) | _placeholder, please help expand!_ |
 | [(compress-file src dst)](Function-51) | _placeholder, please help expand!_ |
 | [(decompress-file src dst)](Function-52) | _placeholder, please help expand!_ |
 | [(quick-compress src)](Function-53) | _placeholder, please help expand!_ |
