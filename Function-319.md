@@ -1,5 +1,5 @@
 # [(glgui-list g x y w h dh lst cb . kcb)](../blob/master/modules/ln_glgui/list.scm)
-glgui-list creats a graphical list. This widget has a callback procedure and an optional keyboard callback procedure.
+glgui-list creates a list containing elements composed of other widgets This widget has a callback procedure and an optional keyboard callback procedure.
 
 |Parameter | Description |
 |:--------:|-------------|
