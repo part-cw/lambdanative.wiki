@@ -45,8 +45,8 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-pixmap g x y img . stretch)](Function-325) | _placeholder, please help expand!_ |
 | [(gui-pixmap g . args)](Function-326) | _placeholder, please help expand!_ |
 | [(string-split-width str w fnt)](Function-327) | _placeholder, please help expand!_ |
-| [(glgui-screenindicator g x y w h c)](Function-328) | Create a slider widget |
-| [(glgui-slider g x y w h vmin vmax icon coloricon colorvalue colorhandle bgcolor font1 font2 icon2 coloricon2 . steps)](Function-329) | _placeholder, please help expand!_ |
+| [(glgui-screenindicator g x y w h c)](Function-328) | Create a screen indicator, mainly to indicate screen that can be navigated to using sliding motions |
+| [(glgui-slider g x y w h vmin vmax icon coloricon colorvalue colorhandle bgcolor font1 font2 icon2 coloricon2 . steps)](Function-329) | Create a slider widget |
 | [(glgui-sprite g . args)](Function-330) | _placeholder, please help expand!_ |
 | [(glgui-timewheels-set-time g w hours minutes)](Function-331) | _placeholder, please help expand!_ |
 | [(glgui-timewheels g x y w h colorvalue colorshade selfont unselfont)](Function-332) | _placeholder, please help expand!_ |
