@@ -1,8 +1,5 @@
 # Module: [ln_core](../blob/master/modules/ln_core)
-
-_this is a placeholder, please help expand it!_
-
-This is the module description
+The ln_core module provides basic functionality used by all applications. E.g. math routines, string manipulation routines, time routines, sorting algorithms, logging infrastructure, among others.
 
 ### Functions in this module:
 
@@ -202,24 +199,18 @@ This is the module description
 | [(string->u8vector str)](Function-223) | _placeholder, please help expand!_ |
 | [(u8vector->string vec)](Function-224) | _placeholder, please help expand!_ |
 | [(u8vector->file u8v filename)](Function-225) | _placeholder, please help expand!_ |
-| [(u8vector->uXX v bytecount . o)](Function-226) | _placeholder, please help expand!_ |
 | [(u8vector->u16 v . ofs)](Function-227) | _placeholder, please help expand!_ |
 | [(u8vector->u24 v . ofs)](Function-228) | _placeholder, please help expand!_ |
 | [(u8vector->u32 v . ofs)](Function-229) | _placeholder, please help expand!_ |
 | [(u8vector->u48 v . ofs)](Function-230) | _placeholder, please help expand!_ |
 | [(u8vector->u64 v . ofs)](Function-231) | _placeholder, please help expand!_ |
 | [(u8vector->u96 v . ofs)](Function-232) | _placeholder, please help expand!_ |
-| [(uXX->u8vector v bytecount)](Function-233) | _placeholder, please help expand!_ |
 | [(u16->u8vector v)](Function-234) | _placeholder, please help expand!_ |
 | [(u24->u8vector v)](Function-235) | _placeholder, please help expand!_ |
 | [(u32->u8vector v)](Function-236) | _placeholder, please help expand!_ |
 | [(u48->u8vector v)](Function-237) | _placeholder, please help expand!_ |
 | [(u64->u8vector v)](Function-238) | _placeholder, please help expand!_ |
 | [(u96->u8vector v)](Function-239) | _placeholder, please help expand!_ |
-| [(uXX->sXX v bytecount)](Function-240) | _placeholder, please help expand!_ |
-| [(sXX->uXX v bytecount)](Function-241) | _placeholder, please help expand!_ |
-| [(u8vector->sXX v bytecount . o)](Function-242) | _placeholder, please help expand!_ |
-| [(sXX->u8vector v bytecount)](Function-243) | _placeholder, please help expand!_ |
 | [(u8vector->s16 v . ofs)](Function-244) | _placeholder, please help expand!_ |
 | [(u8vector->s24 v . ofs)](Function-245) | _placeholder, please help expand!_ |
 | [(u8vector->s32 v . ofs)](Function-246) | _placeholder, please help expand!_ |
