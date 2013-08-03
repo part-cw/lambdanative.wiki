@@ -15,8 +15,8 @@ This is the module description
 | [(glgui-box-dragable g x y w h color cb)](Function-293) | A special version of glgui-box that triggers a callback when dragged |
 | [(glgui-button-arrow g x y w h l img callback)](Function-294) | Creates a clickable arrow button |
 | [(glgui-button-arrow-string g x y w h l str fnt callback)](Function-295) | Creates a clickable arrow button with a string label |
-| [(glgui-button g x y w h img callback)](Function-296) | _placeholder, please help expand!_ |
-| [(glgui-button-string g x y w h str fnt callback . icon)](Function-297) | _placeholder, please help expand!_ |
+| [(glgui-button g x y w h img callback)](Function-296) | Creates a button with an image texture. Supports toggle buttons with a list of images |
+| [(glgui-button-string g x y w h str fnt callback . icon)](Function-297) | Creates a button with a string label. Supports toggle buttons using a list of strings. |
 | [(gui-button g . args)](Function-298) | _placeholder, please help expand!_ |
 | [(glgui-chat g x y w h dh lst fnt cb)](Function-299) | _placeholder, please help expand!_ |
 | [(glgui-container g x y w h)](Function-300) | _placeholder, please help expand!_ |
