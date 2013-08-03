@@ -1,14 +1,7 @@
 # [(glgui-resume)](../blob/master/modules/ln_glgui/glgui.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
-
-|Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+glgui-resume reinitialize OpenGL and restarts the rendering of the display elements. It is most commonly found in the resume function (fifth element) of the main procedure declaration. 
 
 ### Example
+Example 1: Restart gui rendering, as found at the bottom of [apps/uSquish/main.scm](../blob/master/apps/uSquish/main.scm)
 
-This is the example
-
+    (lambda () (glgui-resume))
