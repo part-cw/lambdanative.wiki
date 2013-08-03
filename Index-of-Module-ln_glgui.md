@@ -22,7 +22,7 @@ This is the module description
 | [(glgui-container g x y w h)](Function-300) | Minimal container widget. Used to move or hide many grouped elements together. |
 | [(glgui-datewheels g x y w h datemin datemax colorvalue colorshade numfont1 numfont2 monthfont1 monthfont2)](Function-301) | _placeholder, please help expand!_ |
 | [(glgui-propagate-set! p)](Function-302) | _placeholder, please help expand!_ |
-| [(glgui-resume)](Function-303) | _placeholder, please help expand!_ |
+| [(glgui-resume)](Function-303) | Resume rendering of GUI elements after previous suspend |
 | [(glgui-modal-set! v)](Function-304) | _placeholder, please help expand!_ |
 | [(glgui-orientation-set! o)](Function-305) | _placeholder, please help expand!_ |
 | [(glgui-width-get)](Function-306) | Get GUI width |
