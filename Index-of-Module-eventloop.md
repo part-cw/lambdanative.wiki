@@ -1,5 +1,5 @@
 # Module: [eventloop](../blob/master/modules/eventloop)
-The eventloop module is **REQUIRED** for all non-standalone applications. It defines the structure of programs, with initiation, main loop and termination functions, as well as optional suspension and resume functions for some mobile platforms.
+The eventloop module defines the structure of programs, with initiation, main loop and termination functions, as well as optional suspension and resume functions for some mobile platforms. It is **REQUIRED** for all non-standalone applications. 
 
 ### Functions in this module:
 
