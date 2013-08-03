@@ -1,14 +1,13 @@
 # [(glgui-widget-setglobal! g id val)](../blob/master/modules/ln_glgui/widget.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+glgui-widget-setglobal! sets a parameter of all widgets in a given gui. 
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| g | Graphical User Interface (GUI) for this widget |
+| id | The desired parameter of the widget to be changed |
+| val | The new value of parameter id |
 
 ### Example
+Example 1: Disable focus for all elements in gui mygui
 
-This is the example
-
+    (glgui-widget-setglobal! mygui 'focus #f)
