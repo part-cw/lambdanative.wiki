@@ -41,7 +41,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(make-glgui-lockpane x y w h splash fnt callback)](Function-321) | _placeholder, please help expand!_ |
 | [(glgui-menubar g x y w h)](Function-322) | Draws a shaded menubar |
 | [(glgui-modal g img color)](Function-323) | _placeholder, please help expand!_ |
-| [(glgui-numberwheel g x y w h vmin vmax icon coloricon colorvalue colorshade font1 font2 icon2 . steps)](Function-324) | _placeholder, please help expand!_ |
+| [(glgui-numberwheel g x y w h vmin vmax icon coloricon colorvalue colorshade font1 font2 icon2 . steps)](Function-324) | Creates a horizontal oriented number/text wheel widget |
 | [(glgui-pixmap g x y img . stretch)](Function-325) | Creates a pixmap image |
 | [(gui-pixmap g . args)](Function-326) | _placeholder, please help expand!_ |
 | [(string-split-width str w fnt)](Function-327) | _placeholder, please help expand!_ |
@@ -53,7 +53,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-trace g x y w h trace color . lim)](Function-333) | Creates a widget that traces/draws waveform data |
 | [(glgui-trace-slider g x y w h trace color popup-fnt . lim)](Function-334) | _placeholder, please help expand!_ |
 | [(glgui-valuelabel g x y img fnt color)](Function-335) | Creates a value/label indicator composed of a right aligned number and a left aligned label |
-| [(glgui-verticalnumberwheel g x y w h vmin vmax icon coloricon colorvalue colorshade font1 font2 icon2 . steps)](Function-336) | _placeholder, please help expand!_ |
+| [(glgui-verticalnumberwheel g x y w h vmin vmax icon coloricon colorvalue colorshade font1 font2 icon2 . steps)](Function-336) | Creates a vertical oriented number/text wheel widget |
 | [(glgui-verticalvaluelabel g x y img fnt color)](Function-337) | _placeholder, please help expand!_ |
 | [(glgui-get g id . fb)](Function-338) | _placeholder, please help expand!_ |
 | [(glgui-set! g id val)](Function-339) | _placeholder, please help expand!_ |
