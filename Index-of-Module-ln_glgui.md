@@ -25,7 +25,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-orientation-set! o)](Function-305) | Set the default GUI orientation |
 | [(glgui-width-get)](Function-306) | Get GUI width |
 | [(glgui-height-get)](Function-307) | Get GUI height |
-| [(glgui-render g1 . gx)](Function-309) | Render one or more GUIs to a window |
+| [(glgui-render g1 . gx)](Function-309) | _Internal use in glgui-event for EVENT_REDRAW_ Render one or more GUIs to a window |
 | [(glgui-inputloop t x0 y0 . gs)](Function-310) | _placeholder, please help expand!_ |
 | [(glgui-event guis t x0 y0)](Function-311) | Propagates an input event through all widgets of a given gui or guis |
 | [(glgui-image g x y w h image color . bgcolor)](Function-312) | Creates an image with given dimensions |
