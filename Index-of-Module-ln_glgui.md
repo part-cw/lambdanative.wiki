@@ -1,5 +1,5 @@
 # Module: [ln_glgui](../blob/master/modules/ln_glgui)
-The module ln_glgui provides a primitive GUI management system and all the regular widgets used in LambdaNative. This module is REQUIRED for any application with a GUI.
+The module ln_glgui provides a primitive GUI management system and all the regular widgets used in LambdaNative. This module is **REQUIRED** for any application with a GUI.
 
 ### Functions in this module:
 
@@ -39,7 +39,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-list g x y w h dh lst cb . kcb)](Function-319) | Creates a list containing elements composed of other widgets. |
 | [(glgui-list-reset g wgt newlist)](Function-320) | _placeholder, please help expand!_ |
 | [(make-glgui-lockpane x y w h splash fnt callback)](Function-321) | _placeholder, please help expand!_ |
-| [(glgui-menubar g x y w h)](Function-322) | _placeholder, please help expand!_ |
+| [(glgui-menubar g x y w h)](Function-322) | Draws a shaded menubar |
 | [(glgui-modal g img color)](Function-323) | _placeholder, please help expand!_ |
 | [(glgui-numberwheel g x y w h vmin vmax icon coloricon colorvalue colorshade font1 font2 icon2 . steps)](Function-324) | _placeholder, please help expand!_ |
 | [(glgui-pixmap g x y img . stretch)](Function-325) | _placeholder, please help expand!_ |
