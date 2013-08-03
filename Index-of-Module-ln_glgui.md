@@ -22,7 +22,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-resume)](Function-303) | Resume rendering of GUI elements after previous suspend |
 | [(glgui-suspend)](Function-465) | Suspend rendering of GUI elements, e.g. if moved to background |
 | [(glgui-modal-set! v)](Function-304) | _placeholder, please help expand!_ |
-| [(glgui-orientation-set! o)](Function-305) | _placeholder, please help expand!_ |
+| [(glgui-orientation-set! o)](Function-305) | Set the default GUI orientation |
 | [(glgui-width-get)](Function-306) | Get GUI width |
 | [(glgui-height-get)](Function-307) | Get GUI height |
 | [(glgui-renderloop g1 . gx)](Function-308) | _placeholder, please help expand!_ |
