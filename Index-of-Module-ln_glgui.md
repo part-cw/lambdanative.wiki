@@ -51,7 +51,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-trace-slider g x y w h trace color popup-fnt . lim)](Function-334) | Creates a widget that traces/draws waveform data and calls out values when pointed to |
 | [(glgui-valuelabel g x y img fnt color)](Function-335) | Creates a value/label indicator composed of a right aligned number and a left aligned label |
 | [(glgui-verticalnumberwheel g x y w h vmin vmax icon coloricon colorvalue colorshade font1 font2 icon2 . steps)](Function-336) | Creates a vertical oriented number/text wheel widget |
-| [(glgui-verticalvaluelabel g x y img fnt color)](Function-337) | _placeholder, please help expand!_ |
+| [(glgui-verticalvaluelabel g x y img fnt color)](Function-337) | Creates a value/label indicator composed of a right aligned number on top and a right aligned label below |
 | [(glgui-get g id . fb)](Function-338) | _placeholder, please help expand!_ |
 | [(glgui-set! g id val)](Function-339) | _placeholder, please help expand!_ |
 | [(make-glgui . offset)](Function-340) | Creates GUI object to add widgets |
