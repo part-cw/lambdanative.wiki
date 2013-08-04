@@ -13,15 +13,15 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(color-rgb r g b)](Function-37) | Constructs a color from given components (0-255) |
 | [(color-rgbf r g b)](Function-38) | Constructs a color from given components (0-1.) |
 | [(color-rgbaf r g b a)](Function-39) | Constructs a color from given components (0-1.), including transparency |
-| [(color-gradient type value)](Function-40) | _placeholder, please help expand!_ |
-| [(color-mix c1 c2 w)](Function-41) | _placeholder, please help expand!_ |
-| [(color-shade c w)](Function-42) | _placeholder, please help expand!_ |
-| [(color-fade c f)](Function-43) | _placeholder, please help expand!_ |
-| [(make-colorflutter color1 color2 transistiontime)](Function-44) | _placeholder, please help expand!_ |
-| [(colorflutter idx)](Function-45) | _placeholder, please help expand!_ |
-| [(rgb->hsv rgb)](Function-46) | _placeholder, please help expand!_ |
-| [(hsv->rgb hsv)](Function-47) | _placeholder, please help expand!_ |
-| [(color-mixhsv c1 c2 w)](Function-48) | _placeholder, please help expand!_ |
+| [(color-gradient type value)](Function-40) | Returns a color based on the gradient type |
+| [(color-mix c1 c2 w)](Function-41) | Mix two colors in rgb space |
+| [(color-shade c w)](Function-42) | Apply a weight to a color (shading) |
+| [(color-fade c f)](Function-43) | Apply transparency to a color |
+| [(make-colorflutter color1 color2 transistiontime)](Function-44) | Set up a fluttering (oscillating) colour based on the given two colors |
+| [(colorflutter idx)](Function-45) | Return fluttering colors |
+| [(rgb->hsv rgb)](Function-46) | Convert rbg list to hsv list (255 based) |
+| [(hsv->rgb hsv)](Function-47) | Convert hsv list to rgb list (255 based) |
+| [(color-mixhsv c1 c2 w)](Function-48) | Mix two colors in hsv space |
 | [(compress-file src dst)](Function-51) | _placeholder, please help expand!_ |
 | [(decompress-file src dst)](Function-52) | _placeholder, please help expand!_ |
 | [(quick-compress src)](Function-53) | _placeholder, please help expand!_ |
