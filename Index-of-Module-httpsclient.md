@@ -1,6 +1,8 @@
 # Module: [httpsclient](../blob/master/modules/httpsclient)
 The module httpsclient provides minimal code to establish https connectivity as a client. this does not support multiple concurrent connections! It is currently used in the [redcap](Index-of-Module-redcap) module and pushnotification module.
 
+**Requires** both **libcrypto** and **libssl** to be listed in the apps's **LIBRARIES** file to work!
+
 ### Functions in this module:
 
 | Function | Short Description |
