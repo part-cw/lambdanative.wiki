@@ -1,14 +1,13 @@
 # [(rgb->hsv rgb)](../blob/master/modules/ln_core/color.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+rgb->hsv converts a rbg list to hsv list (255 based)
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| rgb | List of colors (0-255 scale) |
 
 ### Example
+Example1: Get Papayawhip hsv values
 
-This is the example
-
+    > (define Papayawhip (color-rgb 255 239 213))
+    > (rgb->hsv (list 255 239 213))
+    (26. 42. 255)
