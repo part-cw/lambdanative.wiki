@@ -25,7 +25,7 @@
 ###Plugins###
 
 + [[dse|Plugin-dse]]
-+ [[rawoutput|Index-of-Plugin-rawoutput]] @
++ [[rawoutput|Plugin-rawoutput]]
 + [[trendoutput|Plugin-trendoutput]]
 + [[waveoutput|Plugin-waveoutput]]
 
