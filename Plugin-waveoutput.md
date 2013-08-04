@@ -9,6 +9,6 @@ _Note:_ This plugin, like all other plugins, will not run if (scheduler-init) an
 Example 1: Initialize a waveoutput plugin to save the store values of waveform variables "CO2" into the Waveforms file.
 
     (set! store (make-store store))
-    (runtime-startcase store (time->timestamp (current-time)))
+    (scheduler-startcase store (time->timestamp (current-time)))
     (make-instance store "Waveoutput3" "waveoutput" '("Source" "CO2"))
-    (runtime-init)
+    (scheduler-init)
