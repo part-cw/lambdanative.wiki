@@ -1,14 +1,12 @@
 # [(httpsclient-test host file)](../blob/master/modules/httpsclient/httpsclient.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+httpsclient-test make a simple https GET request and dumps the response to the console.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| host | hostname of the https server |
+| file | Name of file requested |
 
 ### Example
+Example 1: Get GitHub status page (well the first part of it as the buffer is too small for the full page)
 
-This is the example
-
+    (httpsclient-test "status.github.com" "/")
