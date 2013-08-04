@@ -1,14 +1,13 @@
 # [(color-shade c w)](../blob/master/modules/ln_core/color.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+color-shade applies a weight to a Black shading to a color.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| c | The starting color |
+| w | The weight of the mixing (0: black, 1: c) |
 
 ### Example
+Example 1: Make a 75% darker Red
 
-This is the example
-
+    > (color-red (color-shade Red 0.25))
+    63
