@@ -1,16 +1,14 @@
 # Module: [httpsclient](../blob/master/modules/httpsclient)
-
-_this is a placeholder, please help expand it!_
-
-This is the module description
+The module httpsclient provides minimal code to establish https connectivity as a client. this does not support multiple concurrent connections! It is currently used in the [redcap](Index-of-Module-redcap) module and pushnotification module.
 
 ### Functions in this module:
 
 | Function | Short Description |
-|:--------:|-------------------|
-| [(httpsclient-open host . port)](Function-23) | _placeholder, please help expand!_ |
-| [(httpsclient-key-open host certchain key password . port)](Function-24) | _placeholder, please help expand!_ |
-| [(httpsclient-send buf)](Function-25) | _placeholder, please help expand!_ |
-| [(httpsclient-recv buf)](Function-26) | _placeholder, please help expand!_ |
+|--------|-------------------|
+| [(httpsclient-open host . port)](Function-23) | Establish a connection to an https server |
+| [(httpsclient-key-open host certchain key password . port)](Function-24) | Establish a connection to an https server using a certificate for authentication |
+| [(httpsclient-send buf)](Function-25) | Send u8vector data to https server |
+| [(httpsclient-recv buf)](Function-26) | Receive u8vector data from https server |
 | [(httpsclient-recv-reentrant buf)](Function-27) | _placeholder, please help expand!_ |
-| [(httpsclient-test host file)](Function-28) | _placeholder, please help expand!_ |
+| [(httpsclient-close)](Function-469) | Close the connection to the https server |
+| [(httpsclient-test host src)](Function-28) | Make a simple https GET request and dumps the response  |
