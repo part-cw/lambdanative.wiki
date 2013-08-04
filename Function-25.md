@@ -1,14 +1,19 @@
 # [(httpsclient-send buf)](../blob/master/modules/httpsclient/httpsclient.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+httpsclient-send sends a u8vector to a https server using a previously established connection
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| buf | u8vector of data to send to the server |
 
 ### Example
+Example 1: Please see the [source](../blob/master/modules/httpsclient/httpsclient.scm) of [(httpsclient-test host src)](Function-28) for an example.
 
-This is the example
+Example 2: Get front page of www.google.com
 
+    (define httpsclient:buf (##still-copy (make-u8vector 1024)))
+    (if (fx= (httpsclient-open "www.google.com") 1) (begin
+      (httpsclient-send (string->u8vector "GET / HTTP/1.0\r\nHost: www.google.com\r\n\r\n"))
+      (if (fx> (httpsclient-recv httpsclient:buf) 0)
+        (display (u8vector->string httpsclient:buf))(newline))
+      (httpsclient-close)
+    ))
