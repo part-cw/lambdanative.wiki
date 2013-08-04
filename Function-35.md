@@ -1,14 +1,13 @@
 # [(color-red x)](../blob/master/modules/ln_core/color.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+Returns the red component of a given color
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| x | Color |
 
 ### Example
+Example 1: Return the red channel value of the color Aquamarine
 
-This is the example
+    > (color-alpha Aquamarine)
+    127
 
