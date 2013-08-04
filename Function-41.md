@@ -12,6 +12,8 @@ Example 1: Mix the colors red and green to get a dark yellow
 
     > (define darkyellow (color-mix Red Green 0.5))
     > (color-red darkyellow)
+    127
     > (color-green darkyellow)
+    127
     > (color-blue darkyellow)
-
+    0
