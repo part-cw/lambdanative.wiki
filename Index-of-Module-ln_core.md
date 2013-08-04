@@ -9,10 +9,10 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(color-blue x)](Function-33) | Returns the alpha component of a given color |
 | [(color-green x)](Function-34) | Returns the alpha component of a given color |
 | [(color-red x)](Function-35) | Returns the alpha component of a given color |
-| [(color-rgba r g b a)](Function-36) | Constructs a color from given components (0-255) |
+| [(color-rgba r g b a)](Function-36) | Constructs a color from given components (0-255), including transparency |
 | [(color-rgb r g b)](Function-37) | Constructs a color from given components (0-255) |
 | [(color-rgbf r g b)](Function-38) | Constructs a color from given components (0-1.) |
-| [(color-rgbaf r g b a)](Function-39) | Constructs a color from given components (0-1.) |
+| [(color-rgbaf r g b a)](Function-39) | Constructs a color from given components (0-1.), including transparency |
 | [(color-gradient type value)](Function-40) | _placeholder, please help expand!_ |
 | [(color-mix c1 c2 w)](Function-41) | _placeholder, please help expand!_ |
 | [(color-shade c w)](Function-42) | _placeholder, please help expand!_ |
