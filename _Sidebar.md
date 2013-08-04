@@ -27,7 +27,7 @@
 + [[dse|Plugin-dse]]
 + [[rawoutput|Index-of-Plugin-rawoutput]] @
 + [[trendoutput|Plugin-trendoutput]]
-+ [[waveoutput|Index-of-Plugin-waveoutput]] @
++ [[waveoutput|Plugin-waveoutput]]
 
 @ incomplete
 $ mostly complete
