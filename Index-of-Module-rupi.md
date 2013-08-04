@@ -1,7 +1,7 @@
 # Module: [rupi](../blob/master/modules/rupi)
 The Remote User Programmatic Interface (rupi) allows compressed and encrypted communicate between servers and clients over TCP/IP
 
-**Requires libcrypto** to be listed in the application's *LIBRARIES* file to work!
+**Requires libcrypto** to be listed in the application's **LIBRARIES** file to work!
 
 ### Functions in this module:
 
