@@ -1,14 +1,10 @@
 # [(httpsclient-open host . port)](../blob/master/modules/httpsclient/httpsclient.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+httpsclient-open establish a connection to an https server. 
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| host | hostname of the https server |
+| _port_ | Optional: Port number to use for the connection. Default: 443 |
 
 ### Example
-
-This is the example
-
+Please see the [source](../blob/master/modules/httpsclient/httpsclient.scm) of [(httpsclient-test host src)](Function-28) for an example.
