@@ -9,6 +9,6 @@ _Note:_ This plugin, like all other plugins, will not run if (scheduler-init) an
 Example 1: Initialize a trendoutput plugin to save the store values of variables "HR" "SP" and "SQI" into the Trends file.
 
     (set! store (make-store store))
-    (runtime-startcase store (time->timestamp (current-time)))
+    (scheduler-startcase store (time->timestamp (current-time)))
     (make-instance store "TRENDOUT" "trendoutput" '("Trends" ("HR" "SP" "SQI")))
-    (runtime-init)
+    (scheduler-init)
