@@ -35,7 +35,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-label-wrapped g x y w h label fnt color . bgcolor)](Function-318) | Create a wrapping label widget from a string |
 | [(glgui-list g x y w h dh lst cb . kcb)](Function-319) | Creates a list containing elements composed of other widgets. |
 | [(glgui-list-reset g wgt newlist)](Function-320) | Clears and resets a list widget for new content |
-| [(make-glgui-lockpane x y w h splash fnt callback)](Function-321) | _placeholder, please help expand!_ |
+| [(make-glgui-lockpane x y w h splash fnt callback)](Function-321) | Creates a lockpane with a splash screen image |
 | [(glgui-menubar g x y w h)](Function-322) | Draws a shaded menubar |
 | [(glgui-modal g img color)](Function-323) | _placeholder, please help expand!_ |
 | [(glgui-numberwheel g x y w h vmin vmax icon coloricon colorvalue colorshade font1 font2 icon2 . steps)](Function-324) | Creates a horizontal oriented number/text wheel widget |
