@@ -1,14 +1,13 @@
 # [(color-mixhsv c1 c2 w)](../blob/master/modules/ln_core/color.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+color-mixhsv mixes two colors in hsv space. 
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| c1 | First color to be mixed |
+| c2 | Second color to be mixed |
+| w | Mixing weight of the two colors (0: all c1, 1: all c2)
 
 ### Example
+Example 1: Mix the colors red and green to get a dark yellow
 
-This is the example
-
+    > (color-mixhsv Red Green 0.5)
