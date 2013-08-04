@@ -10,6 +10,6 @@ color-rgb returns a color made from three components (rgb)
 ### Example
 Example 1: Return the solid color Papayawhip (255, 239, 213)
 
-    > (define Papayawhip (color-rgba 255 239 213)
+    > (define Papayawhip (color-rgba 255 239 213))
     > (color-alpha Papayawhip)
     255
