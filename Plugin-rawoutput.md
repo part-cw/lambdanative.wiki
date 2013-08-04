@@ -8,7 +8,7 @@ _Note:_ This plugin, like all other plugins, will not run if (scheduler-init) an
 ### Examples 
 Example 1: Store binary recording of pulse oximetry readings.
 
-    (set! store (make-store store))
+    (set! store (make-store "store"))
     (scheduler-startcase store (time->timestamp (current-time)))
     (make-instance store "RAWOUT" "rawoutput" '("Source" "RAWPULSEOX"))
     (scheduler-init)
