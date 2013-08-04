@@ -1,5 +1,5 @@
 # [(httpsclient-send buf)](../blob/master/modules/httpsclient/httpsclient.scm)
-httpsclient-send sends a u8vector to a https server using a previously established connection
+httpsclient-send sends a u8vector to a https server using a previously established connection. Returns number of characters send.
 
 |Parameter | Description |
 |:--------:|-------------|
