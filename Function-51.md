@@ -9,4 +9,4 @@ compress-file compresses a file using the FastLZ algorithm. It allows for very f
 ### Example
 Example 1: Compress an existing file example.scm to example.scm.flz
 
-    (compress-file "./example.scm" "./example.flz")
+    (compress-file "./example.scm" "./example.scm.flz")
