@@ -1,4 +1,4 @@
-[(rupi-cmd rc cmd . args)](../blob/master/modules/rupi/rupi.scm)
+# [(rupi-cmd rc cmd . args)](../blob/master/modules/rupi/rupi.scm)
 rupi-cmd runs a remote UPI command on a rupi server.
 
 |Parameter | Description |
