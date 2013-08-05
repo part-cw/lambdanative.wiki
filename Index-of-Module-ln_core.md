@@ -24,8 +24,8 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(color-mixhsv c1 c2 w)](Function-48) | Mix two colors in hsv space |
 | [(compress-file src dst)](Function-51) | Compresses a file to a compressed file |
 | [(decompress-file src dst)](Function-52) | Uncompresses a compressed file to a new file |
-| [(quick-compress src)](Function-53) | Compresses a file in place |
-| [(quick-decompress src)](Function-54) | Uncompresses a file in place |
+| [(quick-compress src)](Function-53) | Compresses a file |
+| [(quick-decompress dst)](Function-54) | Uncompresses a file |
 | [(float->string x p)](Function-55) | _placeholder, please help expand!_ |
 | [(float->zeropaddedstring x p)](Function-56) | _placeholder, please help expand!_ |
 | [(float->choppedstring v p)](Function-57) | _placeholder, please help expand!_ |
