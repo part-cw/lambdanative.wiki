@@ -1,14 +1,11 @@
-# [(quick-decompress src)](../blob/master/modules/ln_core/file-compress.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+# [(quick-decompress dst)](../blob/master/modules/ln_core/file-compress.scm)
+quick-decompress compresses a file using the FastLZ algorithm. The destination file name is to be specified here, and the function will uncompress the corresponding file with a .flz extension. - This way it works in a symmetric fashion to [(quick-compress src)](Function-53)
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| dst | Destination file name |
 
 ### Example
+Example 1: Deompress example.scm.flz (from example.scm.flz)
 
-This is the example
-
+    (quick-decompress "example.scm")
