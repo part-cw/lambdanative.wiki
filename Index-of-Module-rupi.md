@@ -7,9 +7,10 @@ The Remote User Programmatic Interface (rupi) allows compressed and encrypted co
 
 | Function | Short Description |
 |--------|-------------------|
-| [(rupi-client keyidx key addr port)](Function-391) | _placeholder, please help expand!_ |
-| [(rupi-valid? t)](Function-392) | _placeholder, please help expand!_ |
-| [(rupi-server store keyidx key addr port upiproc)](Function-393) | _placeholder, please help expand!_ |
-| [(u8vector-setkey-blowfish keyidx vect)](Function-394) | _placeholder, please help expand!_ |
-| [(u8vector-encrypt-blowfish keyidx vect)](Function-395) | _placeholder, please help expand!_ |
-| [(u8vector-decrypt-blowfish keyidx vect)](Function-396) | _placeholder, please help expand!_ |
+| [(rupi-client keyidx key addr port)](Function-391) | Creates a rupi client instance |
+| [(rupi-cmd rc cmd . args)](Function-439) | Runs a remote UPI command on a rupi server |
+| [(rupi-valid? rc)](Function-392) | Test if a rupi-client is valid and can communicate to a rupi server |
+| [(rupi-server store keyidx key addr port upiproc)](Function-393) | Create a rupi server instance |
+| [(u8vector-setkey-blowfish keyidx vect)](Function-394) | Set a Blowfish encryption key (u8vector) |
+| [(u8vector-encrypt-blowfish keyidx vect)](Function-395) | Encrypt a u8vector using Blowfish  |
+| [(u8vector-decrypt-blowfish keyidx vect)](Function-396) | Decrypts a u8vector using Blowfish |

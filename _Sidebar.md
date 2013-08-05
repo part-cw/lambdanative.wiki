@@ -16,7 +16,7 @@
 + [[ln_store|Index-of-Module-ln_store]] @
 + [[pressure|Index-of-Module-pressure]]
 + [[redcap|Index-of-Module-redcap]] @
-+ [[rupi|Index-of-Module-rupi]] @
++ [[rupi|Index-of-Module-rupi]] $
 + [[scheduler|Index-of-Module-scheduler]] @
 + [[serial|Index-of-Module-serial]] @
 + [[settings|Index-of-Module-settings]] @
