@@ -1,14 +1,12 @@
 # [(compress-file src dst)](../blob/master/modules/ln_core/file-compress.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+compress-file compresses a file using the FastLZ algorithm. It allows for very fast compression and decompression but files are about 33% larger than zip.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| src | Source file name |
+| dst | Destination file name |
 
 ### Example
+Example 1: Compress an existing file example.scm to example.scm.flz
 
-This is the example
-
+    (compress-file "./example.scm" "./example.flz")
