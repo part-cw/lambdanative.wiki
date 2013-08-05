@@ -1,14 +1,11 @@
 # [(quick-compress src)](../blob/master/modules/ln_core/file-compress.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+quick-compress compresses a file using the FastLZ algorithm. The destination file name will be the sourcefilename.flz. 
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| src | Source file name |
 
 ### Example
+Example 1: Compress example.scm without having to specify the target file name (which will be example.scm.flz)
 
-This is the example
-
+    (quick-compress "./textures/example.scm")
