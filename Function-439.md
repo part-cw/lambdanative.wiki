@@ -1,5 +1,5 @@
 # [(rupi-cmd rc cmd . args)](../blob/master/modules/rupi/rupi.scm)
-rupi-cmd runs a remote UPI command on a rupi server.
+rupi-cmd runs a remote UPI command on a rupi server. Rupi-cmd blocks and waits for up to 1 sec for the server response, hence it may need to run in a separate thread!
 
 |Parameter | Description |
 |:--------:|-------------|
