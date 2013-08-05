@@ -22,10 +22,10 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(rgb->hsv rgb)](Function-46) | Convert rbg list to hsv list (255 based) |
 | [(hsv->rgb hsv)](Function-47) | Convert hsv list to rgb list (255 based) |
 | [(color-mixhsv c1 c2 w)](Function-48) | Mix two colors in hsv space |
-| [(compress-file src dst)](Function-51) | _placeholder, please help expand!_ |
-| [(decompress-file src dst)](Function-52) | _placeholder, please help expand!_ |
-| [(quick-compress src)](Function-53) | _placeholder, please help expand!_ |
-| [(quick-decompress src)](Function-54) | _placeholder, please help expand!_ |
+| [(compress-file src dst)](Function-51) | Compresses a file to a compressed file |
+| [(decompress-file src dst)](Function-52) | Uncompresses a compressed file to a new file |
+| [(quick-compress src)](Function-53) | Compresses a file in place |
+| [(quick-decompress src)](Function-54) | Uncompresses a file in place |
 | [(float->string x p)](Function-55) | _placeholder, please help expand!_ |
 | [(float->zeropaddedstring x p)](Function-56) | _placeholder, please help expand!_ |
 | [(float->choppedstring v p)](Function-57) | _placeholder, please help expand!_ |
