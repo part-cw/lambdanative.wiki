@@ -8,7 +8,7 @@ rupi-cmd runs a remote UPI command on a rupi server.
 | _args_ | A number of optional arguments to be passed along with the command |
 
 ### Example
-Example 1: Make a rupi server and a client connecting to it to get some data
+Example 1: Make a rupi server and a client connecting to it to get some data. This example assumes that your console application has store and rupi in its MODULES file as well as libcrypto in its LIBRARIES file.
 
 ```
 > (define rupi:key (string->u8vector "Lambda13"))
