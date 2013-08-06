@@ -29,7 +29,7 @@ Africa, in >10 separate clinical studies:
 
 [Petersen CL, Görges M, Dunsmuir D, Ansermino JM, Dumont GA. "Experience Report: Functional Programming of mHealth Applications". The 18th ACM SIGPLAN International Conference on Functional Programming, ICFP'13, Boston, MA, USA](http://ecem.ece.ubc.ca/~cpetersen/lambdanative_icfp13.pdf)
 
-If you use the LambdaNative framework for your own work, please reference this paper. A list of publications that use LambdaNative and Gambit is [[here|Publications]].
+If you use the LambdaNative framework for your own work, please reference this paper. A list of other publications that use LambdaNative and Gambit is [[here|Publications]].
 
 A slideshow describing the LambdaNative framework is available [here](https://github.com/part-cw/lambdanative/blob/master/docs/LambdaNative.pdf?raw=true).
 
