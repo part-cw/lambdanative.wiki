@@ -13,7 +13,7 @@ For example:
 helvetica.ttf 7 12,16,24 myfont
 ```
 
-will generate three point sizes of plain ascii, which can be accessed in the 
+will generate three point sizes of plain ascii Helvetica, which can be accessed in the 
 source code as `myfont_12.fnt`, `myfont_16.fnt` and `myfont_24.fnt`.
 
 Fonts are processed into a single texture atlas of the smallest size possible to pack all characters in it. An error will be generated if it is not possible to pack all the requested character sizes into a texture smaller or equal to 1024x1024.
