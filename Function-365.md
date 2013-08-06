@@ -1,7 +1,7 @@
 # [(store-fifo-export store name parameters)](../blob/master/modules/ln_store/fifo.scm)
 store-fifo-export marks variables for export through a fifo whenever they are assigned a new value.
 
-**Note**: fifos are not files, and should be created with the mkfifo command!
+**Note**: fifos are not files, and should be created with the **mkfifo** command!
 
 |Parameter | Description |
 |:--------:|-------------|
