@@ -1,4 +1,4 @@
-LambdaNative applications live in the `apps` framework directory.
+LambdaNative applications live in the `apps` framework subdirectory.
 These are the files that make up an application:
 
 | File | Description |
