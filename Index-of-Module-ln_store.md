@@ -18,7 +18,7 @@ The ln_store module provides logical storing of data and instances. It provides 
 | [(store-timedrefsec store id tout . fback)](Function-356) | Returns a value from the data store if it is newer than the specified timeout in seconds |
 | [(store-timestamp store id)](Function-357) | Returns the timestamp when an item was last set |
 | [(store-event-add store priority id . payload)](Function-358) | Register a new message/event |
-| [(store-event-clear store)](Function-359) | Clear the events for a store |
+| [(store-event-clear! store)](Function-359) | Clear the events for a store |
 | [(store-event-listnew store . tstamp)](Function-360) | Lists the message(s)/event(s) that are newer than the timestamp |
 | [(store-fifo-import! store name)](Function-364) | Specified which variables are to be imported continuously from a fifo |
 | [(store-fifo-export store name parameters)](Function-365) | Marks variables for export through a fifo whenever they are assigned a new value |
