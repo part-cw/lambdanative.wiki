@@ -1,12 +1,10 @@
-### [[Home|Home]]
-
 ### [[Getting Started|Getting Started]]
 
 ### [[Compilation|Compilation]] @ 
 
 ### [[Applications|Applications]] 
 
-### [[Structure|Structure]] $
+### [[Structure|Structure]] @
 
 ###Modules###
 
