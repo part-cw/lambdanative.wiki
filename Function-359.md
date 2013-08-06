@@ -1,14 +1,14 @@
-# [(store-event-clear store)](../blob/master/modules/ln_store/event.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+# [(store-event-clear! store)](../blob/master/modules/ln_store/event.scm)
+store-event-clear! clears the events for a store
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| store | Store name |
 
 ### Example
+Example 1: From the startcase procedure of [(scheduler-startcase store name)](Function-420), which clears the events at the beginning of a new case.
 
-This is the example
-
+    (define (scheduler-startcase store name)
+      (store-event-clear! store)
+      ;; some more stuff here
+    )
