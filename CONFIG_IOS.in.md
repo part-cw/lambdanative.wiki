@@ -5,10 +5,9 @@ with `#`. The `#+` prefix is used to inject defines into the
 iOS bootstrap code. For example,
 
 ```
-#+ #define USE_NOLOCK
+#+ #define USE_MULTITOUCH
 ```
-will prevent the screen from locking while the application is
-running on an iOS device.
+will enable multi-touch event generation on an iOS device.
 
 ```
 $ cat apps/uSquish/CONFIG_IOS.in 
