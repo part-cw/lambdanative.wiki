@@ -18,8 +18,8 @@ development environment written in Scheme ([Gambit-C](https://github.com/feeley/
 Android, iOS, OS X, Linux, Windows and OpenBSD.
 
 LambdaNative is actively developed and used at the
-University of British Columbia by the Pediatric Anesthesia
-Research Team for production of clinical mHealth
+University of British Columbia by the [Pediatric Anesthesia
+Research Team](http://part.cfri.ca) for production of clinical mHealth
 applications, including mission-critical embedded drug
 delivery systems and telemonitoring apps for iPhone
 and Android smartphones.  LambdaNative-based applications
