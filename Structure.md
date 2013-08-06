@@ -2,23 +2,23 @@ The LambdaNative framework is organized in a modular way to facilitate concurren
 
 | File or directory | Function |
 |-------|-----------|
-| `SETUP` |  Compiler locations and SDK APIs |
-| `PROFILE` |  Developer profile and certificate information |
+| SETUP |  Compiler locations and SDK APIs |
+| PROFILE |  Developer profile and certificate information |
 | Makefile | Top-level makefile |
 | configure | Configuration script |
 | make.sh  | Build script |
-| `apps/` |  Applications |
-| `libraries/` | Supporting libraries |
-| `modules/` | Application modules |
-| `modules/config` | System configuration |
-| `modules/eventloop` | Event handling for GUI applications
-| `modules/ln_core` |  General supporting functions |
-| `modules/ln_glcore` | Low level OpenGL wrapper |
-| `modules/ln_glgui` |  Widget based GUI |
-| `modules/ln_audio` |  Cross-platform audio handling |
-| `bootstraps/` |  Platform launchers |
-| `tools/pngtools` | PNG texture generator |
-| `tools/ttftools`    | TTF texture generator |
+| apps/ |  Applications |
+| libraries/ | Supporting libraries |
+| modules/ | Application modules |
+| modules/config | System configuration |
+| modules/eventloop | Event handling for GUI applications
+| modules/ln_core |  General supporting functions |
+| modules/ln_glcore | Low level OpenGL wrapper |
+| modules/ln_glgui |  Widget based GUI |
+| modules/ln_audio |  Cross-platform audio handling |
+| bootstraps/ |  Platform launchers |
+| tools/pngtools | PNG texture generator |
+| tools/ttftools    | TTF texture generator |
 
 ### Framework Cache
 
