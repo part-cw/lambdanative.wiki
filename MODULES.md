@@ -1,7 +1,7 @@
 The `MODULES` file contains a list of Scheme modules to compile
 into the applications. Modules reside in the `./modules` directory.
 The `config` module is *REQUIRED* for all applications, and 
-`event loop` is required for GUI applications.
+`eventloop` is required for GUI applications.
 
 ```
 $ cat apps/uSquish/MODULES 
