@@ -1,6 +1,6 @@
 The `main.scm` file contains the application source code. 
-Applications can be either straight-forward code for
-console-based applications, or event loop based GUI. 
+Code can be either straight-forward for console-based 
+applications, or event loop based for graphical applications. 
 Event loop based applications need a `main` procedure
 call. The arguments to the call are handlers for 
 initialization, event handling, termination, suspend and resume.
