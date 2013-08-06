@@ -18,6 +18,5 @@ Example 1: Connect to a binary file if fromfile flag is set, otherwise make a no
           (let* ((devname (instance-refvar group instance "Port" #f))
                  (baudrate 9600) (databits 8) (parity 0) (stopbits 1)
                  (dev (rs232-try devname baudrate databits parity stopbits #f)))
-            (if dev (begin (instance-setvar! group instance "Device" dev) 2) 0)))
-
-      )
+            (if dev (begin (instance-setvar! group instance "Device" dev) 2) 0))
+      ))
