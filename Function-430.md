@@ -1,14 +1,11 @@
 # [(serial-cache-clear dev)](../blob/master/modules/serial/serial.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+serial-cache-clear clears the RS232 device serial port cache
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| dev | Serial device obtained from rs232-try |
 
 ### Example
+Example 1: Behaviour when an error in a communication protocol is encountered
 
-This is the example
-
+   (begin (rs232-flush dev) (rs232-cache-clear dev) 0))
