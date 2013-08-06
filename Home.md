@@ -1,6 +1,6 @@
-Welcome to the LambdaNative Wiki!
-
+Welcome to the LambdaNative Wiki.
 Please bear with us as we complete the LambdaNative 450+ API wiki entries!
+
 Please read [[Getting Started|Getting Started]] for information on how
 to setup the LambdaNative build environment and install the required
 supporting tools and SDKs.
