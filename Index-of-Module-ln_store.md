@@ -7,7 +7,7 @@ This is the module description
 ### Functions in this module:
 
 | Function | Short Description |
-|:--------:|-------------------|
+|--------|-------------------|
 | [(store-clear! store ids0)](Function-348) | _placeholder, please help expand!_ |
 | [(store-clearexpired! store timeout ids . thunk)](Function-349) | _placeholder, please help expand!_ |
 | [(store-set! store id val . category)](Function-350) | _placeholder, please help expand!_ |
@@ -30,12 +30,6 @@ This is the module description
 | [(file->store store fname)](Function-367) | _placeholder, please help expand!_ |
 | [(store? name)](Function-368) | _placeholder, please help expand!_ |
 | [(make-store name)](Function-369) | _placeholder, please help expand!_ |
-| [(store-datatable name)](Function-370) | _placeholder, please help expand!_ |
-| [(store-categorytable name)](Function-371) | _placeholder, please help expand!_ |
-| [(store-wdatatable name)](Function-372) | _placeholder, please help expand!_ |
-| [(store-wscalingtable name)](Function-373) | _placeholder, please help expand!_ |
-| [(store-instancetable name)](Function-374) | _placeholder, please help expand!_ |
-| [(store-rawtable name)](Function-375) | _placeholder, please help expand!_ |
 | [(store-raw-append store id data)](Function-376) | _placeholder, please help expand!_ |
 | [(store-raw-clear store . auxid)](Function-377) | _placeholder, please help expand!_ |
 | [(store-raw-dispatch store . category)](Function-378) | _placeholder, please help expand!_ |
