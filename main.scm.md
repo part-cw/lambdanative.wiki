@@ -43,8 +43,9 @@ possible application in console mode is:
 (display "HelloWorld")
 ```
 
-which just displays the text and exits. This is a
-more useful program that provides access to the Gambit interpreter:
+which just displays the text and exits. A
+more useful console program that provides access 
+to the Gambit interpreter is:
 
 ```
 (display "DemoConsole\n")
