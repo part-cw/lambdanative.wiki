@@ -13,7 +13,7 @@ Once configured, the application can be built by typing `make`. This will produc
 
 `make install` attempts to install the application. For an iOS build, `fruitstrap` will be invoked to automatically install the application to a development device attached to the computer. `fruitstrap` works only with jailed devices. For jail-broken devices the application directory must be copied by other means such as `scp`, and the permissions on the directory recursively set to `777`. For an Android build, the debug bridge will be used to attempt to install and launch the application to a connected device. This requires the device to be configured for development, and for some exotic models the USB Vendor ID may have to be entered in the `.android/adb_usb.ini` file. 
 
-`make clean` will remove the temporary build files associated with the current configured build, thereby forcing recompilation of the application files. `make scrub` does a framework-wide deletion of all cached files, which is occasionally needed, for example when the Gambit compiler version is incremented.
+`make clean` will remove the temporary build files associated with the currently configured build, thereby forcing recompilation of the application files. `make scrub` does a framework-wide deletion of all cached files, which is occasionally needed, for example when the Gambit compiler version is incremented.
 
 ### Satellite Frameworks
 
