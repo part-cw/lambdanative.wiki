@@ -22,7 +22,7 @@ The ln_store module provides logical storing of data and instances. It provides 
 | [(store-event-listnew store . tstamp)](Function-360) | Lists the message(s)/event(s) that are newer than the timestamp |
 | [(store-fifo-import! store name)](Function-364) | Specified which variables are to be imported continuously from a fifo |
 | [(store-fifo-export store name parameters)](Function-365) | Marks variables for export through a fifo whenever they are assigned a new value |
-| [(store->file store fname . params)](Function-366) | Save store values to a file |
+| [(store->file store fname params)](Function-366) | Save store values to a file |
 | [(file->store store fname)](Function-367) | Loads store values from a file |
 | [(store? name)](Function-368) | Tests if a store exists |
 | [(make-store name)](Function-369) | Creates a store |
