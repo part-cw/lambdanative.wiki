@@ -11,6 +11,6 @@ These are the files that make up an application:
 | [CONFIG_IOS.in](CONFIG_IOS.in) | iOS plist, *REQUIRED* for iOS builds. |
 | [artwork.*](artwork.*) | Application icon, *REQUIRED* for GUI applications |
 | [[textures(dir)|textures(dir)]] | OpenGL texture images |
-| FONTS | List of pre-rendered bitmap fonts |
+| [FONTS](FONTS) | List of pre-rendered bitmap fonts |
 | STRINGS | List of pre-rendered strings |
 
