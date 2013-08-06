@@ -9,7 +9,7 @@ These are the files that make up an application:
 | [MODULES](MODULES) | List of module dependencies, *REQUIRED* |
 | [CONFIG_ANDROID.in](CONFIG_ANDROID.in) | Android manifesto, *REQUIRED* for Android builds |
 | [CONFIG_IOS.in](CONFIG_IOS.in) | iOS plist, *REQUIRED* for iOS builds. |
-| artwork.* | Application icon, *REQUIRED* for GUI applications |
+| [artwork.*](artwork.*) | Application icon, *REQUIRED* for GUI applications |
 | textures(dir) | OpenGL texture images |
 | FONTS | List of pre-rendered bitmap fonts |
 | STRINGS | List of pre-rendered strings |
