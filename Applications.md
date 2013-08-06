@@ -12,5 +12,5 @@ These are the files that make up an application:
 | [artwork.*](artwork.*) | Application icon, *REQUIRED* for GUI applications |
 | [[textures(dir)|textures(dir)]] | OpenGL texture images |
 | [FONTS](FONTS) | List of pre-rendered bitmap fonts |
-| STRINGS | List of pre-rendered strings |
+| [STRINGS](STRINGS) | List of pre-rendered strings |
 
