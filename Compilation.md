@@ -7,7 +7,7 @@ The configure command follows the format:
 ./configure <app> [android|ios|macosx|win32|linux|openbsd] [debug|release] [verbose]
 ```
 
-`<app>` is the name of the application, and must match a directory name in the `./apps` framework subdirectory. The target platform specifier is optional, if omitted the build will target the local host. Specifying `release` will cause the iOS build to use the Distribution certificate instead of the development certificate. Submissions to the Apple store must be build with the `release` option. The `debug` option instructs both the Gambit and C compilers to include debug and source file location information. This is useful for tracking down problems in the code. `verbose` will make the build less quiet, and show the build commands as they execute. 
+`<app>` is the name of the application, and must match a directory name in the `./apps` framework subdirectory. The target platform specifier is optional, if omitted the build will target the local host. Specifying `release` will cause the iOS build to use the distribution certificate instead of the development certificate. Submissions to the Apple store must be build with the `release` option. The `debug` option instructs both the Gambit and C compilers to include debug and source file location information. This is useful for tracking down problems in the code. `verbose` will make the build less quiet, and show the build commands as they execute. 
 
 Once configured, the application can be build by typing `make`. This will produce a binary in `../lambdanative-cache/<platform>/<app>` and a packaged application in `../lambdanative-cache/packages/<app>-<version>-<platform>`.
 
