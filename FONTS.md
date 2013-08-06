@@ -1,4 +1,4 @@
-The `FONTS` file list the fonts and point sizes to be used by the application. The format is:
+The `FONTS` file lists the fonts and point sizes to be used by the application. The format is:
 
 ```
 <ttf font name> <bit depth> <comma separated point sizes> <label>
