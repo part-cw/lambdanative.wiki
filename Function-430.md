@@ -8,4 +8,4 @@ serial-cache-clear clears the RS232 device serial port cache
 ### Example
 Example 1: Behaviour when an error in a communication protocol is encountered
 
-   (begin (rs232-flush dev) (rs232-cache-clear dev) 0))
+    (begin (rs232-flush dev) (rs232-cache-clear dev) 0))
