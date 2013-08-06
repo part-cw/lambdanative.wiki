@@ -9,10 +9,10 @@ Module serial provides cross platform rs232 (serial) bindings. This implementati
 |--------|-------------------|
 | [(rs232-open devname baudrate bitsize parity stopbits)](Function-441) | Open the RS232 serial port | 
 | [(rs232-open-file filepath)](Function-441) | Open from a file instead of a serial port |
-| [(serial-close port)](Function-442) | Close the RS232 serial port |
-| [(serial-readchar port)](Function-443) |  Reads character from RS232 device |
-| [(serial-writechar port char)](Function-444) | Write a character to RS232 device | 
-| [(serial-flush port)](Function-445) | Flush RS232 device communication port |
+| [(serial-close dev)](Function-442) | Close the RS232 serial port |
+| [(serial-readchar dev)](Function-443) |  Reads character from RS232 device |
+| [(serial-writechar dev char)](Function-444) | Write a character to RS232 device | 
+| [(serial-flush dev)](Function-445) | Flush RS232 device communication port |
 | [(serial-error)](Function-446) | _(For Android)_ Returns if a serial error has occurred |
 | [(serial-timeout)](Function-447) | _(For Android)_ Returns if a serial timeout has occurred |
 | [(serial-try devname baudrate databits parity stopbits testproc)](Function-426) | Attempt to open the serial port with given settings. |
