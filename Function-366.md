@@ -1,4 +1,4 @@
-# [(store->file store fname . params)](../blob/master/modules/ln_store/file.scm)
+# [(store->file store fname params)](../blob/master/modules/ln_store/file.scm)
 store->file saves store values to a file
 
 |Parameter | Description |
