@@ -6,7 +6,7 @@ These are the files that make up an application:
 | main.scm | Application source code, *REQUIRED* |
 | [VERSION](VERSION) | Application version number, *REQUIRED* |
 | [LIBRARIES](LIBRARIES) | List of library dependencies, *REQUIRED* |
-| MODULES | List of module dependencies, *REQUIRED* |
+| [MODULES](MODULES) | List of module dependencies, *REQUIRED* |
 | CONFIG_ANDROID.in | Android manifesto, *REQUIRED* for Android builds |
 | CONFIG_IOS.in | iOS plist, *REQUIRED* for iOS builds. |
 | artwork.* | Application icon, *REQUIRED* for GUI applications |
