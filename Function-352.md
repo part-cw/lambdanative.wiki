@@ -7,7 +7,7 @@ store-clearcat clears a category field in a data store. NOT all the elements fro
 | category | Category which is cleared |
 
 ### Example
-Example 1: Create a store, set some values, clear some values and show that it is indeed cleared
+Example 1: Create a store, set some values, clear a category, then show that the category is indeed empty while the value is still there.
 
     > (define store (make-store "main"))
     > (store-set! store "HR" 78 "vitals")        
