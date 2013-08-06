@@ -16,9 +16,9 @@ Once configured, the application can be built by typing `make`. This will produc
 ### Satellite Frameworks
 
 LambdaNative supports shadowing of code from separate "satellite" 
-framework directories. This can be used to separate 
-repositories of open-source code and proprietary code and/or to
-maintain separate organization profiles.
+framework directories. This can be used to maintain separate 
+repositories of open-source code and proprietary code and/or
+separate organization profiles.
 
 For example, a satellite framework could contain:
 
