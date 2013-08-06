@@ -13,7 +13,7 @@ Module serial provides cross platform rs232 (serial) bindings. This implementati
 | [(serial-flush dev)](Function-445) | Flush RS232 device communication port |
 | [(serial-error)](Function-446) | _(For Android)_ Returns if a serial error has occurred |
 | [(serial-timeout)](Function-447) | _(For Android)_ Returns if a serial timeout has occurred |
-| [(serial-try devname baudrate databits parity stopbits testproc)](Function-426) | Attempt to open the serial port with given settings. |
+| [(serial-try devname baudrate databits parity stopbits testproc)](Function-426) | Attempt to open the serial port with given settings |
 | [(serial-tryfile filepath)](Function-427) | Attempt to open the serial port with a file |
 | [(serial-autodetect devname testproc)](Function-428) | Attempt at auto detecting RS232 device |
 | [(serial-cache-setup dev char1 char2)](Function-429) | RS232 serial cache, which buffers data patterns starting with char1 and ending with char2 |
