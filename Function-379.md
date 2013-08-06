@@ -13,4 +13,4 @@ Example 1: Store some data in the "RAWPULSEOX" raw data buffer and see how much 
     > (define newv (u8vector 127 0 127 0 127 0 126 0))
     > (store-raw-append store "RAWPULSEOX" newv)
     > (store-raw-length store "RAWPULSEOX")
-    16
+    8
