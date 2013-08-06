@@ -21,9 +21,6 @@ This is the module description
 | [(store-event-add store priority id . payload)](Function-358) | _placeholder, please help expand!_ |
 | [(store-event-clear store)](Function-359) | _placeholder, please help expand!_ |
 | [(store-event-listnew store . tstamp)](Function-360) | _placeholder, please help expand!_ |
-| [(fifo-write name data)](Function-361) | _placeholder, please help expand!_ |
-| [(fifo-read name)](Function-362) | _placeholder, please help expand!_ |
-| [(fifo-reader! name proc pause)](Function-363) | _placeholder, please help expand!_ |
 | [(store-fifo-import! store name)](Function-364) | _placeholder, please help expand!_ |
 | [(store-fifo-export store name parameters)](Function-365) | _placeholder, please help expand!_ |
 | [(store->file store fname . params)](Function-366) | _placeholder, please help expand!_ |
