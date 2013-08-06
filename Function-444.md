@@ -7,7 +7,7 @@ serial-writechar write a character to RS232 device
 | char | The character to be written |
 
 ### Example
-Example 1: Send message msg to serial device dev (one character at a time).
+Example 1: Send message msg to serial device dev (one char at a time).
 
     (define (monitor:send dev msg)
       (let loop ((m (u8vector->list msg)))
