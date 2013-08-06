@@ -4,7 +4,7 @@
 
 ### [[Applications|Applications]] 
 
-### [[Structure|Structure]] @
+### [[Structure|Structure]] $
 
 ###Modules###
 
