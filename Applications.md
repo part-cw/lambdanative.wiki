@@ -4,7 +4,7 @@ These are the files that make up an application:
 | File | Description |
 |-------|-----|
 | main.scm | Application source code, *REQUIRED* |
-| VERSION | Application version number, *REQUIRED* |
+| [VERSION](VERSION) | Application version number, *REQUIRED* |
 | LIBRARIES | List of library dependencies, *REQUIRED* |
 | MODULES | List of module dependencies, *REQUIRED* |
 | CONFIG_ANDROID.in | Android manifesto, *REQUIRED* for Android builds |
