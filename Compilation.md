@@ -11,7 +11,7 @@ The configure command follows the format:
 
 Once configured, the application can be built by typing `make`. This will produce a binary application directory in `../lambdanative-cache/<platform>/<app>` and a packaged application in `../lambdanative-cache/packages/<app>-<version>-<platform>`.
 
-`make install` attempts to install the application. For an iOS build, `fruitstrap` will be invoked to automatically install the application to a development device attached to the computer. `fruitstrap` works only with jailed devices. For jail-broken devices the application directory must be copied by other means such as `scp`, and the permissions on the directory recursively set to `777`. For an Android build, the debug bridge will attempt to install and launch the application. This requires the Android devices to be configured for development, and for some exotic devices the USB Vendor ID may have to be entered in the `.android/adb_usb.ini` file. 
+`make install` attempts to install the application. For an iOS build, `fruitstrap` will be invoked to automatically install the application to a development device attached to the computer. `fruitstrap` works only with jailed devices. For jail-broken devices the application directory must be copied by other means such as `scp`, and the permissions on the directory recursively set to `777`. For an Android build, the debug bridge will be used to attempt to install and launch the application to a connected device. This requires the device to be configured for development, and for some exotic models the USB Vendor ID may have to be entered in the `.android/adb_usb.ini` file. 
 
 ### Satellite Frameworks
 
