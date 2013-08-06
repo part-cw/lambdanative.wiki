@@ -10,6 +10,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(gui-box g . args)](Function-291) | _placeholder, please help expand!_ |
 | [(glgui-box g x y w h c)](Function-292) | Plots a filled rectangle in color c |
 | [(glgui-box-dragable g x y w h color cb)](Function-293) | A special version of glgui-box that triggers a callback when dragged |
+| [(glgui-dropdown-box g x y w h lst fnt color bgcolor)](Function-448) | Dropdown box widget for choosing from a list of items |
 | [(glgui-button-arrow g x y w h l img callback)](Function-294) | Creates a clickable arrow button |
 | [(glgui-button-arrow-string g x y w h l str fnt callback)](Function-295) | Creates a clickable arrow button with a string label |
 | [(glgui-button g x y w h img callback)](Function-296) | Creates a button with an image texture. Supports toggle buttons with a list of images |
