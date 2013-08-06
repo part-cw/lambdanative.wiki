@@ -45,3 +45,12 @@ $ make
 ```
 
 This will shadow in the framework directories and files from the satellite directory and build the app as if it was present in the LambdaNative `apps` directory.
+
+Instead of specifying `SYS_PATH` at every configure, a permanent overlay can be instated by adding an `OVERLAY_PATH` entry to the LambdaNative `SETUP` file:
+
+```
+$ tail SETUP -n 3
+## Set overlay repository
+OVERLAY_PATH=/home/jdoe/satellite_fw
+# eof
+```
