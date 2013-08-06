@@ -4,7 +4,7 @@ The `STRINGS` file contains a list of strings to be rendered into alpha textures
 <ttf font name> <point size> "text" <label>
 ```
 
-The font name refers to a truetype font in the `./fonts` framework subdirectory, and label is the identifier used in the application. For example:
+The font name refers to a truetype font in the `./fonts` framework subdirectory, and label is the identifier used within the application. For example:
 
 ```
 cmss.ttf 24 '$/lambda$Native HelloWorld slash_/this' title
