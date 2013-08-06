@@ -10,12 +10,7 @@ The LambdaNative framework is organized in a modular way to facilitate concurren
 | apps/ |  Applications |
 | libraries/ | Supporting libraries |
 | modules/ | Application modules |
-| modules/config | System configuration |
-| modules/eventloop | Event handling for GUI applications
-| modules/ln_core |  General supporting functions |
-| modules/ln_glcore | Low level OpenGL wrapper |
-| modules/ln_glgui |  Widget based GUI |
-| modules/ln_audio |  Cross-platform audio handling |
+| plugins/ | Application plugins |
 | bootstraps/ |  Platform launchers |
 | tools/pngtools | PNG texture generator |
 | tools/ttftools    | TTF texture generator |
