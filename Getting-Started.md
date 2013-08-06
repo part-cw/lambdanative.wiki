@@ -1,5 +1,3 @@
-## Getting started
-
 ### Required SDKs
 
 The minimum requirement for developing applications is the
