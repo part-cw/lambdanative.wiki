@@ -7,8 +7,6 @@ Module serial provides cross platform rs232 (serial) bindings. This implementati
 
 | Function | Short Description |
 |--------|-------------------|
-| [(rs232-open devname baudrate bitsize parity stopbits)](Function-441) | Open the RS232 serial port | 
-| [(rs232-open-file filepath)](Function-441) | Open from a file instead of a serial port |
 | [(serial-close dev)](Function-442) | Close the RS232 serial port |
 | [(serial-readchar dev)](Function-443) |  Reads character from RS232 device |
 | [(serial-writechar dev char)](Function-444) | Write a character to RS232 device | 
