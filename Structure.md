@@ -2,8 +2,11 @@ The LambdaNative framework is organized in a modular way to facilitate concurren
 
 | File or directory | Function |
 |-------|-----------|
-| `SETUP` |  Compiler location and SDK APIs |
+| `SETUP` |  Compiler locations and SDK APIs |
 | `PROFILE` |  Developer profile and certificate information |
+| Makefile | Top-level makefile |
+| configure | Configuration script |
+| make.sh  | Build script |
 | `apps/` |  Applications |
 | `libraries/` | Supporting libraries |
 | `modules/` | Application modules |
