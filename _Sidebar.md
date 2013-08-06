@@ -1,10 +1,10 @@
 ### [[Getting Started|Getting Started]]
 
-### [[Compilation|Compilation]] @ 
+### [[Compilation|Compilation]]
 
 ### [[Applications|Applications]] 
 
-### [[Structure|Structure]] @
+### [[Framework Structure|Structure]]
 
 ###Modules###
 
