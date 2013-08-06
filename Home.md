@@ -38,7 +38,5 @@ is available as a free download on the Apple and Google stores: [uSquish for iOS
 
 ### Please Contribute! 
 
-Documentation is vitally important for the success of 
-LambdaNative. Please help contribute corrections and
-missing information about API calls. It is 
-much appreciated!
+Please help contribute bug reports, code fixes, corrections and
+missing information about API calls. It is much appreciated!
