@@ -7,8 +7,8 @@ The ln_store module provides logical storing of data and instances. It provides 
 
 | Function | Short Description |
 |--------|-------------------|
-| [(store-clear! store ids0)](Function-348) | Append a waveform data to the data store |
-| [(store-clearexpired! store timeout ids . thunk)](Function-349) | Clear entries older than timeout from the datastore |
+| [(store-clear! store ids0)](Function-348) | Clear entries from the data store |
+| [(store-clearexpired! store timeout ids . thunk)](Function-349) | Clear entries older than timeout from the data store |
 | [(store-set! store id val . category)](Function-350) | Sets a value in the data store |
 | [(store-setnew! store id val . c)](Function-351) | Set a parameter in the store only if the value differs from any previous value. Used if one wants to timeout on stagnant values |
 | [(store-clearcat store category)](Function-352) | Clear a category field in a data store. **NOT** all the elements from that category |
