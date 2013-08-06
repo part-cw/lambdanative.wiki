@@ -1,14 +1,14 @@
 # [(store-fifo-import! store name)](../blob/master/modules/ln_store/fifo.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+store-fifo-import! specified which variables are to be imported continuously from a fifo
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| store | The name of the store |
+| name | Filename of the fifo |
 
 ### Example
+Example 1: Setup import and export fifos for a MonitorSrv application
 
-This is the example
-
+    (set! store (make-store "store"))
+    (store-fifo-import! store "../fifo.Monitor")
+    (store-fifo-export store "../fifo.iControl" '("hr" "st1" "st2" "st3" "imp_rr"))
