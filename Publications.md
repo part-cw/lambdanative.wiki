@@ -4,7 +4,9 @@ The main publication describing the LambdaNative framework is:
 
 The following is an incomplete list of publications that make use of LambdaNative (some prior versions) and Gambit Scheme:
 
-+ Petersen C, Gan H, Ansermino JM, Dumont GA. Comparing a new ultra-low cost pulse oximeter with two commercial oximeters, IAMPOV International Symposium, Yale University, New Haven, June 29 – July 1st, 2012 
++ Petersen C, Gan H, MacInnis MJ, Dumont GA, Ansermino JM. Ultra-Low-Cost Clinical Pulse Oximetry. 35th Annual International Conference of the IEEE EMBS, Osaka, Japan, 3-7 July, 2013
+
++ Petersen C, Gan H, Ansermino JM, Dumont GA. Comparing a new ultra-low cost pulse oximeter with two commercial oximeters. IAMPOV International Symposium, Yale University, New Haven, June 29 – July 1st, 2012 
 
 + Chandler JR, Cooke E, Petersen C, Karlen W, Froese N, Lim J, Ansermino JM. Pulse oximeter plethysmograph variation and its relationship to the arterial waveform in mechanically ventilated children. J Clin Monit Comput. 2012 Mar 10.  
 
