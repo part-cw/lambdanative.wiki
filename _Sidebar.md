@@ -21,7 +21,7 @@
 + [[ln_core|Index-of-Module-ln_core]] @
 + [[ln_glcore|Index-of-Module-ln_glcore]] @
 + [[ln_glgui|Index-of-Module-ln_glgui]] $
-+ [[ln_store|Index-of-Module-ln_store]] @
++ [[ln_store|Index-of-Module-ln_store]]
 + [[pressure|Index-of-Module-pressure]]
 + [[redcap|Index-of-Module-redcap]] @
 + [[rupi|Index-of-Module-rupi]]
