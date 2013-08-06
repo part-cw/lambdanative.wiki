@@ -6,6 +6,8 @@ store-fifo-import! specified which variables are to be imported continuously fro
 | store | The name of the store |
 | name | Filename of the fifo |
 
+**Note**: fifos are not files, and should be created with the mkfifo command!
+
 ### Example
 Example 1: Setup import and export fifos for a MonitorSrv application
 
