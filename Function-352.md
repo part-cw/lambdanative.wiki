@@ -1,5 +1,5 @@
-# [(store-clearcat store category)](../blob/master/modules/ln_store/data.scm)
-store-clearcat clears a category field in a data store. NOT all the elements from that category
+# [(store-clearcat! store category)](../blob/master/modules/ln_store/data.scm)
+store-clearcat! clears a category field in a data store. NOT all the elements from that category
 
 |Parameter | Description |
 |:--------:|-------------|
