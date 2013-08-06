@@ -1,6 +1,6 @@
-The `CONFIG_ANDROID.in` contains the Android manifest used to 
+The `CONFIG_ANDROID.in` file contains the Android manifest used to 
 build an Android version of the application. @Parameters@ are
-expanded according to the autoconf convention, and comment
+expanded according to  `autoconf` convention, and comment
 lines are prefixed with `#`. In addition, lines with
 `#+` are converted to header file entries included in the 
 Android bootstrap code. This allows conditional compilation
