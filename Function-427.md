@@ -12,11 +12,11 @@ Example 1: Connect to a binary file if fromfile flag is set, otherwise make a no
       (if fromfile
           ;; From a file, so connect to file
           (let* ((filepath (instance-refvar group instance "Port" #f))
-                 (dev (rs232-tryfile filepath)))
+                 (dev (serial-tryfile filepath)))
             (if dev (begin (instance-setvar! group instance "Device" dev) 2) 0))
           ;; Not from a file, so connect normally
           (let* ((devname (instance-refvar group instance "Port" #f))
                  (baudrate 9600) (databits 8) (parity 0) (stopbits 1)
-                 (dev (rs232-try devname baudrate databits parity stopbits #f)))
+                 (dev (serial-try devname baudrate databits parity stopbits #f)))
             (if dev (begin (instance-setvar! group instance "Device" dev) 2) 0))
       ))
