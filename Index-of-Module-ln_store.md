@@ -11,7 +11,7 @@ The ln_store module provides logical storing of data and instances. It provides 
 | [(store-clearexpired! store timeout ids . thunk)](Function-349) | Clear entries older than timeout from the data store |
 | [(store-set! store id val . category)](Function-350) | Sets a value in the data store |
 | [(store-setnew! store id val . c)](Function-351) | Set a parameter in the store only if the value differs from any previous value. Used if one wants to timeout on stagnant values |
-| [(store-clearcat store category)](Function-352) | Clear a category field in a data store. **NOT** all the elements from that category |
+| [(store-clearcat! store category)](Function-352) | Clear a category field in a data store. **NOT** all the elements from that category |
 | [(store-listcat store category)](Function-353) | Return a list of all elements in a category |
 | [(store-ref store id . fback)](Function-354) | Returns a value from the data store |
 | [(store-timedref store id . fback)](Function-355) | Returns a value from the data store if it is newer than the default timeout |
@@ -27,8 +27,8 @@ The ln_store module provides logical storing of data and instances. It provides 
 | [(store? name)](Function-368) | Tests if a store exists |
 | [(make-store name)](Function-369) | Creates a store |
 | [(store-raw-append store id data)](Function-376) | Appends raw binary data to the data store buffer |
-| [(store-raw-clear store . auxid)](Function-377) | Clear raw data from store buffer |
+| [(store-raw-clear! store . auxid)](Function-377) | Clear raw data from store buffer |
 | [(store-raw-length store id)](Function-379) | Get the length of the current raw binary data in a given store |
 | [(store-waveform-append store id data)](Function-380) | Append waveform data to the data store buffer |
 | [(store-waveform-scale store id lst)](Function-381) | Set waveform scaling information |
-| [(store-waveform-clear store . auxid)](Function-382) | Clear waveform data from the data store buffer  |
+| [(store-waveform-clear! store . auxid)](Function-382) | Clear waveform data from the data store buffer  |
