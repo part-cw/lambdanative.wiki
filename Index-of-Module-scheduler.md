@@ -4,11 +4,9 @@ The scheduler module provides a task scheduler. It's purpose is to manage and ru
 ### Functions in this module:
 
 | Function | Short Description |
-|:--------:|-------------------|
+|--------|-------------------|
 | [(instance-setvar! store instance name val)](Function-397) | _placeholder, please help expand!_ |
 | [(instance-refvar store instance name . fback)](Function-398) | _placeholder, please help expand!_ |
-| [(instance-pluginname store instance)](Function-399) | _placeholder, please help expand!_ |
-| [(instance-plugintype store instance)](Function-400) | _placeholder, please help expand!_ |
 | [(instance-init store instance . x)](Function-401) | _placeholder, please help expand!_ |
 | [(instance-caseinit store instance . x)](Function-402) | _placeholder, please help expand!_ |
 | [(instance-run store instance . x)](Function-403) | _placeholder, please help expand!_ |
