@@ -1,8 +1,8 @@
 # Module: [graph](../blob/master/modules/graph)
 
-_this is a placeholder, please help expand it!_
-
-This is the module description
+The `graph` module is a Scheme-based implementation of the public domain C-Graph vector
+plotting library. It is designed for generation of scientific graphs. The engine is
+designed to support multiple output formats. Currently only PDF is implemented.
 
 ### Functions in this module:
 
