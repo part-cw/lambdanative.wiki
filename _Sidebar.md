@@ -25,7 +25,7 @@
 + [[pressure|Index-of-Module-pressure]]
 + [[redcap|Index-of-Module-redcap]] @
 + [[rupi|Index-of-Module-rupi]]
-+ [[scheduler|Index-of-Module-scheduler]] @
++ [[scheduler|Index-of-Module-scheduler]]
 + [[serial|Index-of-Module-serial]]
 + [[settings|Index-of-Module-settings]]
 + [[watchdog|Index-of-Module-watchdog]]
