@@ -7,11 +7,6 @@ The scheduler module provides a task scheduler. It's purpose is to manage and ru
 |--------|-------------------|
 | [(instance-setvar! store instance name val)](Function-397) | _placeholder, please help expand!_ |
 | [(instance-refvar store instance name . fback)](Function-398) | _placeholder, please help expand!_ |
-| [(instance-init store instance . x)](Function-401) | _placeholder, please help expand!_ |
-| [(instance-caseinit store instance . x)](Function-402) | _placeholder, please help expand!_ |
-| [(instance-run store instance . x)](Function-403) | _placeholder, please help expand!_ |
-| [(instance-caseend store instance . x)](Function-404) | _placeholder, please help expand!_ |
-| [(instance-end store instance . x)](Function-405) | _placeholder, please help expand!_ |
 | [(make-instance store instance plugin . config)](Function-406) | _placeholder, please help expand!_ |
 | [(instance-delete store instance)](Function-407) | _placeholder, please help expand!_ |
 | [(plugin-register name start casestart run caseend end ptype)](Function-413) | _placeholder, please help expand!_ |
