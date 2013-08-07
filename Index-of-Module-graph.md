@@ -2,7 +2,7 @@
 
 The `graph` module is a Scheme-based implementation of the public domain C-Graph vector
 plotting library. It is intended for generation of scientific graphs. The engine is
-designed to support multiple output formats. Currently only PDF is implemented.
+designed to support multiple output backends. Currently only PDF is implemented.
 
 ### Functions in this module:
 
