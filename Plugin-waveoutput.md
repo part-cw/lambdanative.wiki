@@ -1,7 +1,7 @@
 # Plugin: [waveoutput](../blob/master/plugins/waveoutput)
 The wave output plug-in saves saves waveform data to file. Values are stored as floating point numbers at their native time resolution. Every second a timestamp is added as the second column.  All functions in this file are private and should not be called by an end-user. 
 
-_Note:_ This plugin, like all other plugins, will not run if (scheduler-init) and (scheduler-casestart) have not been called.
+_Note:_ This plugin, like all other plugins, will not run if (scheduler-init) and (scheduler-startcase) have not been called.
 
 **Requires waveoutput** to be listed in the application's **PLUGINS** file, and **scheduler ln_store** to be listed in the application's **MODULES** file.
 
