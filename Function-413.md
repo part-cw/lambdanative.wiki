@@ -1,5 +1,5 @@
 # [(plugin-register name start casestart run caseend end ptype)](../blob/master/modules/scheduler/plugin.scm)
-plugin-register registers a plugin. This is the only public function to be called automatically in any plugin code. 
+plugin-register registers a plugin. This is the only public function to be called automatically in any plugin code, which is the means by which it makes itself available for instantiation. 
 
 |Parameter | Description |
 |:--------:|-------------|
