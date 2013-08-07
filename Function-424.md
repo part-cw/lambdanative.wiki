@@ -1,14 +1,8 @@
 # [(scheduler-cleanup)](../blob/master/modules/scheduler/scheduler.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
-
-|Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+scheduler-cleanup runs cleanup functions in all plugin instances. Uses, e.g. to close output files when the main application terminates.
 
 ### Example
+Example 1: Closing function of a data collection application
 
-This is the example
-
+    ;; termination
+    (lambda () (scheduler-cleanup))
