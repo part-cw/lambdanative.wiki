@@ -1,8 +1,5 @@
 # Module: [scheduler](../blob/master/modules/scheduler)
-
-_this is a placeholder, please help expand it!_
-
-This is the module description
+The scheduler module provides a task scheduler. It's purpose is to manage and run plugins.
 
 ### Functions in this module:
 
@@ -25,12 +22,6 @@ This is the module description
 | [(instance-alldses store)](Function-411) | _placeholder, please help expand!_ |
 | [(instance-allalgs store)](Function-412) | _placeholder, please help expand!_ |
 | [(plugin-register name start casestart run caseend end ptype)](Function-413) | _placeholder, please help expand!_ |
-| [(plugin-start name)](Function-414) | _placeholder, please help expand!_ |
-| [(plugin-casestart name)](Function-415) | _placeholder, please help expand!_ |
-| [(plugin-run name)](Function-416) | _placeholder, please help expand!_ |
-| [(plugin-caseend name)](Function-417) | _placeholder, please help expand!_ |
-| [(plugin-end name)](Function-418) | _placeholder, please help expand!_ |
-| [(plugin-type name)](Function-419) | _placeholder, please help expand!_ |
 | [(scheduler-startcase store name)](Function-420) | _placeholder, please help expand!_ |
 | [(scheduler-endcase store)](Function-421) | _placeholder, please help expand!_ |
 | [(scheduler-init . timefunc)](Function-422) | _placeholder, please help expand!_ |
