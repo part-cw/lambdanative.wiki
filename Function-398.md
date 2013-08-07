@@ -1,14 +1,15 @@
 # [(instance-refvar store instance name . fback)](../blob/master/modules/scheduler/instance.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+instance-refvar returns an internal variable from a plugin instance.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| store | Data store name |
+| instance | Plugin instance name |
+| name | Variable name to be retrieved |
+| _fback_ | Optional: Value to be returned when variable name is not set. Otherwise will return #f |
 
 ### Example
+Example 1: Internal function from [dse](../blob/master/plugins/dse/dse.scm) plugin, where a check is performed if a fact is part of the instance's "FactList" variable.
 
-This is the example
-
+    (define (dse:check-strong-fact store instance fact)
+      (member fact (instance-refvar store instance "FactList")))
