@@ -12,7 +12,7 @@ plugin-register registers a plugin. This is the only public function to be calle
 | ptype | The plugin type: 'input, 'output, 'algorithm, or 'dse |
 
 ### Example
-Example 1: From the end of the [trendoutput](../blob/master/plugins/trendoutput/trendoutput) plugin, where it registers itself if included in an application's PLUGINS file.
+Example 1: From the end of the [trendoutput](../blob/master/plugins/trendoutput/trendoutput.scm) plugin, where it registers itself if included in an application's PLUGINS file.
 
     ;; register the plugin
     (plugin-register "trendoutput" trendoutput:init trendoutput:caseinit trendoutput:caserun 
