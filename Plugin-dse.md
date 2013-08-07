@@ -1,7 +1,7 @@
 # Plugin: [dse](../blob/master/plugins/dse)
 The DSE plug-in enables the Decision Support Engine functionality. All functions in this file are private and should not be called by an end-user. 
 
-_Note:_ This plugin, like all other plugins, will not run if (scheduler-init) and (scheduler-casestart) have not been called.
+_Note:_ This plugin, like all other plugins, will not run if (scheduler-init) and (scheduler-startcase) have not been called.
 
 **Requires dse** to be listed in the application's **PLUGINS** file, and **scheduler ln_store** to be listed in the application's **MODULES** file.
 
