@@ -16,11 +16,6 @@ The scheduler module provides a task scheduler. It's purpose is to manage and ru
 | [(instance-end store instance . x)](Function-405) | _placeholder, please help expand!_ |
 | [(make-instance store instance plugin . config)](Function-406) | _placeholder, please help expand!_ |
 | [(instance-delete store instance)](Function-407) | _placeholder, please help expand!_ |
-| [(instance-all store)](Function-408) | _placeholder, please help expand!_ |
-| [(instance-allinputs store)](Function-409) | _placeholder, please help expand!_ |
-| [(instance-alloutputs store)](Function-410) | _placeholder, please help expand!_ |
-| [(instance-alldses store)](Function-411) | _placeholder, please help expand!_ |
-| [(instance-allalgs store)](Function-412) | _placeholder, please help expand!_ |
 | [(plugin-register name start casestart run caseend end ptype)](Function-413) | _placeholder, please help expand!_ |
 | [(scheduler-startcase store name)](Function-420) | _placeholder, please help expand!_ |
 | [(scheduler-endcase store)](Function-421) | _placeholder, please help expand!_ |
