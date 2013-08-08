@@ -20,7 +20,7 @@
 + [[ln_audio|Index-of-Module-ln_audio]] $
 + [[ln_core|Index-of-Module-ln_core]] @
 + [[ln_glcore|Index-of-Module-ln_glcore]] @
-+ [[ln_glgui|Index-of-Module-ln_glgui]] $
++ [[ln_glgui|Index-of-Module-ln_glgui]]
 + [[ln_store|Index-of-Module-ln_store]]
 + [[pressure|Index-of-Module-pressure]]
 + [[redcap|Index-of-Module-redcap]]
