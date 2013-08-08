@@ -1,6 +1,6 @@
 # Module: [hpdf](../blob/master/modules/hpdf)
 
-The `hpdf` module provides a 1:1 foreign function interface to the [libharu](https://github.com/libharu/libharu) cross-platform PDF generation library. Please refer to libharu documentation for instructions on use. The functions in the module are listed below with relative links into the libharu API documention, when available:
+The `hpdf` module provides a 1:1 foreign function interface to the [libharu](https://github.com/libharu/libharu) cross-platform PDF generation library. Please refer to libharu documentation for instructions on use. The functions in the module are listed below with relative links into the libharu API documention:
 
 | Function |
 |--------|
