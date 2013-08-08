@@ -50,9 +50,9 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(list-normalize lst)](Function-76) | Normalize a list |
 | [(list-min lst)](Function-77) | Smallest element of the list |
 | [(list-max lst)](Function-78) | Largest element of a list |
-| [(make-list n elem)](Function-79) | _placeholder, please help expand!_ |
-| [(list-head l k)](Function-80) | _placeholder, please help expand!_ |
-| [(list-keep lst cnd)](Function-81) | _placeholder, please help expand!_ |
+| [(make-list n elem)](Function-79) | Makes a list of n repeated elements |
+| [(list-head l k)](Function-80) | Return the first n elements of list |
+| [(list-keep lst cnd)](Function-81) | Return list element(s) that meet condition |
 | [(maps fcn lst)](Function-82) | _placeholder, please help expand!_ |
 | [(list-interpolate lst x0)](Function-83) | _placeholder, please help expand!_ |
 | [(list-resample lst n)](Function-84) | _placeholder, please help expand!_ |
