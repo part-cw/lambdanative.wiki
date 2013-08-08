@@ -4,7 +4,7 @@ The `FONTS` file lists the fonts and point sizes to be used by the application. 
 <ttf font name> <bit depth> <comma separated point sizes> <label>
 ```
 
-The font name is the file name of a truetype font located in the `./fonts` application subdirectory. The bit depth is either 7 or 8 for plain or extended
+The font name is the file name of a truetype font located in the `./fonts` framework subdirectory. The bit depth is either 7 or 8 for plain or extended
 ascii, respectively. The label is used to refer to the font in the source code. Multiple fonts can be specified on separate lines.
 
 For example:
