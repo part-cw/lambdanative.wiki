@@ -1,14 +1,13 @@
 # [(make-list n elem)](../blob/master/modules/ln_core/list.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+make-list makes a list of n elements, where each element is set to elem.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| n | Length of desired list |
+| elem | List element to be repeated n times |
 
 ### Example
+Example 1: Make a list of 20 zeros
 
-This is the example
-
+    > (make-list 20 0)
+    (0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
