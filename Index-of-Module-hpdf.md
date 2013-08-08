@@ -1,10 +1,6 @@
 # Module: [hpdf](../blob/master/modules/hpdf)
 
-_this is a placeholder, please help expand it!_
-
-This is the module description
-
-### Functions in this module:
+The `hpdf` module provides 1:1 FFI interface to the [libharu](https://github.com/libharu) cross-platform PDF generation library. Please refer to libharu documentation for instructions on use. The functions in the module are listed below with relative links into the libharu API documention, when available:
 
 | Function |
 |--------|
