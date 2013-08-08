@@ -13,4 +13,4 @@ $ cat ./modules/mymodule/mymodule.scm
    (for-each display (list "This is my " 1 "st module" "\n")))
 ```
 
-The module code can now be included in the framework applications by adding its name to the `MODULES` file in the application directories.
+The module code can now be included in the framework applications by adding its name to the [`MODULES`](MODULES) file in the application directories.
