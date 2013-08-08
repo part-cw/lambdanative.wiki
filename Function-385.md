@@ -1,14 +1,26 @@
 # [(redcap-import-record host token record data . xargs)](../blob/master/modules/redcap/redcap.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+redcap-import-record imports a record into REDCap
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| host | Server hostname |
+| token | Authentication token (project and user specific!) |
+| record | Record primary id, e.g. study_id or participant_id |
+| data | list of lists with data to be imported |
+| _xargs_ | Optional: Allows events to be set in horizontal studies |
 
 ### Example
+Example 1: Import Records to a project.
 
-This is the example
-
+    ;;Testing Import Record function
+    > (define redcap:token "54CC....CC10")
+    > (define redcap:hostname "redcap.INSTITUTIONNAME.ca")
+    > (redcap-import-record redcap:hostname redcap:token 
+      "1" (list (list "study_id" "1") 
+      (list "comments" (number->string ##now)) 
+      (list "last_name" "Smith") (list "first_name" "John")) 
+      'event "event_1_arm_1")
+    #t
+    > (redcap-import-record redcap:hostname redcap:token  
+       "2" (list (list "test2" "Jones")))
+    #t
