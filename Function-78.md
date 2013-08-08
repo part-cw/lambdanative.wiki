@@ -1,14 +1,15 @@
 # [(list-max lst)](../blob/master/modules/ln_core/list-stats.scm)
+list-max return the largest element of list lst.
 
-_this is a placeholder, please help expand it!_
-
-This is the description
-
-|Parameter | Description |
+Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| lst | List to operate on |
 
 ### Example
+Example 1: Get the highest and lowest element of a list
 
-This is the example
-
+    > (define lst '(1 2 3 4 5 6 7 8 9))
+    > (list-min lst)
+    1
+    > (list-max lst)
+    9
