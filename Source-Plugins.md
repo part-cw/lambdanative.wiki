@@ -1,0 +1,2 @@
+Plugins offer a way to segment code and instantiate it against a data store. Plugins can be used, for example, to implement device drivers and other code that may be run in multiple instances within an application. The execution of plugins is controlled by the [`scheduler`](Index of Scheduler) module, based on the type of the plugin and the state of the system. Plugins reside in the './plugins' framework subdirectory. 
+
