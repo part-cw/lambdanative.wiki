@@ -7,7 +7,7 @@ redcap-import-file uploads a file to a REDCap project
 | token | Authentication token (project and user specific!) |
 | record | Primary id of record |
 | field | Field variable name for which the file is uploaded |
-| filename | Name of the file being uploaded. Used for auditing |
+| filename | Filename of the file being uploaded. Include full path if needed. |
 | _xargs_ | Optional: Additional parameters, such as 'event or 'form can be specified here |
 
 ### Example
