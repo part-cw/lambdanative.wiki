@@ -6,7 +6,7 @@
 
 ### [[Structure|Structure]]
 
-###Modules###
+### [[Modules|Source Modules]] ###
 
 + [[accelerometer|Index-of-Module-accelerometer]]
 + [[config|Index-of-Module-config]]
