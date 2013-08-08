@@ -26,9 +26,9 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(decompress-file src dst)](Function-52) | Uncompresses a compressed file to a new file |
 | [(quick-compress src)](Function-53) | Compresses a file |
 | [(quick-decompress dst)](Function-54) | Uncompresses a file |
-| [(float->string x p)](Function-55) | _placeholder, please help expand!_ |
-| [(float->zeropaddedstring x p)](Function-56) | _placeholder, please help expand!_ |
-| [(float->choppedstring v p)](Function-57) | _placeholder, please help expand!_ |
+| [(float->string x p)](Function-55) | Convert number to string, specifying the maximum number of digits after the decimal point |
+| [(float->zeropaddedstring x p)](Function-56) | Convert a number to string, specifying the exact number of digits after the decimal point |
+| [(float->choppedstring v p)](Function-57) | Convert number to string, specifying the exact string-length |
 | [(fix n)](Function-58) | _placeholder, please help expand!_ |
 | [(flo n)](Function-59) | _placeholder, please help expand!_ |
 | [(host-ipaddr . name)](Function-60) | _placeholder, please help expand!_ |
