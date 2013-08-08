@@ -6,204 +6,204 @@ This is the module description
 
 ### Functions in this module:
 
-| Function | Short Description |
-|:--------:|-------------------|
-| [HPDF_AddPageLabel](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_AddPageLabel) | _placeholder, please help expand!_ |
-| [HPDF_AddPage](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_AddPage) | _placeholder, please help expand!_ |
-| [HPDF_CreateExtGState](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_CreateExtGState) | _placeholder, please help expand!_ |
-| [HPDF_CreateOutline](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_CreateOutline) | _placeholder, please help expand!_ |
-| [HPDF_Destination_SetFitBH](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Destination_SetFitBH) | _placeholder, please help expand!_ |
-| [HPDF_Destination_SetFitBV](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Destination_SetFitBV) | _placeholder, please help expand!_ |
-| [HPDF_Destination_SetFitB](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Destination_SetFitB) | _placeholder, please help expand!_ |
-| [HPDF_Destination_SetFitH](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Destination_SetFitH) | _placeholder, please help expand!_ |
-| [HPDF_Destination_SetFitR](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Destination_SetFitR) | _placeholder, please help expand!_ |
-| [HPDF_Destination_SetFitV](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Destination_SetFitV) | _placeholder, please help expand!_ |
-| [HPDF_Destination_SetFit](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Destination_SetFit) | _placeholder, please help expand!_ |
-| [HPDF_Destination_SetXYZ](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Destination_SetXYZ) | _placeholder, please help expand!_ |
-| [HPDF_Encoder_GetByteType](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Encoder_GetByteType) | _placeholder, please help expand!_ |
-| [HPDF_Encoder_GetType](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Encoder_GetType) | _placeholder, please help expand!_ |
-| [HPDF_Encoder_GetUnicode](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Encoder_GetUnicode) | _placeholder, please help expand!_ |
-| [HPDF_Encoder_GetWritingMode](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Encoder_GetWritingMode) | _placeholder, please help expand!_ |
-| [HPDF_ExtGState_SetAlphaFill](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_ExtGState_SetAlphaFill) | _placeholder, please help expand!_ |
-| [HPDF_ExtGState_SetAlphaStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_ExtGState_SetAlphaStroke) | _placeholder, please help expand!_ |
-| [HPDF_ExtGState_SetBlendMode](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_ExtGState_SetBlendMode) | _placeholder, please help expand!_ |
-| [HPDF_Font_GetAscent](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Font_GetAscent) | _placeholder, please help expand!_ |
-| [HPDF_Font_GetBBox](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Font_GetBBox) | _placeholder, please help expand!_ |
-| [HPDF_Font_GetCapHeight](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Font_GetCapHeight) | _placeholder, please help expand!_ |
-| [HPDF_Font_GetDescent](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Font_GetDescent) | _placeholder, please help expand!_ |
-| [HPDF_Font_GetEncodingName](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Font_GetEncodingName) | _placeholder, please help expand!_ |
-| [HPDF_Font_GetFontName](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Font_GetFontName) | _placeholder, please help expand!_ |
-| [HPDF_Font_GetUnicodeWidth](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Font_GetUnicodeWidth) | _placeholder, please help expand!_ |
-| [HPDF_Font_GetXHeight](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Font_GetXHeight) | _placeholder, please help expand!_ |
-| [HPDF_Font_MeasureText](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Font_MeasureText) | _placeholder, please help expand!_ |
-| [HPDF_Font_TextWidth](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Font_TextWidth) | _placeholder, please help expand!_ |
-| [HPDF_FreeDocAll](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_FreeDocAll) | _placeholder, please help expand!_ |
-| [HPDF_FreeDoc](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_FreeDoc) | _placeholder, please help expand!_ |
-| [HPDF_Free](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Free) | _placeholder, please help expand!_ |
-| [HPDF_GetCurrentEncoder](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetCurrentEncoder) | _placeholder, please help expand!_ |
-| [HPDF_GetCurrentPage](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetCurrentPage) | _placeholder, please help expand!_ |
-| [HPDF_GetEncoder](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetEncoder) | _placeholder, please help expand!_ |
-| [HPDF_GetErrorDetail](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetErrorDetail) | _placeholder, please help expand!_ |
-| [HPDF_GetError](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetError) | _placeholder, please help expand!_ |
-| [HPDF_GetFont](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetFont) | _placeholder, please help expand!_ |
-| [HPDF_GetInfoAttr](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetInfoAttr) | _placeholder, please help expand!_ |
-| [HPDF_GetPageByIndex](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetPageByIndex) | _placeholder, please help expand!_ |
-| [HPDF_GetPageLayout](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetPageLayout) | _placeholder, please help expand!_ |
-| [HPDF_GetPageMode](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetPageMode) | _placeholder, please help expand!_ |
-| [HPDF_GetStreamSize](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetStreamSize) | _placeholder, please help expand!_ |
-| [HPDF_GetVersion](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetVersion) | _placeholder, please help expand!_ |
-| [HPDF_GetViewerPreference](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetViewerPreference) | _placeholder, please help expand!_ |
-| [HPDF_HasDoc](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_HasDoc) | _placeholder, please help expand!_ |
-| [HPDF_Image_GetBitsPerComponent](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Image_GetBitsPerComponent) | _placeholder, please help expand!_ |
-| [HPDF_Image_GetColorSpace](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Image_GetColorSpace) | _placeholder, please help expand!_ |
-| [HPDF_Image_GetHeight](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Image_GetHeight) | _placeholder, please help expand!_ |
-| [HPDF_Image_GetSize2](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Image_GetSize2) | _placeholder, please help expand!_ |
-| [HPDF_Image_GetSize](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Image_GetSize) | _placeholder, please help expand!_ |
-| [HPDF_Image_GetWidth](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Image_GetWidth) | _placeholder, please help expand!_ |
-| [HPDF_Image_SetColorMask](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Image_SetColorMask) | _placeholder, please help expand!_ |
-| [HPDF_Image_SetMaskImage](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Image_SetMaskImage) | _placeholder, please help expand!_ |
-| [HPDF_InsertPage](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_InsertPage) | _placeholder, please help expand!_ |
-| [HPDF_LinkAnnot_SetBorderStyle](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_LinkAnnot_SetBorderStyle) | _placeholder, please help expand!_ |
-| [HPDF_LinkAnnot_SetHighlightMode](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_LinkAnnot_SetHighlightMode) | _placeholder, please help expand!_ |
-| [HPDF_LoadJpegImageFromFile](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_LoadJpegImageFromFile) | _placeholder, please help expand!_ |
-| [HPDF_LoadPngImageFromFile2](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_LoadPngImageFromFile2) | _placeholder, please help expand!_ |
-| [HPDF_LoadPngImageFromFile](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_LoadPngImageFromFile) | _placeholder, please help expand!_ |
-| [HPDF_LoadRawImageFromFile](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_LoadRawImageFromFile) | _placeholder, please help expand!_ |
-| [HPDF_LoadRawImageFromMem](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_LoadRawImageFromMem) | _placeholder, please help expand!_ |
-| [HPDF_LoadTTFontFromFile2](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_LoadTTFontFromFile2) | _placeholder, please help expand!_ |
-| [HPDF_LoadTTFontFromFile](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_LoadTTFontFromFile) | _placeholder, please help expand!_ |
-| [HPDF_LoadType1FontFromFile](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_LoadType1FontFromFile) | _placeholder, please help expand!_ |
-| [HPDF_NewDoc](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_NewDoc) | _placeholder, please help expand!_ |
-| [HPDF_NewEx](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_NewEx) | _placeholder, please help expand!_ |
-| [HPDF_New](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_New) | _placeholder, please help expand!_ |
-| [HPDF_Outline_SetDestination](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Outline_SetDestination) | _placeholder, please help expand!_ |
-| [HPDF_Outline_SetOpened](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Outline_SetOpened) | _placeholder, please help expand!_ |
-| [HPDF_Page_Arc](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_Arc) | _placeholder, please help expand!_ |
-| [HPDF_Page_BeginText](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_BeginText) | _placeholder, please help expand!_ |
-| [HPDF_Page_Circle](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_Circle) | _placeholder, please help expand!_ |
-| [HPDF_Page_Clip](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_Clip) | _placeholder, please help expand!_ |
-| [HPDF_Page_ClosePathEofillStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_ClosePathEofillStroke) | _placeholder, please help expand!_ |
-| [HPDF_Page_ClosePathFillStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_ClosePathFillStroke) | _placeholder, please help expand!_ |
-| [HPDF_Page_ClosePathStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_ClosePathStroke) | _placeholder, please help expand!_ |
-| [HPDF_Page_ClosePath](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_ClosePath) | _placeholder, please help expand!_ |
-| [HPDF_Page_Concat](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_Concat) | _placeholder, please help expand!_ |
-| [HPDF_Page_CreateDestination](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_CreateDestination) | _placeholder, please help expand!_ |
-| [HPDF_Page_CreateLinkAnnot](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_CreateLinkAnnot) | _placeholder, please help expand!_ |
-| [HPDF_Page_CreateTextAnnot](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_CreateTextAnnot) | _placeholder, please help expand!_ |
-| [HPDF_Page_CreateURILinkAnnot](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_CreateURILinkAnnot) | _placeholder, please help expand!_ |
-| [HPDF_Page_CurveTo2](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_CurveTo2) | _placeholder, please help expand!_ |
-| [HPDF_Page_CurveTo3](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_CurveTo3) | _placeholder, please help expand!_ |
-| [HPDF_Page_CurveTo](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_CurveTo) | _placeholder, please help expand!_ |
-| [HPDF_Page_DrawImage](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_DrawImage) | _placeholder, please help expand!_ |
-| [HPDF_Page_Ellipse](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_Ellipse) | _placeholder, please help expand!_ |
-| [HPDF_Page_EndPath](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_EndPath) | _placeholder, please help expand!_ |
-| [HPDF_Page_EndText](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_EndText) | _placeholder, please help expand!_ |
-| [HPDF_Page_Eoclip](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_Eoclip) | _placeholder, please help expand!_ |
-| [HPDF_Page_EofillStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_EofillStroke) | _placeholder, please help expand!_ |
-| [HPDF_Page_Eofill](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_Eofill) | _placeholder, please help expand!_ |
-| [HPDF_Page_ExecuteXObject](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_ExecuteXObject) | _placeholder, please help expand!_ |
-| [HPDF_Page_FillStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_FillStroke) | _placeholder, please help expand!_ |
-| [HPDF_Page_Fill](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_Fill) | _placeholder, please help expand!_ |
-| [HPDF_Page_GRestore](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GRestore) | _placeholder, please help expand!_ |
-| [HPDF_Page_GSave](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GSave) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetCMYKFill](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetCMYKFill) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetCMYKStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetCMYKStroke) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetCharSpace](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetCharSpace) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetCurrentFontSize](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetCurrentFontSize) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetCurrentFont](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetCurrentFont) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetCurrentPos2](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetCurrentPos2) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetCurrentPos](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetCurrentPos) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetCurrentTextPos2](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetCurrentTextPos2) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetCurrentTextPos](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetCurrentTextPos) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetDash](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetDash) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetFillingColorSpace](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetFillingColorSpace) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetFlat](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetFlat) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetGMode](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetGMode) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetGStateDepth](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetGStateDepth) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetGrayFill](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetGrayFill) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetGrayStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetGrayStroke) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetHeight](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetHeight) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetHorizontalScalling](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetHorizontalScalling) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetLineCap](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetLineCap) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetLineJoin](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetLineJoin) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetLineWidth](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetLineWidth) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetMiterLimit](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetMiterLimit) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetRGBFill](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetRGBFill) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetRGBStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetRGBStroke) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetStrokingColorSpace](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetStrokingColorSpace) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetTextLeading](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetTextLeading) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetTextMatrix](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetTextMatrix) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetTextRaise](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetTextRaise) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetTextRenderingMode](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetTextRenderingMode) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetTextRise](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetTextRise) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetTransMatrix](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetTransMatrix) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetWidth](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetWidth) | _placeholder, please help expand!_ |
-| [HPDF_Page_GetWordSpace](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetWordSpace) | _placeholder, please help expand!_ |
-| [HPDF_Page_LineTo](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_LineTo) | _placeholder, please help expand!_ |
-| [HPDF_Page_MeasureText](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_MeasureText) | _placeholder, please help expand!_ |
-| [HPDF_Page_MoveTextPos2](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_MoveTextPos2) | _placeholder, please help expand!_ |
-| [HPDF_Page_MoveTextPos](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_MoveTextPos) | _placeholder, please help expand!_ |
-| [HPDF_Page_MoveToNextLine](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_MoveToNextLine) | _placeholder, please help expand!_ |
-| [HPDF_Page_MoveTo](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_MoveTo) | _placeholder, please help expand!_ |
-| [HPDF_Page_Rectangle](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_Rectangle) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetCMYKFill](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetCMYKFill) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetCMYKStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetCMYKStroke) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetCharSpace](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetCharSpace) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetDash](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetDash) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetExtGState](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetExtGState) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetFlat](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetFlat) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetFontAndSize](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetFontAndSize) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetGrayFill](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetGrayFill) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetGrayStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetGrayStroke) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetHeight](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetHeight) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetHorizontalScalling](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetHorizontalScalling) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetLineCap](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetLineCap) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetLineJoin](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetLineJoin) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetLineWidth](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetLineWidth) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetMiterLimit](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetMiterLimit) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetRGBFill](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetRGBFill) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetRGBStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetRGBStroke) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetRotate](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetRotate) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetSize](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetSize) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetSlideShow](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetSlideShow) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetTextLeading](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetTextLeading) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetTextMatrix](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetTextMatrix) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetTextRaise](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetTextRaise) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetTextRenderingMode](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetTextRenderingMode) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetTextRise](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetTextRise) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetWidth](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetWidth) | _placeholder, please help expand!_ |
-| [HPDF_Page_SetWordSpace](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetWordSpace) | _placeholder, please help expand!_ |
-| [HPDF_Page_ShowTextNextLineEx](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_ShowTextNextLineEx) | _placeholder, please help expand!_ |
-| [HPDF_Page_ShowTextNextLine](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_ShowTextNextLine) | _placeholder, please help expand!_ |
-| [HPDF_Page_ShowText](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_ShowText) | _placeholder, please help expand!_ |
-| [HPDF_Page_Stroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_Stroke) | _placeholder, please help expand!_ |
-| [HPDF_Page_TextOut](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_TextOut) | _placeholder, please help expand!_ |
-| [HPDF_Page_TextRect](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_TextRect) | _placeholder, please help expand!_ |
-| [HPDF_Page_TextWidth](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_TextWidth) | _placeholder, please help expand!_ |
-| [HPDF_ReadFromStream](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_ReadFromStream) | _placeholder, please help expand!_ |
-| [HPDF_ResetError](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_ResetError) | _placeholder, please help expand!_ |
-| [HPDF_ResetStream](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_ResetStream) | _placeholder, please help expand!_ |
-| [HPDF_SaveToFile](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SaveToFile) | _placeholder, please help expand!_ |
-| [HPDF_SaveToStream](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SaveToStream) | _placeholder, please help expand!_ |
-| [HPDF_SetCompressionMode](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetCompressionMode) | _placeholder, please help expand!_ |
-| [HPDF_SetCurrentEncoder](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetCurrentEncoder) | _placeholder, please help expand!_ |
-| [HPDF_SetEncryptionMode](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetEncryptionMode) | _placeholder, please help expand!_ |
-| [HPDF_SetInfoAttr](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetInfoAttr) | _placeholder, please help expand!_ |
-| [HPDF_SetInfoDateAttr](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetInfoDateAttr) | _placeholder, please help expand!_ |
-| [HPDF_SetOpenAction](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetOpenAction) | _placeholder, please help expand!_ |
-| [HPDF_SetPageLayout](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetPageLayout) | _placeholder, please help expand!_ |
-| [HPDF_SetPageMode](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetPageMode) | _placeholder, please help expand!_ |
-| [HPDF_SetPagesConfiguration](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetPagesConfiguration) | _placeholder, please help expand!_ |
-| [HPDF_SetPassword](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetPassword) | _placeholder, please help expand!_ |
-| [HPDF_SetPermission](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetPermission) | _placeholder, please help expand!_ |
-| [HPDF_SetViewerPreference](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetViewerPreference) | _placeholder, please help expand!_ |
-| [HPDF_TextAnnot_SetIcon](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_TextAnnot_SetIcon) | _placeholder, please help expand!_ |
-| [HPDF_TextAnnot_SetOpened](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_TextAnnot_SetOpened) | _placeholder, please help expand!_ |
-| [HPDF_UseCNSEncodings](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_UseCNSEncodings) | _placeholder, please help expand!_ |
-| [HPDF_UseCNSFonts](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_UseCNSFonts) | _placeholder, please help expand!_ |
-| [HPDF_UseCNTEncodings](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_UseCNTEncodings) | _placeholder, please help expand!_ |
-| [HPDF_UseCNTFonts](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_UseCNTFonts) | _placeholder, please help expand!_ |
-| [HPDF_UseJPEncodings](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_UseJPEncodings) | _placeholder, please help expand!_ |
-| [HPDF_UseJPFonts](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_UseJPFonts) | _placeholder, please help expand!_ |
-| [HPDF_UseKREncodings](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_UseKREncodings) | _placeholder, please help expand!_ |
-| [HPDF_UseKRFonts](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_UseKRFonts) | _placeholder, please help expand!_ |
+| Function |
+|--------|
+| [HPDF_AddPageLabel](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_AddPageLabel) |
+| [HPDF_AddPage](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_AddPage) |
+| [HPDF_CreateExtGState](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_CreateExtGState) |
+| [HPDF_CreateOutline](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_CreateOutline) |
+| [HPDF_Destination_SetFitBH](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Destination_SetFitBH) |
+| [HPDF_Destination_SetFitBV](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Destination_SetFitBV) |
+| [HPDF_Destination_SetFitB](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Destination_SetFitB) |
+| [HPDF_Destination_SetFitH](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Destination_SetFitH) |
+| [HPDF_Destination_SetFitR](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Destination_SetFitR) |
+| [HPDF_Destination_SetFitV](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Destination_SetFitV) |
+| [HPDF_Destination_SetFit](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Destination_SetFit) |
+| [HPDF_Destination_SetXYZ](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Destination_SetXYZ) |
+| [HPDF_Encoder_GetByteType](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Encoder_GetByteType) |
+| [HPDF_Encoder_GetType](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Encoder_GetType) |
+| [HPDF_Encoder_GetUnicode](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Encoder_GetUnicode) |
+| [HPDF_Encoder_GetWritingMode](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Encoder_GetWritingMode) |
+| [HPDF_ExtGState_SetAlphaFill](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_ExtGState_SetAlphaFill) |
+| [HPDF_ExtGState_SetAlphaStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_ExtGState_SetAlphaStroke) |
+| [HPDF_ExtGState_SetBlendMode](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_ExtGState_SetBlendMode) |
+| [HPDF_Font_GetAscent](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Font_GetAscent) |
+| [HPDF_Font_GetBBox](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Font_GetBBox) |
+| [HPDF_Font_GetCapHeight](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Font_GetCapHeight) |
+| [HPDF_Font_GetDescent](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Font_GetDescent) |
+| [HPDF_Font_GetEncodingName](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Font_GetEncodingName) |
+| [HPDF_Font_GetFontName](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Font_GetFontName) |
+| [HPDF_Font_GetUnicodeWidth](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Font_GetUnicodeWidth) |
+| [HPDF_Font_GetXHeight](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Font_GetXHeight) |
+| [HPDF_Font_MeasureText](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Font_MeasureText) |
+| [HPDF_Font_TextWidth](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Font_TextWidth) |
+| [HPDF_FreeDocAll](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_FreeDocAll) |
+| [HPDF_FreeDoc](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_FreeDoc) |
+| [HPDF_Free](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Free) |
+| [HPDF_GetCurrentEncoder](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetCurrentEncoder) |
+| [HPDF_GetCurrentPage](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetCurrentPage) |
+| [HPDF_GetEncoder](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetEncoder) |
+| [HPDF_GetErrorDetail](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetErrorDetail) |
+| [HPDF_GetError](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetError) |
+| [HPDF_GetFont](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetFont) |
+| [HPDF_GetInfoAttr](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetInfoAttr) |
+| [HPDF_GetPageByIndex](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetPageByIndex) |
+| [HPDF_GetPageLayout](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetPageLayout) |
+| [HPDF_GetPageMode](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetPageMode) |
+| [HPDF_GetStreamSize](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetStreamSize) |
+| [HPDF_GetVersion](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetVersion) |
+| [HPDF_GetViewerPreference](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_GetViewerPreference) |
+| [HPDF_HasDoc](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_HasDoc) |
+| [HPDF_Image_GetBitsPerComponent](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Image_GetBitsPerComponent) |
+| [HPDF_Image_GetColorSpace](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Image_GetColorSpace) |
+| [HPDF_Image_GetHeight](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Image_GetHeight) |
+| [HPDF_Image_GetSize2](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Image_GetSize2) |
+| [HPDF_Image_GetSize](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Image_GetSize) |
+| [HPDF_Image_GetWidth](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Image_GetWidth) |
+| [HPDF_Image_SetColorMask](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Image_SetColorMask) |
+| [HPDF_Image_SetMaskImage](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Image_SetMaskImage) |
+| [HPDF_InsertPage](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_InsertPage) |
+| [HPDF_LinkAnnot_SetBorderStyle](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_LinkAnnot_SetBorderStyle) |
+| [HPDF_LinkAnnot_SetHighlightMode](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_LinkAnnot_SetHighlightMode) |
+| [HPDF_LoadJpegImageFromFile](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_LoadJpegImageFromFile) |
+| [HPDF_LoadPngImageFromFile2](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_LoadPngImageFromFile2) |
+| [HPDF_LoadPngImageFromFile](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_LoadPngImageFromFile) |
+| [HPDF_LoadRawImageFromFile](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_LoadRawImageFromFile) |
+| [HPDF_LoadRawImageFromMem](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_LoadRawImageFromMem) |
+| [HPDF_LoadTTFontFromFile2](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_LoadTTFontFromFile2) |
+| [HPDF_LoadTTFontFromFile](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_LoadTTFontFromFile) |
+| [HPDF_LoadType1FontFromFile](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_LoadType1FontFromFile) |
+| [HPDF_NewDoc](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_NewDoc) |
+| [HPDF_NewEx](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_NewEx) |
+| [HPDF_New](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_New) |
+| [HPDF_Outline_SetDestination](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Outline_SetDestination) |
+| [HPDF_Outline_SetOpened](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Outline_SetOpened) |
+| [HPDF_Page_Arc](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_Arc) |
+| [HPDF_Page_BeginText](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_BeginText) |
+| [HPDF_Page_Circle](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_Circle) |
+| [HPDF_Page_Clip](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_Clip) |
+| [HPDF_Page_ClosePathEofillStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_ClosePathEofillStroke) |
+| [HPDF_Page_ClosePathFillStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_ClosePathFillStroke) |
+| [HPDF_Page_ClosePathStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_ClosePathStroke) |
+| [HPDF_Page_ClosePath](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_ClosePath) |
+| [HPDF_Page_Concat](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_Concat) |
+| [HPDF_Page_CreateDestination](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_CreateDestination) |
+| [HPDF_Page_CreateLinkAnnot](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_CreateLinkAnnot) |
+| [HPDF_Page_CreateTextAnnot](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_CreateTextAnnot) |
+| [HPDF_Page_CreateURILinkAnnot](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_CreateURILinkAnnot) |
+| [HPDF_Page_CurveTo2](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_CurveTo2) |
+| [HPDF_Page_CurveTo3](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_CurveTo3) |
+| [HPDF_Page_CurveTo](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_CurveTo) |
+| [HPDF_Page_DrawImage](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_DrawImage) |
+| [HPDF_Page_Ellipse](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_Ellipse) |
+| [HPDF_Page_EndPath](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_EndPath) |
+| [HPDF_Page_EndText](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_EndText) |
+| [HPDF_Page_Eoclip](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_Eoclip) |
+| [HPDF_Page_EofillStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_EofillStroke) |
+| [HPDF_Page_Eofill](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_Eofill) |
+| [HPDF_Page_ExecuteXObject](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_ExecuteXObject) |
+| [HPDF_Page_FillStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_FillStroke) |
+| [HPDF_Page_Fill](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_Fill) |
+| [HPDF_Page_GRestore](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GRestore) |
+| [HPDF_Page_GSave](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GSave) |
+| [HPDF_Page_GetCMYKFill](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetCMYKFill) |
+| [HPDF_Page_GetCMYKStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetCMYKStroke) |
+| [HPDF_Page_GetCharSpace](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetCharSpace) |
+| [HPDF_Page_GetCurrentFontSize](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetCurrentFontSize) |
+| [HPDF_Page_GetCurrentFont](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetCurrentFont) |
+| [HPDF_Page_GetCurrentPos2](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetCurrentPos2) |
+| [HPDF_Page_GetCurrentPos](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetCurrentPos) |
+| [HPDF_Page_GetCurrentTextPos2](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetCurrentTextPos2) |
+| [HPDF_Page_GetCurrentTextPos](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetCurrentTextPos) |
+| [HPDF_Page_GetDash](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetDash) |
+| [HPDF_Page_GetFillingColorSpace](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetFillingColorSpace) |
+| [HPDF_Page_GetFlat](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetFlat) |
+| [HPDF_Page_GetGMode](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetGMode) |
+| [HPDF_Page_GetGStateDepth](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetGStateDepth) |
+| [HPDF_Page_GetGrayFill](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetGrayFill) |
+| [HPDF_Page_GetGrayStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetGrayStroke) |
+| [HPDF_Page_GetHeight](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetHeight) |
+| [HPDF_Page_GetHorizontalScalling](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetHorizontalScalling) |
+| [HPDF_Page_GetLineCap](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetLineCap) |
+| [HPDF_Page_GetLineJoin](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetLineJoin) |
+| [HPDF_Page_GetLineWidth](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetLineWidth) |
+| [HPDF_Page_GetMiterLimit](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetMiterLimit) |
+| [HPDF_Page_GetRGBFill](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetRGBFill) |
+| [HPDF_Page_GetRGBStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetRGBStroke) |
+| [HPDF_Page_GetStrokingColorSpace](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetStrokingColorSpace) |
+| [HPDF_Page_GetTextLeading](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetTextLeading) |
+| [HPDF_Page_GetTextMatrix](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetTextMatrix) |
+| [HPDF_Page_GetTextRaise](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetTextRaise) |
+| [HPDF_Page_GetTextRenderingMode](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetTextRenderingMode) |
+| [HPDF_Page_GetTextRise](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetTextRise) |
+| [HPDF_Page_GetTransMatrix](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetTransMatrix) |
+| [HPDF_Page_GetWidth](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetWidth) |
+| [HPDF_Page_GetWordSpace](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_GetWordSpace) |
+| [HPDF_Page_LineTo](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_LineTo) |
+| [HPDF_Page_MeasureText](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_MeasureText) |
+| [HPDF_Page_MoveTextPos2](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_MoveTextPos2) |
+| [HPDF_Page_MoveTextPos](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_MoveTextPos) |
+| [HPDF_Page_MoveToNextLine](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_MoveToNextLine) |
+| [HPDF_Page_MoveTo](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_MoveTo) |
+| [HPDF_Page_Rectangle](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_Rectangle) |
+| [HPDF_Page_SetCMYKFill](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetCMYKFill) |
+| [HPDF_Page_SetCMYKStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetCMYKStroke) |
+| [HPDF_Page_SetCharSpace](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetCharSpace) |
+| [HPDF_Page_SetDash](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetDash) |
+| [HPDF_Page_SetExtGState](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetExtGState) |
+| [HPDF_Page_SetFlat](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetFlat) |
+| [HPDF_Page_SetFontAndSize](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetFontAndSize) |
+| [HPDF_Page_SetGrayFill](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetGrayFill) |
+| [HPDF_Page_SetGrayStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetGrayStroke) |
+| [HPDF_Page_SetHeight](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetHeight) |
+| [HPDF_Page_SetHorizontalScalling](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetHorizontalScalling) |
+| [HPDF_Page_SetLineCap](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetLineCap) |
+| [HPDF_Page_SetLineJoin](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetLineJoin) |
+| [HPDF_Page_SetLineWidth](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetLineWidth) |
+| [HPDF_Page_SetMiterLimit](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetMiterLimit) |
+| [HPDF_Page_SetRGBFill](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetRGBFill) |
+| [HPDF_Page_SetRGBStroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetRGBStroke) |
+| [HPDF_Page_SetRotate](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetRotate) |
+| [HPDF_Page_SetSize](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetSize) |
+| [HPDF_Page_SetSlideShow](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetSlideShow) |
+| [HPDF_Page_SetTextLeading](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetTextLeading) |
+| [HPDF_Page_SetTextMatrix](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetTextMatrix) |
+| [HPDF_Page_SetTextRaise](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetTextRaise) |
+| [HPDF_Page_SetTextRenderingMode](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetTextRenderingMode) |
+| [HPDF_Page_SetTextRise](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetTextRise) |
+| [HPDF_Page_SetWidth](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetWidth) |
+| [HPDF_Page_SetWordSpace](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_SetWordSpace) |
+| [HPDF_Page_ShowTextNextLineEx](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_ShowTextNextLineEx) |
+| [HPDF_Page_ShowTextNextLine](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_ShowTextNextLine) |
+| [HPDF_Page_ShowText](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_ShowText) |
+| [HPDF_Page_Stroke](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_Stroke) |
+| [HPDF_Page_TextOut](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_TextOut) |
+| [HPDF_Page_TextRect](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_TextRect) |
+| [HPDF_Page_TextWidth](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_Page_TextWidth) |
+| [HPDF_ReadFromStream](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_ReadFromStream) |
+| [HPDF_ResetError](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_ResetError) |
+| [HPDF_ResetStream](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_ResetStream) |
+| [HPDF_SaveToFile](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SaveToFile) |
+| [HPDF_SaveToStream](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SaveToStream) |
+| [HPDF_SetCompressionMode](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetCompressionMode) |
+| [HPDF_SetCurrentEncoder](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetCurrentEncoder) |
+| [HPDF_SetEncryptionMode](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetEncryptionMode) |
+| [HPDF_SetInfoAttr](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetInfoAttr) |
+| [HPDF_SetInfoDateAttr](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetInfoDateAttr) |
+| [HPDF_SetOpenAction](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetOpenAction) |
+| [HPDF_SetPageLayout](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetPageLayout) |
+| [HPDF_SetPageMode](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetPageMode) |
+| [HPDF_SetPagesConfiguration](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetPagesConfiguration) |
+| [HPDF_SetPassword](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetPassword) |
+| [HPDF_SetPermission](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetPermission) |
+| [HPDF_SetViewerPreference](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_SetViewerPreference) |
+| [HPDF_TextAnnot_SetIcon](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_TextAnnot_SetIcon) |
+| [HPDF_TextAnnot_SetOpened](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_TextAnnot_SetOpened) |
+| [HPDF_UseCNSEncodings](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_UseCNSEncodings) |
+| [HPDF_UseCNSFonts](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_UseCNSFonts) |
+| [HPDF_UseCNTEncodings](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_UseCNTEncodings) |
+| [HPDF_UseCNTFonts](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_UseCNTFonts) |
+| [HPDF_UseJPEncodings](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_UseJPEncodings) |
+| [HPDF_UseJPFonts](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_UseJPFonts) |
+| [HPDF_UseKREncodings](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_UseKREncodings) |
+| [HPDF_UseKRFonts](https://github.com/libharu/libharu/wiki/API%3A-Document#wiki-HPDF_UseKRFonts) |
