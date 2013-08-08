@@ -7,7 +7,7 @@ list-keep returns list element(s) that meet condition.
 | cnd | Condition for a list item to be kept |
 
 ### Example
-Example 1: Retrieve all values <3 from a list
+Example 1: Retrieve all values <=3 from a list
 
     > (list-keep (list 7 1 8 2 9 3 2 5) (lambda (l) (<= l 3)))
     (1 2 3 2)
