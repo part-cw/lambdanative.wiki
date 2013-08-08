@@ -1,14 +1,13 @@
 # [(glgui-modal-set! v)](../blob/master/modules/ln_glgui/glgui.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+This function toggles display and input for all widgets with modal flags set to true. In modal mode all modal widgets are active, while other widgets remain visible by do not take input.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| v | Turn modal mode on (`#t`) or off (`#f`) |
 
 ### Example
 
-This is the example
-
+```
+(glgui-modal-set! #t)
+```
