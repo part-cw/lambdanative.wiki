@@ -33,9 +33,9 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(flo n)](Function-59) | Change a number to a floating point value |
 | [(host-ipaddr . name)](Function-60) | Returns host ip4 address as a u8vector |
 | [(ipaddr->string addr)](Function-61) | Convert an u8vector ip4 to a string ip4 address |
-| [(foldr f base lst)](Function-62) | _placeholder, please help expand!_ |
-| [(scale lst k)](Function-63) | _placeholder, please help expand!_ |
-| [(offset lst k)](Function-64) | _placeholder, please help expand!_ |
+| [(foldr f base lst)](Function-62) | Fold a list to the right |
+| [(scale lst k)](Function-63) | Scales a list. (Multiply each element by k) |
+| [(offset lst k)](Function-64) | Offsets a list (Adds k to each element) |
 | [(sum-of-squares lst)](Function-65) | _placeholder, please help expand!_ |
 | [(sum lst)](Function-66) | _placeholder, please help expand!_ |
 | [(product lst)](Function-67) | _placeholder, please help expand!_ |
