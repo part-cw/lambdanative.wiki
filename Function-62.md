@@ -1,14 +1,14 @@
 # [(foldr f base lst)](../blob/master/modules/ln_core/list-stats.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+foldr folds a list to the right
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| f | Operation to be performed |
+| base | starting value |
+| lst | The list to operate on |
 
 ### Example
+Example 1: The definitions of sum and product
 
-This is the example
-
+    (define (sum lst) (foldr + 0 lst))
+    (define (product lst) (foldr * 1 lst))
