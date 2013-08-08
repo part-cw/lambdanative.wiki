@@ -1,14 +1,19 @@
 # [(glgui-get g id . fb)](../blob/master/modules/ln_glgui/widget.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+This function is used to return state parameter store in a GUI context.
 
 |Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+|--------|-------------|
+| g | GUI context handle |
+| id | parameter symbol identifier |
+| fb | Optional fallback parameter to be returned if undefined |
 
 ### Example
 
-This is the example
-
+```
+> (glgui-get mygui 'myguistate 'undefined)
+'undefined
+> (glgui-set! mygui 'myguistate 12)
+> (glgui-get mygui 'myguistate 'undefined)
+12
+```
