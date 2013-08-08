@@ -4,6 +4,8 @@ The `graph` module is a Scheme-based implementation of the public domain C-Graph
 plotting library. It is intended for generation of scientific graphs. The engine is
 designed to support multiple output backends. Currently only PDF is implemented.
 
+Simple examples of usage can be found [here](../blob/master/modules/graph/examples).
+
 ### Functions in this module:
 
 | Function | Short Description |
@@ -54,4 +56,3 @@ designed to support multiple output backends. Currently only PDF is implemented.
 | (graph-solidbox g x1 y1 x2 y2)  | Draw filled box |  
 | (graph-triangle g x1 y1 x2 y2 x3 y3) | Draw triangle |
 | (graph-solidtriangle g x1 y1 x2 y2 x3 y3) | Draw solid triangle |
-
