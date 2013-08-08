@@ -1,14 +1,13 @@
 # [(scale lst k)](../blob/master/modules/ln_core/list-stats.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+scale scales a list by multiplying each element by a number.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| lst | The list to be scaled |
+| k | The scaling factor |
 
 ### Example
+Example 1: Scale a list by 5
 
-This is the example
-
+    > (scale '(1 2 3 4 5) 5)
+    (5 10 15 20 25)
