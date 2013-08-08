@@ -53,7 +53,7 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(make-list n elem)](Function-79) | Makes a list of n repeated elements |
 | [(list-head l k)](Function-80) | Return the first n elements of list |
 | [(list-keep lst cnd)](Function-81) | Return list element(s) that meet condition |
-| [(maps fcn lst)](Function-82) | _placeholder, please help expand!_ |
+| [(maps fcn lst)](Function-82) | Behaves like map but removes empty lists |
 | [(list-interpolate lst x0)](Function-83) | _placeholder, please help expand!_ |
 | [(list-resample lst n)](Function-84) | _placeholder, please help expand!_ |
 | [(sublist lst start end)](Function-85) | _placeholder, please help expand!_ |
