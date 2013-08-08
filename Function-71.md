@@ -1,5 +1,5 @@
 # [(third-quartile lst)](../blob/master/modules/ln_core/list-stats.scm)
-third-quartile returns of the third quartile of the list, the point at which 25% of the list is greater than.
+third-quartile returns of the third quartile of the list, the point at which 25% of the list is greater than it.
 
 **Note**: If the length of the list is not a multiple of 4, it will be slightly less than 25% of the list that is greater.
 
