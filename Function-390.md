@@ -1,14 +1,27 @@
 # [(redcap-export-file host token record field . xargs)](../blob/master/modules/redcap/redcap.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+redcap-export-file returns a u8vector of a file exported from a REDCap project
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| host | Server hostname |
+| token | Authentication token (project and user specific!) |
+| record | Primary id of record |
+| field | Field variable name for which the file to be downloaded |
+| _xargs_ | Optional: Additional parameters, such as 'event or 'form can be specified here |
 
 ### Example
+Example 1: Export a file from a project.
 
-This is the example
-
+    > ;;Testing Export File function
+    > (define redcap:token "54CC....CC10")
+    > (define redcap:hostname "redcap.INSTITUTIONNAME.ca")
+    > (let ((fileout (redcap-export-file redcap:hostname redcap:token "4" "file2")))
+        (if (string? fileout) (display fileout))
+        (if (list? fileout) (display (u8vector->string (cadr fileout)))))
+    There is no file to download for this record
+    > (let ((fileout (redcap-export-file redcap:hostname redcap:token "1" "file2")))
+        (if (string? fileout) (display fileout))
+        (if (list? fileout) (display (u8vector->string (cadr fileout)))))
+    "Name","Color","Number"
+    "Sven","red",3
+    "Tom","green",44
