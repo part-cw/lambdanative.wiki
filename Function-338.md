@@ -5,7 +5,7 @@ This function is used to return state parameter store in a GUI context.
 |Parameter | Description |
 |--------|-------------|
 | g | GUI context handle |
-| id | parameter symbol identifier |
+| id | Parameter symbol identifier |
 | fb | Optional fallback parameter to be returned if undefined |
 
 ### Example
