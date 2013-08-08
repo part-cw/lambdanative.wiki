@@ -1,14 +1,20 @@
 # [(redcap-import-file host token record field filename . xargs)](../blob/master/modules/redcap/redcap.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+redcap-import-file uploads a file to a REDCap project
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| host | Server hostname |
+| token | Authentication token (project and user specific!) |
+| record | Primary id of record |
+| field | Field variable name for which the file is uploaded |
+| filename | Name of the file being uploaded. Used for auditing |
+| _xargs_ | Optional: Additional parameters, such as 'event or 'form can be specified here |
 
 ### Example
+Example 1: Importing a file to a project.
 
-This is the example
-
+    > ;;Testing Import File function
+    > (define redcap:token "54CC....CC10")
+    > (define redcap:hostname "redcap.INSTITUTIONNAME.ca")
+    > (redcap-import-file redcap:hostname redcap:token "1" "file2" "data.csv")
+    #f
