@@ -29,10 +29,10 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(float->string x p)](Function-55) | Convert number to string, specifying the maximum number of digits after the decimal point |
 | [(float->zeropaddedstring x p)](Function-56) | Convert a number to string, specifying the exact number of digits after the decimal point |
 | [(float->choppedstring v p)](Function-57) | Convert number to string, specifying the exact string-length |
-| [(fix n)](Function-58) | _placeholder, please help expand!_ |
-| [(flo n)](Function-59) | _placeholder, please help expand!_ |
-| [(host-ipaddr . name)](Function-60) | _placeholder, please help expand!_ |
-| [(ipaddr->string addr)](Function-61) | _placeholder, please help expand!_ |
+| [(fix n)](Function-58) | Change a number to a fixed point value |
+| [(flo n)](Function-59) | Change a number to a floating point value |
+| [(host-ipaddr . name)](Function-60) | Returns host ip4 address as a u8vector |
+| [(ipaddr->string addr)](Function-61) | Convert an u8vector ip4 to a string ip4 address |
 | [(foldr f base lst)](Function-62) | _placeholder, please help expand!_ |
 | [(scale lst k)](Function-63) | _placeholder, please help expand!_ |
 | [(offset lst k)](Function-64) | _placeholder, please help expand!_ |
