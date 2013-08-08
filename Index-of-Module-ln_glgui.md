@@ -6,8 +6,6 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | Function | Short Description |
 |----------|-------------------|
 | [(glgui-battery g x y w h v)](Function-289) | Adds a battery icon to the screen |
-| [(gui-battery g . args)](Function-290) | _placeholder, please help expand!_ |
-| [(gui-box g . args)](Function-291) | _placeholder, please help expand!_ |
 | [(glgui-box g x y w h c)](Function-292) | Plots a filled rectangle in color c |
 | [(glgui-box-dragable g x y w h color cb)](Function-293) | A special version of glgui-box that triggers a callback when dragged |
 | [(glgui-dropdown-box g x y w h lst fnt color bgcolor)](Function-448) | Dropdown box widget for choosing from a list of items |
@@ -15,7 +13,6 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-button-arrow-string g x y w h l str fnt callback)](Function-295) | Creates a clickable arrow button with a string label |
 | [(glgui-button g x y w h img callback)](Function-296) | Creates a button with an image texture. Supports toggle buttons with a list of images |
 | [(glgui-button-string g x y w h str fnt callback . icon)](Function-297) | Creates a button with a string label. Supports toggle buttons using a list of strings. |
-| [(gui-button g . args)](Function-298) | _placeholder, please help expand!_ |
 | [(glgui-chat g x y w h dh lst fnt cb)](Function-299) |  Adds a chat dialog (list) to the screen |
 | [(glgui-container g x y w h)](Function-300) | Minimal container widget. Used to move or hide many grouped elements together. |
 | [(glgui-datewheels g x y w h datemin datemax colorvalue colorshade numfont1 numfont2 monthfont1 monthfont2)](Function-301) | Creates a date entry widget with YYYY MM DD wheels |
@@ -28,10 +25,8 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-height-get)](Function-307) | Get GUI height |
 | [(glgui-event guis t x0 y0)](Function-311) | Propagates an input event through all widgets of a given gui or guis |
 | [(glgui-image g x y w h image color . bgcolor)](Function-312) | Creates an image with given dimensions |
-| [(gui-image g . args)](Function-313) | _placeholder, please help expand!_ |
 | [(glgui-keypad g x y w h fnt . keypad)](Function-314) | A simple keypad/keyboard widget |
 | [(glgui-label g x y w h label fnt color . bgcolor)](Function-315) | Create a label widget from a string |
-| [(gui-label g . args)](Function-316) | _placeholder, please help expand!_ |
 | [(glgui-inputlabel g x y w h label fnt color . bgcolor)](Function-317) | Create a label widget from a string, which takes focus on being clicked, thus makes it changeable |
 | [(glgui-label-wrapped g x y w h label fnt color . bgcolor)](Function-318) | Create a wrapping label widget from a string |
 | [(glgui-list g x y w h dh lst cb . kcb)](Function-319) | Creates a list containing elements composed of other widgets. |
@@ -62,4 +57,3 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-widget-get-dyn g w id)](Function-344) | Extracts dynamic parameters, such as procedures, from a widget |
 | [(glgui-widget-set! g w id val)](Function-345) | Sets a parameter of a widget |
 | [(glgui-widget-setglobal! g id val)](Function-346) | Sets a parameter for all widget in a given gui |
-| [(gui-widget-set! w . args)](Function-347) | _placeholder, please help expand!_ |
