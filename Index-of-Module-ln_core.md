@@ -36,16 +36,16 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(foldr f base lst)](Function-62) | Fold a list to the right |
 | [(scale lst k)](Function-63) | Scales a list. (Multiply each element by k) |
 | [(offset lst k)](Function-64) | Offsets a list (Adds k to each element) |
-| [(sum-of-squares lst)](Function-65) | _placeholder, please help expand!_ |
-| [(sum lst)](Function-66) | _placeholder, please help expand!_ |
-| [(product lst)](Function-67) | _placeholder, please help expand!_ |
-| [(mean lst)](Function-68) | _placeholder, please help expand!_ |
-| [(median lst)](Function-69) | _placeholder, please help expand!_ |
-| [(first-quartile lst)](Function-70) | _placeholder, please help expand!_ |
-| [(third-quartile lst)](Function-71) | _placeholder, please help expand!_ |
-| [(interquartile lst)](Function-72) | _placeholder, please help expand!_ |
-| [(variance lst)](Function-73) | _placeholder, please help expand!_ |
-| [(std lst)](Function-74) | _placeholder, please help expand!_ |
+| [(sum-of-squares lst)](Function-65) | Sum of squares in a list |
+| [(sum lst)](Function-66) | Sum list |
+| [(product lst)](Function-67) | Product of a list |
+| [(mean lst)](Function-68) | Mean of a list |
+| [(median lst)](Function-69) | Median of a list |
+| [(first-quartile lst)](Function-70) | Returns the first quartile of the list |
+| [(third-quartile lst)](Function-71) | Returns the third quartile of the list |
+| [(interquartile lst)](Function-72) | Difference between the first and third quartiles |
+| [(variance lst)](Function-73) | Variance of a list |
+| [(std lst)](Function-74) | Standard deviation of a list |
 | [(rms lst)](Function-75) | _placeholder, please help expand!_ |
 | [(list-normalize lst)](Function-76) | _placeholder, please help expand!_ |
 | [(list-min lst)](Function-77) | _placeholder, please help expand!_ |
