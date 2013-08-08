@@ -4,7 +4,7 @@ float->zeropaddedstring converts a float to string. This version always shows _p
 |Parameter | Description |
 |:--------:|-------------|
 | x | Floating point number |
-| p | Precision
+| p | Precision |
 
 ### Example
 Example 1: Convert the number 100.513 to a string with 2 digits of precision
