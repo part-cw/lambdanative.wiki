@@ -46,10 +46,10 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(interquartile lst)](Function-72) | Difference between the first and third quartiles |
 | [(variance lst)](Function-73) | Variance of a list |
 | [(std lst)](Function-74) | Standard deviation of a list |
-| [(rms lst)](Function-75) | _placeholder, please help expand!_ |
-| [(list-normalize lst)](Function-76) | _placeholder, please help expand!_ |
-| [(list-min lst)](Function-77) | _placeholder, please help expand!_ |
-| [(list-max lst)](Function-78) | _placeholder, please help expand!_ |
+| [(rms lst)](Function-75) | Root mean square or quadratic mean of a list |
+| [(list-normalize lst)](Function-76) | Normalize a list |
+| [(list-min lst)](Function-77) | Smallest element of the list |
+| [(list-max lst)](Function-78) | Largest element of a list |
 | [(make-list n elem)](Function-79) | _placeholder, please help expand!_ |
 | [(list-head l k)](Function-80) | _placeholder, please help expand!_ |
 | [(list-keep lst cnd)](Function-81) | _placeholder, please help expand!_ |
