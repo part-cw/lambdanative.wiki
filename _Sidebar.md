@@ -30,7 +30,7 @@
 + [[settings|Index-of-Module-settings]]
 + [[watchdog|Index-of-Module-watchdog]]
 
-###Plugins###
+### [[Plugins|Source Plugins]] ###
 
 + [[dse|Plugin-dse]]
 + [[rawoutput|Plugin-rawoutput]]
