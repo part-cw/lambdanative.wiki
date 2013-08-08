@@ -51,7 +51,7 @@ A number of tools are needed to support the framework.
 Please ensure that these are installed on your system:
 
 * `wget` for pulling library code from the net
-* `freetype` for rendering vector fonts
+* `libfreetype` for rendering vector fonts
 * `netpbm` and `ImageMagick` for misc pixmap manipulation
 * `ghostscript` for converting vector artwork
 * `cmake` for generating XCode projects
