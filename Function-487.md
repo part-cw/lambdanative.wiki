@@ -2,12 +2,12 @@
 
 Places a marker at the designated position. There are 5 different markers, selectable by the type
 parameter. The size of the marker (in points) is also selectable. These are the marker types:
-+GRAPH_OPENCIRCLE
-+GRAPH_SOLIDCIRCLE
-+GRAPH_OPENBOX
-+GRAPH_SOLIDBOX
-+GRAPH_OPENTRIANGLE
-+GRAPH_SOLIDTRIANGLE
++ GRAPH_OPENCIRCLE
++ GRAPH_SOLIDCIRCLE
++ GRAPH_OPENBOX
++ GRAPH_SOLIDBOX
++ GRAPH_OPENTRIANGLE
++ GRAPH_SOLIDTRIANGLE
 
 |Parameter | Description |
 |--------|-------------|
