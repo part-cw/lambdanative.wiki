@@ -1,13 +1,15 @@
 # [(graph-setcoord g t)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+This function sets the currently active coordinate system to either the x- and y-axes (GRAPH_AXIS) or the physical coordinates of the devices (GRAPH_PHYS).
 
 |Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+|--------|-------------|
+| g | graph context |
+| t | coordinate type, GRAPH_AXIS or GRAPH_PHYS |
 
 ### Example
 
-This is the example
+```
+(graph-setcoord g GRAPH_PHYS)
+```
+
