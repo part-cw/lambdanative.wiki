@@ -1,13 +1,20 @@
 # [(graph-closepathstroke g)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+Closes the current defined path by inserting a line to the last graph-move or graph-rmove position, and strokes the path. 
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| g | graph context |
 
 ### Example
 
-This is the example
+Draw a red box using the path operations:
+
+```
+(graph-color g Red)
+(graph-moveto g -0.5 -0.5)
+(graph-lineto g 0.5 -0.5)
+(graph-lineto g 0.5 0.5)
+(graph-lineto g -0.5 0.5)
+(graph-closepathstroke g)
+```
