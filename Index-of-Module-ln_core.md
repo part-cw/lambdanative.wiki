@@ -117,16 +117,14 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | (add-duration time1 duration) | _SRFI-19_: The time resulting from adding time-duration to time1 |
 | (subtract-duration time1 duration) | _SRFI-19_: The time resulting from subtracting time-duration to time1 |
 | (time-tai->time-utc time-in) | _SRFI-19_: Convert TAI time to UTC time |
-| (time-utc->time-tai time-in) | _SRFI-19_: Convert UTC time to TAI time.  |
-| (time-monotonic->time-utc time-in) | _SRFI-19_: Convert monotonic time to UTC time. |
-| (time-monotonic->time-tai time-in) | _SRFI-19_: Convert monotonic time to TAI time. |
-| [(time-utc->time-monotonic time-in)](Function-156) | _placeholder, please help expand!_ |
-| [(time-utc->time-monotonic! time-in)](Function-157) | _placeholder, please help expand!_ |
-| [(time-tai->time-monotonic time-in)](Function-158) | _placeholder, please help expand!_ |
-| [(time-tai->time-monotonic! time-in)](Function-159) | _placeholder, please help expand!_ |
-| [(time-tai->date time . tz-offset)](Function-160) | _placeholder, please help expand!_ |
-| [(time-utc->date time . tz-offset)](Function-161) | _placeholder, please help expand!_ |
-| [(time-monotonic->date time . tz-offset)](Function-162) | _placeholder, please help expand!_ |
+| (time-utc->time-tai time-in) | _SRFI-19_: Convert UTC time to TAI time  |
+| (time-monotonic->time-utc time-in) | _SRFI-19_: Convert monotonic time to UTC time |
+| (time-monotonic->time-tai time-in) | _SRFI-19_: Convert monotonic time to TAI time |
+| (time-utc->time-monotonic time-in) | _SRFI-19_: Convert UTC time to monotonic time |
+| (time-tai->time-monotonic time-in) | _SRFI-19_: Convert TAI time to monotonic time |
+| (time-tai->date time . tz-offset) | _SRFI-19_: Convert TAI time to date, using time zone offset|
+| (time-utc->date time . tz-offset) | _SRFI-19_: Convert UTC time to date, using time zone offset |
+| (time-monotonic->date time . tz-offset) | _SRFI-19_: Convert monotonic time to date, using time zone offset |
 | [(date->time-utc date)](Function-163) | _placeholder, please help expand!_ |
 | [(date->time-tai d)](Function-164) | _placeholder, please help expand!_ |
 | [(date->time-monotonic date)](Function-165) | _placeholder, please help expand!_ |
