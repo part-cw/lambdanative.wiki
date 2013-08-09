@@ -153,14 +153,14 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | (current-modified-julian-day) | _SRFI-19_: Current Modified Julian Day |
 | (date->string date .  format-string) | _SRFI-19_: Converts a date to a string, using the format string |
 | (string->date input-string template-string) | _SRFI-19_: Converts an input string to a date, using the template string |
-| [(string->seconds str fmt . tz0)](Function-191) | _placeholder, please help expand!_ |
-| [(seconds->string sec0 fmt . tz0)](Function-192) | _placeholder, please help expand!_ |
-| [(localseconds->string sec fmt)](Function-193) | _placeholder, please help expand!_ |
-| [(time->string t fmt)](Function-194) | _placeholder, please help expand!_ |
-| [(secondselapsed->string arg1 . arg2)](Function-195) | _placeholder, please help expand!_ |
-| [(time->timestamp arg1)](Function-196) | _placeholder, please help expand!_ |
-| [(seconds->timestamp arg1)](Function-197) | _placeholder, please help expand!_ |
-| [(current-time-seconds)](Function-198) | _placeholder, please help expand!_ |
+| [(string->seconds str fmt . tz0)](Function-191) | Convert a string with the given format into seconds |
+| [(seconds->string sec0 fmt . tz0)](Function-192) | Convert seconds to string, specified in format |
+| [(localseconds->string sec fmt)](Function-193) | Convert seconds to string, specified in format. Uses UTC, e.g. for relative times |
+| [(time->string t fmt)](Function-194) | Convert time to string |
+| [(secondselapsed->string arg1 . arg2)](Function-195) | Returns time string in hh:mm:ss format |
+| [(time->timestamp arg1)](Function-196) | Convert time to `YYMMDD-hhmmss` string |
+| [(seconds->timestamp arg1)](Function-197) | Convert time in seconds to `YYMMDD-hhmmss` string |
+| [(current-time-seconds)](Function-198) | Returns the current time in seconds (Unix epoch) |
 | [(u8data)](Function-199) | _placeholder, please help expand!_ |
 | [(u8vector->u8data v . l)](Function-200) | _placeholder, please help expand!_ |
 | [(subu8data data start end)](Function-201) | _placeholder, please help expand!_ |
