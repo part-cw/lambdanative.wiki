@@ -116,14 +116,10 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | (time-difference time1 time2) | _SRFI-19_: The time-duration between time1 and time2 |
 | (add-duration time1 duration) | _SRFI-19_: The time resulting from adding time-duration to time1 |
 | (subtract-duration time1 duration) | _SRFI-19_: The time resulting from subtracting time-duration to time1 |
-| [(time-tai->time-utc time-in)](Function-148) | _placeholder, please help expand!_ |
-| [(time-tai->time-utc! time-in)](Function-149) | _placeholder, please help expand!_ |
-| [(time-utc->time-tai time-in)](Function-150) | _placeholder, please help expand!_ |
-| [(time-utc->time-tai! time-in)](Function-151) | _placeholder, please help expand!_ |
-| [(time-monotonic->time-utc time-in)](Function-152) | _placeholder, please help expand!_ |
-| [(time-monotonic->time-utc! time-in)](Function-153) | _placeholder, please help expand!_ |
-| [(time-monotonic->time-tai time-in)](Function-154) | _placeholder, please help expand!_ |
-| [(time-monotonic->time-tai! time-in)](Function-155) | _placeholder, please help expand!_ |
+| (time-tai->time-utc time-in) | _SRFI-19_: Convert TAI time to UTC time |
+| (time-utc->time-tai time-in) | _SRFI-19_: Convert UTC time to TAI time.  |
+| (time-monotonic->time-utc time-in) | _SRFI-19_: Convert monotonic time to UTC time. |
+| (time-monotonic->time-tai time-in) | _SRFI-19_: Convert monotonic time to TAI time. |
 | [(time-utc->time-monotonic time-in)](Function-156) | _placeholder, please help expand!_ |
 | [(time-utc->time-monotonic! time-in)](Function-157) | _placeholder, please help expand!_ |
 | [(time-tai->time-monotonic time-in)](Function-158) | _placeholder, please help expand!_ |
