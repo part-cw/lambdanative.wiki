@@ -1,12 +1,14 @@
 # [(graph-line g x1 y1 x2 y2)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
+This function draws a line between points (x1,y1) and (x2,y2).
 
 This is the description
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| g | graph context |
+| x1, y1 | line start point |
+| x2, y2 | line end point |
 
 ### Example
 
