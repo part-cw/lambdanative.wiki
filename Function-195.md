@@ -4,7 +4,7 @@ secondselapsed->string returns time string in hh:mm:ss format. Useful in clock d
 |Parameter | Description |
 |:--------:|-------------|
 | arg1 | Relative time in seconds |
-| _arg2_ | Optional: Time format, such as "hh:mm")
+| _arg2_ | Optional: Time format, such as "hh:mm") |
 
 ### Example
 Example 1: Clock value of 1234 seconds
