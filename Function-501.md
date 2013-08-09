@@ -11,5 +11,5 @@ This function draws vertical centred text at the specified location.
 ### Example
 
 ```
-(graph-vtextcenter g -0.8 0. "vtextcenter")
+(graph-vtextcenter g -0.8 0. "my text here")
 ```
