@@ -132,13 +132,13 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | (date-year-day date) | _SRFI-19_: The ordinal day of the year of this date. January 1 is 1, etc |
 | (date-week-day date) | _SRFI-19_: The day of the week of this date, where Sunday=0 |
 | (date-week-number date day-of-week-starting-week) | _SRFI-19_: The ordinal week of the year which holds this date, ignoring a first partial week |
-| [(current-date . tz-offset)](Function-170) | _placeholder, please help expand!_ |
-| [(date->julian-day date)](Function-171) | _placeholder, please help expand!_ |
-| [(date->modified-julian-day date)](Function-172) | _placeholder, please help expand!_ |
-| [(time-utc->julian-day time)](Function-173) | _placeholder, please help expand!_ |
-| [(time-utc->modified-julian-day time)](Function-174) | _placeholder, please help expand!_ |
-| [(time-tai->julian-day time)](Function-175) | _placeholder, please help expand!_ |
-| [(time-tai->modified-julian-day time)](Function-176) | _placeholder, please help expand!_ |
+| (current-date . tz-offset) | _SRFI-19_: Date corresponding to the current UTC time |
+| (date->julian-day date)] | _SRFI-19_: Convert date to Julian Day |
+| (date->modified-julian-day date) | _SRFI-19_: Convert date to Modified Julian Day |
+| (time-utc->julian-day time) | _SRFI-19_: Convert UTC time to Julian Day  |
+| (time-utc->modified-julian-day time) | _SRFI-19_: Convert UTC time to Modified Julian Day |
+| (time-tai->julian-day time) | _SRFI-19_: Convert TAI time to Julian Day |
+| (time-tai->modified-julian-day time) | _SRFI-19_: Convert TAI time to Modified Julian Day |
 | [(time-monotonic->julian-day time)](Function-177) | _placeholder, please help expand!_ |
 | [(time-monotonic->modified-julian-day time)](Function-178) | _placeholder, please help expand!_ |
 | [(julian-day->time-utc jdn)](Function-179) | _placeholder, please help expand!_ |
