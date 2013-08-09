@@ -12,32 +12,4 @@ The ln_audio module will play Waveform Audio File Format (wav) sound files. The 
 | [(rtaudio-start flag volume)](Function 512)| Starts the real-time audio subsystem |
 | [(rtaudio-stop)](Function 511)| Stops the real-time audio subsystem |
 
-### Examples
 
-File playback (assumes audio file "mysound.wav" in application `./sounds` subdirectory):
-
-```
-..
-(audiofile-init)
-(define mysound (audiofile-load "mysound")
-(audiofile-play mysound)
-..
-```
-
-Real-time audio example (straight echo of input to output):
-
-```
-(c-declare  #<<end-of-c-declare
-void rtaudio_register(void (*)(int), void (*)(float), void (*)(float*,float*));
-float buffer;
-void my_realtime_init(int flag) { buffer=0; }  
-void my_realtime_input(float v) { buffer=v; }  
-void my_realtime_output(float *v1,float *v2) { *v1=*v2=buffer; } 
-end-of-c-declare
-)
-..
-(c-initialize "rtaudio_register(my_realtime_init,my_realtime_input,my_realtime_output);")
-..
-(rtaudio-start 1 1.0)
-..
-```
