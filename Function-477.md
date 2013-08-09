@@ -1,13 +1,17 @@
 # [(graph-font g fn fs)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
+This function selects the text size and font face to use for subsequent text.
 
 This is the description
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| g | graph context |
+| fn | font face |
+| fs | font size in dpi |
 
 ### Example
 
-This is the example
+```
+(graph-font g "Helvetica" 12)
+```
