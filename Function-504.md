@@ -1,13 +1,14 @@
-# [(graph-xlabel g v)](../blob/master/modules/graph/graph.scm)
+# [(graph-xlabel g s)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+This function sets the x axis label.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| g | graph context |
+| s | label string |
 
 ### Example
 
-This is the example
+```
+(graph-xlabel g "X coordinate")
+```
