@@ -1,14 +1,15 @@
 # [(time->string t fmt)](../blob/master/modules/ln_core/time.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+time->string converts a time object to a string.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| t | Time object to be converted |
+| fmt | Output string format.  Accepting printf % notation and SRFI-19 ~ notation |
 
 ### Example
+Example 1:  Store current time into "Date" field of a data store
 
-This is the example
-
+    > (define store (make-store "main"))
+    > (store-set! store "Date" (time->string (current-time) "%D"))
+    > (store-ref store "Date")
+    "08/08/13"
