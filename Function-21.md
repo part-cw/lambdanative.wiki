@@ -1,14 +1,20 @@
 # [(graph? g)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
+This function returns `#t` if the argument is a graph, otherwise `#f`.
 
 This is the description
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| g | graph context |
 
 ### Example
 
-This is the example
+```
+(define g (graph-new 100 100))
+(graph? g)
+#t
+(graph? "g")
+#f
+```
 
