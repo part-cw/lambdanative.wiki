@@ -35,7 +35,6 @@ Simple examples of usage can be found [here](../blob/master/modules/graph/exampl
 | [(graph-new w h . s)](Function-20) | Creates a new graph context |
 | [(graph-output g type . filename)](Function-22) | Renders a graph |
 | [(graph-reset g)](Function-18) | Reset a graph context |
-| [(graph-rgbcolor gh r g b)](Function 490) | _placeholder, please expand!_ |
 | [(graph-rlineto g x y)](Function 491) | _placeholder, please expand!_ |
 | [(graph-rmoveto g x y)](Function 492) | _placeholder, please expand!_ |
 | [(graph-rorigin g x y)](Function 493) | _placeholder, please expand!_ |
