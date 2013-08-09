@@ -1,13 +1,14 @@
 # [(graph-lineto g x y)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+Draws an invisible line from the last pen location to (x,y) in units of the x- and y-axes, and redefines the currentpoint as (x,y). To make the line visible you have to [graph-stroke](Function) it.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| g | graph context |
+| x,y | coordinate of new pen location |
 
 ### Example
 
-This is the example
+```
+(graph-lineto g 0.5 -0.5)
+```
