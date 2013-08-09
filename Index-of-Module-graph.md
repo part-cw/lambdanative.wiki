@@ -11,7 +11,7 @@ Simple examples of usage can be found [here](../blob/master/modules/graph/exampl
 | Function | Short Description |
 |:--------:|-------------------|
 | [(graph? g)](Function-21) | Return `#t` if argument is a graph, `#f` otherwise |
-| [(graph-aorigin g x y)](Function 470) | _placeholder, please expand!_ |
+| [(graph-aorigin g x y)](Function 470) | Sets page origin in inches |
 | [(graph-axisenable g a n)](Function 471) | _placeholder, please expand!_ |
 | [(graph-box g x1 y1 x2 y2)](Function 472) | _placeholder, please expand!_ |
 | [(graph-circle g x y r)](Function 473) | _placeholder, please expand!_ |
