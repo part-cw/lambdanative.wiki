@@ -1,14 +1,15 @@
-# [(graph-output g type . xtra)](../blob/master/modules/graph/graph.scm)
+# [(graph-output g type . filename)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+This function renders the graph with the specified backend type. Currently GRAPH_PDF is the only supported backend type.
 
 |Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+|--------|-------------|
+| g | graph context |
+| type | rendering type |
+| filename | filename to render to, if applicable |
 
 ### Example
 
-This is the example
-
+```
+(graph-output g GRAPH_PDF "mygraph.pdf")
+```
