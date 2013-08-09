@@ -1,13 +1,14 @@
 # [(graph-rorigin g x y)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+This function changes the current graph origin by the specified about relative to the current origin.
 
 |Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+|--------|-------------|
+| g | graph context |
+| x,y | new relative origin position |
 
 ### Example
 
-This is the example
+```
+(graph-rorigin g 0.1 0.1)
+```
