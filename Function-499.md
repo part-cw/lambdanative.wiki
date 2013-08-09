@@ -1,13 +1,16 @@
 # [(graph-triangle g x1 y1 x2 y2 x3 y3)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+This function draws an open triangle between the three specified vertices, using the current pen properties.
 
 |Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+|--------|-------------|
+| g | graph context |
+| x1,y1 | first triangle vertex |
+| x2,y2 | second triangle vertex |
+| x3,y3 | third triangle vertex |
 
 ### Example
 
-This is the example
+```
+(graph-triangle g 0.8 0.2 0.5 0.8 0.2 0.1)
+```
