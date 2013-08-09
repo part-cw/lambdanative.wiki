@@ -9,8 +9,8 @@ The ln_audio module will play Waveform Audio File Format (wav) sound files on va
 | [(audiofile-load name)](Function-29) | Load a sound file (no extension) and return the corresponding id |
 | [(audiofile-play id)](Function-30) | Play a sound file with the given id |
 | [(audiofile-forceplay id)](Function-31) | Play a sound file with the given id even if volume is set to zero. |
-| [(rtaudio-start flag volume)| Starts the real-time audio subsystem |
-| [(rtaudio-stop)| Stops the real-time audio subsystem |
+| [(rtaudio-start flag volume)](Function)| Starts the real-time audio subsystem |
+| [(rtaudio-stop)](Function)| Stops the real-time audio subsystem |
 
 ### Examples
 
