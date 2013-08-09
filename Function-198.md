@@ -1,14 +1,10 @@
 # [(current-time-seconds)](../blob/master/modules/ln_core/time.scm)
+current-time-seconds returns the current time in seconds, also known as the Unix epoch. This function declaration will be overwritten if a timefunc is specified in runtime!
 
-_this is a placeholder, please help expand it!_
-
-This is the description
-
-|Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+**Note**: The use of **##now** is preferred in non-standalone applications when the time of the last event loop is sufficiently accurate, as the overhead of this operation is not zero.
 
 ### Example
+Example 1: Get the current Unix epoch:
 
-This is the example
-
+    > (current-time-seconds)
+    1376028270.533196
