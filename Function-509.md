@@ -1,13 +1,19 @@
-# [(graph-ylinear g a b c d e f)](../blob/master/modules/graph/graph.scm)
+# [(graph-ylinear g sze min max ofs tic num)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+This function creates a linear axis of the current style.
 
 |Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+|--------|-------------|
+| g | graph context |
+| sze | size of axis in inches |
+| min  | origin of axis (must be positive) |
+| max | end of axis |
+| ofs | how far (in inches) the axis is from the origin of the other axis |
+| tic | how far apart (in axis units) the tics are spaced |
+| num | what interval of tics should be numbered |
 
 ### Example
 
-This is the example
+```
+(graph-ylinear g 3.0 -1. 1. 0. .2 2)
+```
