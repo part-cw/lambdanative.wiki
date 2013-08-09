@@ -1,13 +1,13 @@
 # [(graph-xaxis g)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+This function draws an x axis, previously created with [graph-xlinear](Function 505) or [graph-xlog](Function 506).
 
 |Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+|--------|-------------|
+| g | graph context |
 
 ### Example
 
-This is the example
+```
+(graph-xaxis g)
+```
