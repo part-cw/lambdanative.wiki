@@ -1,13 +1,14 @@
 # [(graph-rlineto g x y)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+This function draws an invisible line relative to the last pen location in units of the x- and y-axes, and redefines the currentpoint. 
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| g | graph context |
+| x,y | relative pen movement |
 
 ### Example
 
-This is the example
+```
+(graph-rlineto g 0.1 0.2)
+```
