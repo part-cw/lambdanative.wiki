@@ -1,13 +1,14 @@
 # [(graph-yaxis g)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+This function draws a y axis, previously created with [graph-ylinear](Function) or [graph-ylog](Function).
 
 |Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+|--------|-------------|
+| g | graph context |
 
 ### Example
 
-This is the example
+```
+(graph-yaxis)
+```
+
