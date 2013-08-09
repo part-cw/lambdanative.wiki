@@ -4,6 +4,20 @@ This function starts the real-time audio subsystem. The flag is passed to the in
 
 ### Example
 
+Real-time audio example (straight echo of input to output):
+
 ```
-(rtaudio-stop)
+(c-declare  #<<end-of-c-declare
+void rtaudio_register(void (*)(int), void (*)(float), void (*)(float*,float*));
+float buffer;
+void my_realtime_init(int flag) { buffer=0; }  
+void my_realtime_input(float v) { buffer=v; }  
+void my_realtime_output(float *v1,float *v2) { *v1=*v2=buffer; } 
+end-of-c-declare
+)
+..
+(c-initialize "rtaudio_register(my_realtime_init,my_realtime_input,my_realtime_output);")
+..
+(rtaudio-start 1 1.0)
+..
 ```
