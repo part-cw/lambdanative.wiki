@@ -2,6 +2,11 @@
 
 This function starts the real-time audio subsystem. The flag is passed to the initialization handle, and volume is used to initialize the sound output volume.
 
+| Parameter | Description |
+|--------|--------|
+| flag | integer argument passed to initializer |
+| volume | normalized output volume (0.0-1.0) |
+
 ### Example
 
 Real-time audio example (straight echo of input to output):
