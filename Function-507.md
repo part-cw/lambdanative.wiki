@@ -9,6 +9,6 @@ This function draws a y axis, previously created with [graph-ylinear](Function 5
 ### Example
 
 ```
-(graph-yaxis)
+(graph-yaxis g)
 ```
 
