@@ -4,12 +4,12 @@ The `graph` module is a Scheme-based implementation of the public domain C-Graph
 plotting library. It is intended for generation of scientific graphs. The engine is
 designed to support multiple output backends. Currently only PDF is implemented.
 
-Simple examples of usage can be found [here](../blob/master/modules/graph/examples).
+Simple examples of usage can be found in [modules/graph/examples](../blob/master/modules/graph/examples).
 
 ### Functions in this module:
 
 | Function | Short Description |
-|:--------:|-------------------|
+|--------|-------------------|
 | [(graph? g)](Function-21) | Return `#t` if argument is a graph, `#f` otherwise |
 | [(graph-aorigin g x y)](Function 470) | Sets page origin in inches |
 | [(graph-axisenable g a n)](Function 471) | Toggles rendering of axis and numbers |
