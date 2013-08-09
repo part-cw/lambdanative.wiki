@@ -1,13 +1,14 @@
 # [(graph-linewidth g w)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+Sets the width of the lines in units of points (1/72 inch) to be used in creating the axes and graph lines. The start-up value is 1.0 (point). This function has no effect on markers, letters, numbers, and mesh.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| g | graph context |
+| w | width of lines |
 
 ### Example
 
-This is the example
+```
+(graph-linewidth g 0.6)
+```
