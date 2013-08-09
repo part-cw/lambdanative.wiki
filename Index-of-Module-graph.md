@@ -17,7 +17,7 @@ Simple examples of usage can be found [here](../blob/master/modules/graph/exampl
 | [(graph-circle g x y r)](Function 473) | Inserts a circle at (x,y) of radius r |
 | [(graph-clear g)](Function-19) | Clear elements in a graph context |
 | [(graph-closepathstroke g)](Function 474) | Closes current path and strokes it |
-| [(graph-color g c)](Function 475) | _placeholder, please expand!_ |
+| [(graph-color g c)](Function 475) | Sets the current pen color |
 | [(graph-dash g t m)](Function 476) | _placeholder, please expand!_ |
 | [(graph-font g fn fs)](Function 477) | _placeholder, please expand!_ |
 | [(graph-frame g)](Function 478) | _placeholder, please expand!_ |
