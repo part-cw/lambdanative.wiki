@@ -42,8 +42,8 @@ Simple examples of usage can be found [here](../blob/master/modules/graph/exampl
 | [(graph-solidbox g x1 y1 x2 y2)](Function 495) | Draws a filled box |
 | [(graph-solidcircle g x y r)](Function 496) | Draws a filled circle |
 | [(graph-solidtriangle g x1 y1 x2 y2 x3 y3)](Function 497) | Draws a filled triangle |
-| [(graph-stroke g)](Function 498) | _placeholder, please expand!_ |
-| [(graph-triangle g x1 y1 x2 y2 x3 y3)](Function 499) | _placeholder, please expand!_ |
+| [(graph-stroke g)](Function 498) | Strokes the current path |
+| [(graph-triangle g x1 y1 x2 y2 x3 y3)](Function 499) | Draws an open triangle |
 | [(graph-vtextbottom g x y s)](Function 500) | _placeholder, please expand!_ |
 | [(graph-vtextcenter g x y s)](Function 501) | _placeholder, please expand!_ |
 | [(graph-vtexttop g x y s)](Function 502) | _placeholder, please expand!_ |
