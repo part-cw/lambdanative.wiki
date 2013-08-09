@@ -2,8 +2,6 @@
 
 This function returns `#t` if the argument is a graph, otherwise `#f`.
 
-This is the description
-
 |Parameter | Description |
 |:--------:|-------------|
 | g | graph context |
