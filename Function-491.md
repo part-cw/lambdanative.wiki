@@ -1,6 +1,6 @@
 # [(graph-rlineto g x y)](../blob/master/modules/graph/graph.scm)
 
-This function draws an invisible line relative to the last pen location in units of the x- and y-axes, and redefines the currentpoint. 
+This function draws an invisible line relative to the last pen location in units of the x- and y-axes, and redefines the current point. 
 
 |Parameter | Description |
 |:--------:|-------------|
