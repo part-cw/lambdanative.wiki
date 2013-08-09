@@ -107,12 +107,12 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(current-seconds)](Function-133) | _placeholder, please help expand!_ |
 | [(current-milliseconds)](Function-134) | _placeholder, please help expand!_ |
 | [(current-time-tc . clock-type)](Function-135) | _placeholder, please help expand!_ |
-| [(time-resolution . clock-type)](Function-136) | _placeholder, please help expand!_ |
-| [(time=? time1 time2)](Function-137) | _placeholder, please help expand!_ |
-| [(time>? time1 time2)](Function-138) | _placeholder, please help expand!_ |
-| [(time<? time1 time2)](Function-139) | _placeholder, please help expand!_ |
-| [(time>=? time1 time2)](Function-140) | _placeholder, please help expand!_ |
-| [(time<=? time1 time2)](Function-141) | _placeholder, please help expand!_ |
+| (time-resolution . clock-type) | _SRFI-19_: Clock resolution, in nanoseconds, of the system clock |
+| (time=? time1 time2) | _SRFI-19_: #t if time1 at (equal) time2 |
+| (time>? time1 time2) | _SRFI-19_: #t if time1 is after (greater than) time2 |
+| (time<? time1 time2) | _SRFI-19_: #t if time1 is before (less than) time2 |
+| (time>=? time1 time2) | _SRFI-19_: #t if time1 is at or after (greater than or equal to) time2 |
+| (time<=? time1 time2) | _SRFI-19_: #t if time1 is before or at (less than or equal to) time2 |
 | [(time-difference time1 time2)](Function-142) | _placeholder, please help expand!_ |
 | [(time-difference! time1 time2)](Function-143) | _placeholder, please help expand!_ |
 | [(add-duration time1 duration)](Function-144) | _placeholder, please help expand!_ |
