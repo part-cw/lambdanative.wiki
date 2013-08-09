@@ -1,13 +1,15 @@
 # [(graph-vtexttop g x y s)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+This function draws vertical top-aligned text at the specified location.
 
 |Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+|--------|-------------|
+| g | graph context |
+| x,y | location of text |
+| s | text string |
 
 ### Example
 
-This is the example
+```
+(graph-vtexttop g 0. -0.2 "my text here")
+```
