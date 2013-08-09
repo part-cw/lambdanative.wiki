@@ -1,13 +1,23 @@
 # [(graph-marker g x y t s)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+Places a marker at the designated position. There are 5 different markers, selectable by the type
+parameter. The size of the marker (in points) is also selectable. These are the marker types:
++GRAPH_OPENCIRCLE
++GRAPH_SOLIDCIRCLE
++GRAPH_OPENBOX
++GRAPH_SOLIDBOX
++GRAPH_OPENTRIANGLE
++GRAPH_SOLIDTRIANGLE
 
 |Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+|--------|-------------|
+| g | graph context |
+| x,y | marker position |
+| t | marker type |
+| s | marker point size |
 
 ### Example
 
-This is the example
+```
+(graph-marker g 10. 22. GRAPH_SOLIDTRIANGLE 10)
+```
