@@ -1,13 +1,14 @@
-# [(graph-ylabel g v)](../blob/master/modules/graph/graph.scm)
+# [(graph-ylabel g s)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+This function sets the y axis label.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| g | graph context |
+| s | label string |
 
 ### Example
 
-This is the example
+```
+(graph-ylabel g "Y coordinate")
+```
