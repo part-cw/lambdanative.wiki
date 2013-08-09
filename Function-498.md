@@ -1,13 +1,13 @@
 # [(graph-stroke g)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+This function strokes the path created by [graph-lineto](Function) and [graph-rlineto](Function). Resets dash type to a solid, black  line.
 
 |Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+|--------|-------------|
+| g | graph context |
 
 ### Example
 
-This is the example
+```
+(graph-stroke g)
+```
