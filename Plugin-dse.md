@@ -6,7 +6,7 @@ _Note:_ This plugin, like all other plugins, will not run if (scheduler-init) an
 **Requires dse** to be listed in the application's **PLUGINS** file, and **scheduler ln_store** to be listed in the application's **MODULES** file.
 
 ### Examples 
-Example 1: Create some DSE rules: "Temp Low" with (32C <t1< 36C) and "Possible Leak" with (tv_insp< 100mL & (tv_insp-tv_exp)> 125mL), and initialize the DSE plugin for use.
+Example 1: Create some DSE rules: "Temp Low" with (32C < t1 < 36C) and "Possible Leak" with (tv_insp < 100mL & (tv_insp-tv_exp) > 125mL), and initialize the DSE plugin for use.
 
     (define rules '(
       ("Temp Low"       ((> "t1" 32.0)
