@@ -21,9 +21,9 @@ Simple examples of usage can be found [here](../blob/master/modules/graph/exampl
 | [(graph-dash g t p)](Function 476) | Sets the line type |
 | [(graph-font g fn fs)](Function 477) | Sets font for text rendering |
 | [(graph-frame g)](Function 478) | Draws an axis frame |
-| [(graph-htextcenter g x y s)](Function 479) | _placeholder, please expand!_ |
-| [(graph-htextleft g x y s)](Function 480) | _placeholder, please expand!_ |
-| [(graph-htextright g x y s)](Function 481) | _placeholder, please expand!_ |
+| [(graph-htextcenter g x y s)](Function 479) | Draws centered horizontal text |
+| [(graph-htextleft g x y s)](Function 480) | Draws left-aligned horizontal text |
+| [(graph-htextright g x y s)](Function 481) | Draws right-aligned horizontal text |
 | [(graph-line g x1 y1 x2 y2)](Function 482) | _placeholder, please expand!_ |
 | [(graph-linearstyle g p o d t l)](Function 483) | _placeholder, please expand!_ |
 | [(graph-lineto g x y)](Function 484) | _placeholder, please expand!_ |
