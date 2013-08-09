@@ -30,7 +30,7 @@ Simple examples of usage can be found [here](../blob/master/modules/graph/exampl
 | [(graph-linewidth g w)](Function 485) | Sets the width of lines |
 | [(graph-logstyle g n t d p l l10)](Function 486) | Sets style of logarithmic axes |
 | [(graph-marker g x y t s)](Function 487) | Draws a marker |
-| [(graph-mesh g)](Function 488) | _placeholder, please expand!_ |
+| [(graph-mesh g)](Function 488) | Draws a graph mesh |
 | [(graph-moveto g x y)](Function 489) | _placeholder, please expand!_ |
 | [(graph-new w h . xtra)](Function-20) | Create a new graph context |
 | [(graph-output g type . xtra)](Function-22) | Render a graph |
