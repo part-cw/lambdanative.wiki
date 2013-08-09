@@ -1,13 +1,15 @@
-# [(graph-dash g t m)](../blob/master/modules/graph/graph.scm)
+# [(graph-dash g t p)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+Sets the type of line to be rendered. 
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| g | graph context |
+| t  | dash type 0-6, 0 being solid |
+| p | dash period (how many inches one period of the dash will occupy) |
 
 ### Example
 
-This is the example
+```
+(graph-dash g 6 0.1364)
+```
