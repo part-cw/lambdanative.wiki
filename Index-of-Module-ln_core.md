@@ -104,9 +104,9 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(string-split-into-two str)](Function-130) | _placeholder, please help expand!_ |
 | [(read-leap-second-table filename)](Function-131) | _placeholder, please help expand!_ |
 | (copy-time time) | _SRFI-19_: Creates a new time object, with the same time type, nanosecond, and second as time1 |
-| [(current-seconds)](Function-133) | _placeholder, please help expand!_ |
-| [(current-milliseconds)](Function-134) | _placeholder, please help expand!_ |
-| [(current-time-tc . clock-type)](Function-135) | _placeholder, please help expand!_ |
+| (current-seconds) | Returns the number of seconds since 1970-01-01T00:00:00Z+00:00 |
+| (current-milliseconds) | Returns the number of milliseconds since 1970-01-01T00:00:00Z+00:00 |
+| (current-time-tc . clock-type) | Returns the current time in the clock type specified  |
 | (time-resolution . clock-type) | _SRFI-19_: Clock resolution, in nanoseconds, of the system clock |
 | (time=? time1 time2) | _SRFI-19_: #t if time1 at (equal) time2 |
 | (time>? time1 time2) | _SRFI-19_: #t if time1 is after (greater than) time2 |
