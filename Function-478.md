@@ -1,13 +1,13 @@
 # [(graph-frame g)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+This function draws an axis frame.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| g | graph context |
 
 ### Example
 
-This is the example
+```
+(graph-frame g)
+```
