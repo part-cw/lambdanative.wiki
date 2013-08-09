@@ -151,8 +151,8 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | (modified-julian-day->time-monotonic jdn) | _SRFI-19_: Convert Modified Julian Day to monotonic time |
 | (current-julian-day) | _SRFI-19_: Current Julian Day |
 | (current-modified-julian-day) | _SRFI-19_: Current Modified Julian Day |
-| [(date->string date .  format-string)](Function-189) | _placeholder, please help expand!_ |
-| [(string->date input-string template-string)](Function-190) | _placeholder, please help expand!_ |
+| (date->string date .  format-string) | _SRFI-19_: Converts a date to a string, using the format string |
+| (string->date input-string template-string) | _SRFI-19_: Converts an input string to a date, using the template string |
 | [(string->seconds str fmt . tz0)](Function-191) | _placeholder, please help expand!_ |
 | [(seconds->string sec0 fmt . tz0)](Function-192) | _placeholder, please help expand!_ |
 | [(localseconds->string sec fmt)](Function-193) | _placeholder, please help expand!_ |
