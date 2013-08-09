@@ -35,8 +35,8 @@ Simple examples of usage can be found [here](../blob/master/modules/graph/exampl
 | [(graph-new w h . s)](Function-20) | Creates a new graph context |
 | [(graph-output g type . filename)](Function-22) | Renders a graph |
 | [(graph-reset g)](Function-18) | Reset a graph context |
-| [(graph-rlineto g x y)](Function 491) | Draw relative to pen position |
-| [(graph-rmoveto g x y)](Function 492) | _placeholder, please expand!_ |
+| [(graph-rlineto g x y)](Function 491) | Draw relative to current pen position |
+| [(graph-rmoveto g x y)](Function 492) | Move relative to current pen position |
 | [(graph-rorigin g x y)](Function 493) | _placeholder, please expand!_ |
 | [(graph-setcoord g t)](Function 494) | _placeholder, please expand!_ |
 | [(graph-solidbox g x1 y1 x2 y2)](Function 495) | _placeholder, please expand!_ |
