@@ -1,5 +1,5 @@
 # Module: [ln_audio](../blob/master/modules/ln_audio)
-The ln_audio module will play Waveform Audio File Format (wav) sound files. The internal wav file parser only understands single-chunk uncompressed pcm. The module also allows real-time audio playback to be used for VOIP or similar applications.
+The ln_audio module will play Waveform Audio File Format (wav) sound files. The internal wav file parser only understands single-chunk uncompressed pcm. The module also facilitates real-time full duplex audio to be used for VOIP or similar applications.
 
 ### Functions in this module:
 
