@@ -25,10 +25,10 @@ Simple examples of usage can be found [here](../blob/master/modules/graph/exampl
 | [(graph-htextleft g x y s)](Function 480) | Draws left-aligned horizontal text |
 | [(graph-htextright g x y s)](Function 481) | Draws right-aligned horizontal text |
 | [(graph-line g x1 y1 x2 y2)](Function 482) | Draw line between points |
-| [(graph-linearstyle g p o d t l)](Function 483) | Sets style of linear axis |
+| [(graph-linearstyle g p o d t l)](Function 483) | Sets style of linear axes |
 | [(graph-lineto g x y)](Function 484) | Draw invisible line from current pen position |
 | [(graph-linewidth g w)](Function 485) | Sets the width of lines |
-| [(graph-logstyle g a b c d e f)](Function 486) | _placeholder, please expand!_ |
+| [(graph-logstyle g n t d p l l10)](Function 486) | Sets style of logarithmic axes |
 | [(graph-marker g x y t s)](Function 487) | _placeholder, please expand!_ |
 | [(graph-mesh g)](Function 488) | _placeholder, please expand!_ |
 | [(graph-moveto g x y)](Function 489) | _placeholder, please expand!_ |
