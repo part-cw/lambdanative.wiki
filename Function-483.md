@@ -10,7 +10,7 @@ Numdist controls the distance of the numbers from the end of the ticks. The numb
 
 Tnposition is used to control which side of the axis the tick marks protrude, and which side of the axis the numbers are on. The current choices are:
 
-1. ticks left of (below) the axis,numbers left (below).
+1. ticks left of (below) the axis,numbers left (below)
 2. ticks through the axis, numbers left (below) 
 3. ticks right (above) the axis, numbers left (below)
 4. ticks right of (above) the axis, numbers right (above)
