@@ -1,13 +1,15 @@
 # [(graph-color g c)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+This function sets the current pen color.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| g | graph context |
+| c | color |
 
 ### Example
 
-This is the example
+```
+(graph-color Black)
+(graph-color (color-rgb 0 0 0))
+```
