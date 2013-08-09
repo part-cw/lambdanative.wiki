@@ -139,16 +139,16 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | (time-utc->modified-julian-day time) | _SRFI-19_: Convert UTC time to Modified Julian Day |
 | (time-tai->julian-day time) | _SRFI-19_: Convert TAI time to Julian Day |
 | (time-tai->modified-julian-day time) | _SRFI-19_: Convert TAI time to Modified Julian Day |
-| [(time-monotonic->julian-day time)](Function-177) | _placeholder, please help expand!_ |
-| [(time-monotonic->modified-julian-day time)](Function-178) | _placeholder, please help expand!_ |
-| [(julian-day->time-utc jdn)](Function-179) | _placeholder, please help expand!_ |
-| [(julian-day->time-tai jdn)](Function-180) | _placeholder, please help expand!_ |
-| [(julian-day->time-monotonic jdn)](Function-181) | _placeholder, please help expand!_ |
-| [(julian-day->date jdn . tz-offset)](Function-182) | _placeholder, please help expand!_ |
-| [(modified-julian-day->date jdn . tz-offset)](Function-183) | _placeholder, please help expand!_ |
-| [(modified-julian-day->time-utc jdn)](Function-184) | _placeholder, please help expand!_ |
-| [(modified-julian-day->time-tai jdn)](Function-185) | _placeholder, please help expand!_ |
-| [(modified-julian-day->time-monotonic jdn)](Function-186) | _placeholder, please help expand!_ |
+| (time-monotonic->julian-day time) | _SRFI-19_: Convert monotonic time to Julian Day |
+| (time-monotonic->modified-julian-day time) | _SRFI-19_: Convert monotonic time to Modified Julian Day |
+| (julian-day->time-utc jdn) | _SRFI-19_: Convert Julian Day to UTC time |
+| (julian-day->time-tai jdn) | _SRFI-19_: Convert Julian Day to TAI time |
+| (julian-day->time-monotonic jdn) | _SRFI-19_: Convert Julian Day to monotonic time |
+| (julian-day->date jdn . tz-offset) | _SRFI-19_: Convert Julian Day to date, , using time zone offset |
+| (modified-julian-day->date jdn . tz-offset) | Convert Modified Julian Day to date, using time zone offset |
+| (modified-julian-day->time-utc jdn) | _SRFI-19_: Convert Modified Julian Day to UTC time |
+| (modified-julian-day->time-tai jdn) | _SRFI-19_: Convert Modified Julian Day to TAI time |
+| (modified-julian-day->time-monotonic jdn) | _SRFI-19_: Convert Modified Julian Day to monotonic time |
 | [(current-julian-day)](Function-187) | _placeholder, please help expand!_ |
 | [(current-modified-julian-day)](Function-188) | _placeholder, please help expand!_ |
 | [(date->string date .  format-string)](Function-189) | _placeholder, please help expand!_ |
