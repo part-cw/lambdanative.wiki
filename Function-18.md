@@ -1,14 +1,13 @@
-# [(graph-reset t)](../blob/master/modules/graph/graph.scm)
+# [(graph-reset g)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+This function resets a graph context, removing primitives and restoring defaults.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| g | graph context |
 
 ### Example
 
-This is the example
-
+```
+(graph-reset g)
+```
