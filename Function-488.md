@@ -1,13 +1,13 @@
 # [(graph-mesh g)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+Draws a mesh corresponding to the ticks on the current graph. This gives the appearance of a graph paper and aids the localization of data points.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| g | graph context |
 
 ### Example
 
-This is the example
+```
+(graph-mesh g)
+```
