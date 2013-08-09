@@ -24,23 +24,19 @@ File playback (assumes audio file "mysound.wav" in application `./sounds` subdir
 ..
 ```
 
-Real-time audio example (plays 440Hz sine wave):
+Real-time audio example (straight echo of input to output):
 
 ```
 (c-declare  #<<end-of-c-declare
-#include <math.h>
 void rtaudio_register(void (*)(int), void (*)(float), void (*)(float*,float*));
-void my_realtime_input(float v) { }  
-void my_realtime_output(float *v1,float *v2) 
-{ 
-  static double t=0;
-  *v1=*v2=(float)sin(2*M_PI*440.*t); 
-  t+=1/8000.;
- }
+float buffer;
+void my_realtime_init(int flag) { buffer=0; }  
+void my_realtime_input(float v) { buffer=v; }  
+void my_realtime_output(float *v1,float *v2) { *v1=*v2=buffer; } 
 end-of-c-declare
 )
 ..
-(c-initialize "rtaudio_register(0,my_realtime_input,my_realtime_output);")
+(c-initialize "rtaudio_register(my_realtime_init,my_realtime_input,my_realtime_output);")
 ..
 (rtaudio-start 1 1.0)
 ..
