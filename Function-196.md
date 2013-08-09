@@ -3,7 +3,7 @@ time->timestamp convert time object to string timestamp of format `YYMMDD-hhmmss
 
 |Parameter | Description |
 |:--------:|-------------|
-| arg1 | Time in seconds (Unix epoch) |
+| arg1 | Time object to be converted |
 
 ### Example
 Example 1: Timestamp of current time.
