@@ -103,7 +103,7 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(string-replace-substring str searchstr replacestr)](Function-129) | _placeholder, please help expand!_ |
 | [(string-split-into-two str)](Function-130) | _placeholder, please help expand!_ |
 | [(read-leap-second-table filename)](Function-131) | _placeholder, please help expand!_ |
-| [(copy-time time)](Function-132) | _placeholder, please help expand!_ |
+| (copy-time time) | _SRFI-19_: Creates a new time object, with the same time type, nanosecond, and second as time1 |
 | [(current-seconds)](Function-133) | _placeholder, please help expand!_ |
 | [(current-milliseconds)](Function-134) | _placeholder, please help expand!_ |
 | [(current-time-tc . clock-type)](Function-135) | _placeholder, please help expand!_ |
@@ -149,8 +149,8 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | (modified-julian-day->time-utc jdn) | _SRFI-19_: Convert Modified Julian Day to UTC time |
 | (modified-julian-day->time-tai jdn) | _SRFI-19_: Convert Modified Julian Day to TAI time |
 | (modified-julian-day->time-monotonic jdn) | _SRFI-19_: Convert Modified Julian Day to monotonic time |
-| [(current-julian-day)](Function-187) | _placeholder, please help expand!_ |
-| [(current-modified-julian-day)](Function-188) | _placeholder, please help expand!_ |
+| (current-julian-day) | _SRFI-19_: Current Julian Day |
+| (current-modified-julian-day) | _SRFI-19_: Current Modified Julian Day |
 | [(date->string date .  format-string)](Function-189) | _placeholder, please help expand!_ |
 | [(string->date input-string template-string)](Function-190) | _placeholder, please help expand!_ |
 | [(string->seconds str fmt . tz0)](Function-191) | _placeholder, please help expand!_ |
