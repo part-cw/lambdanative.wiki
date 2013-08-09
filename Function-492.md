@@ -5,7 +5,7 @@ Move pen position relative to current position without drawing, and update curre
 |Parameter | Description |
 |:--------:|-------------|
 | g | graph context |
-| x,y | relative pen movements in units of x- and y-axes |
+| x,y | relative pen movement in units of x- and y-axes |
 
 ### Example
 
