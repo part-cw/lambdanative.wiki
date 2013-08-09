@@ -13,7 +13,7 @@
 + [[csv|Index-of-Module-csv]]
 + [[eventloop|Index-of-Module-eventloop]]
 + [[gps|Index-of-Module-gps]]
-+ [[graph|Index-of-Module-graph]] @
++ [[graph|Index-of-Module-graph]]
 + [[gyro|Index-of-Module-gyro]]
 + [[hpdf|Index-of-Module-hpdf]]
 + [[httpsclient|Index-of-Module-httpsclient]]
