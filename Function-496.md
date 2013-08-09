@@ -1,13 +1,15 @@
 # [(graph-solidcircle g x y r)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+This function draws a filled circle at position (x,y) with radius r using the current pen properties.
 
 |Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+|--------|-------------|
+| g | graph context |
+| x,y | location of circle |
+| r  | radius of circle |
 
 ### Example
 
-This is the example
+```
+(graph-solidcircle g 0.2 0.2 20.)
+```
