@@ -1,13 +1,14 @@
 # [(graph-moveto g x y)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+Moves the pen without writing to (x,y) relative to the origin. This function must always be used before the first [graph-lineto](Function) in order to define a current point for the line to go from.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| g | graph context |
+| x,y | new pen location |
 
 ### Example
 
-This is the example
+```
+(graph-moveto g -0.5 -0.5)
+```
