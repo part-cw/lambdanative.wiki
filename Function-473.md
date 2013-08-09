@@ -1,13 +1,15 @@
 # [(graph-circle g x y r)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+This function draws an open circle at origin (x,y) with radius r.
 
 |Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+|--------|-------------|
+| g | graph context |
+| x, y | coordinates of circle origin |
+| r | circle radius |
 
 ### Example
 
-This is the example
+```
+(graph-circle g 0.2 0.2 20.)
+```
