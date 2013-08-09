@@ -1,13 +1,14 @@
 # [(graph-rmoveto g x y)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+Move pen position relative to current position without drawing, and update current point.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| g | graph context |
+| x,y | relative pen movements in units of x- and y-axes |
 
 ### Example
 
-This is the example
+```
+(graph-rmoveto g x y)
+```
