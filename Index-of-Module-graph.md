@@ -12,7 +12,7 @@ Simple examples of usage can be found [here](../blob/master/modules/graph/exampl
 |:--------:|-------------------|
 | [(graph? g)](Function-21) | Return `#t` if argument is a graph, `#f` otherwise |
 | [(graph-aorigin g x y)](Function 470) | Sets page origin in inches |
-| [(graph-axisenable g a n)](Function 471) | _placeholder, please expand!_ |
+| [(graph-axisenable g a n)](Function 471) | Toggles rendering of axis and numbers |
 | [(graph-box g x1 y1 x2 y2)](Function 472) | _placeholder, please expand!_ |
 | [(graph-circle g x y r)](Function 473) | _placeholder, please expand!_ |
 | [(graph-clear g)](Function-19) | Clear elements in a graph context |
