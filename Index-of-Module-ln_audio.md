@@ -17,9 +17,11 @@ The ln_audio module will play Waveform Audio File Format (wav) sound files on va
 File playback (assumes audio file "mysound.wav" in application `./sounds` subdirectory):
 
 ```
-> (audiofile-init)
-> (define mysound (audiofile-load "mysound")
-> (audiofile-play mysound)
+..
+(audiofile-init)
+(define mysound (audiofile-load "mysound")
+(audiofile-play mysound)
+..
 ```
 
 Real-time audio example (plays 440Hz sine wave):
@@ -37,9 +39,9 @@ void my_realtime_output(float *v1,float *v2)
  }
 end-of-c-declare
 )
-
+..
 (c-initialize "rtaudio_register(0,my_realtime_input,my_realtime_output);")
-
+..
 (rtaudio-start 1 1.0)
-
+..
 ```
