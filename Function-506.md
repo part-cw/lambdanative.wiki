@@ -1,13 +1,17 @@
-# [(graph-xlog g a b c d)](../blob/master/modules/graph/graph.scm)
+# [(graph-xlog g size min max offset)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+This function creates a logarithmic axis of the current style.
 
 |Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+|--------|-------------|
+| g | graph context |
+| size | size of axis in inches |
+| min  | origin of axis (must be positive) |
+| max | end of axis |
+| offset | how far (in inches) the axis is from the origin of the other axis |
 
 ### Example
 
-This is the example
+```
+(graph-xlog g 4.0 100. 10000. -0.1)
+```
