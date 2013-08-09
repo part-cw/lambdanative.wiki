@@ -47,11 +47,11 @@ Simple examples of usage can be found [here](../blob/master/modules/graph/exampl
 | [(graph-vtextbottom g x y s)](Function 500) | Draws vertical bottom-aligned text |
 | [(graph-vtextcenter g x y s)](Function 501) | Draws vertical centered text |
 | [(graph-vtexttop g x y s)](Function 502) | Draws vertical top-aligned text |
-| [(graph-xaxis g)](Function 503) | _placeholder, please expand!_ |
+| [(graph-xaxis g)](Function 503) | Draws an X axis |
 | [(graph-xlabel g v)](Function 504) | Sets the X axis label |
 | [(graph-xlinear g sze min max ofs tic num)](Function 505) | Creates a linear X axis |
 | [(graph-xlog g sze min max ofs)](Function 506) | Creates a logarithmic X axis |
-| [(graph-yaxis g)](Function 507) | _placeholder, please expand!_ |
+| [(graph-yaxis g)](Function 507) | Draws a Y axis |
 | [(graph-ylabel g s)](Function 508) | Sets the Y axis label |
 | [(graph-ylinear g sze min max ofs tic num)](Function 509) | Creates a linear Y axis |
 | [(graph-ylog g sze min max ofs)](Function 510) | Creates a logarithmic Y axis |
