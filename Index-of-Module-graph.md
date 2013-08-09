@@ -19,7 +19,7 @@ Simple examples of usage can be found [here](../blob/master/modules/graph/exampl
 | [(graph-closepathstroke g)](Function 474) | Closes current path and strokes it |
 | [(graph-color g c)](Function 475) | Sets the current pen color |
 | [(graph-dash g t p)](Function 476) | Sets the line type |
-| [(graph-font g fn fs)](Function 477) | _placeholder, please expand!_ |
+| [(graph-font g fn fs)](Function 477) | Sets font for text rendering |
 | [(graph-frame g)](Function 478) | _placeholder, please expand!_ |
 | [(graph-htextcenter g x y s)](Function 479) | _placeholder, please expand!_ |
 | [(graph-htextleft g x y s)](Function 480) | _placeholder, please expand!_ |
