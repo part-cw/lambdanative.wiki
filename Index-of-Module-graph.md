@@ -16,7 +16,7 @@ Simple examples of usage can be found [here](../blob/master/modules/graph/exampl
 | [(graph-box g x1 y1 x2 y2)](Function 472) | Inserts a box with corners (x1,y1) and (x2,y2)  |
 | [(graph-circle g x y r)](Function 473) | Inserts a circle at (x,y) of radius r |
 | [(graph-clear g)](Function-19) | Clear elements in a graph context |
-| [(graph-closepathstroke g)](Function 474) | _placeholder, please expand!_ |
+| [(graph-closepathstroke g)](Function 474) | Closes current path and strokes it |
 | [(graph-color g c)](Function 475) | _placeholder, please expand!_ |
 | [(graph-dash g t m)](Function 476) | _placeholder, please expand!_ |
 | [(graph-font g fn fs)](Function 477) | _placeholder, please expand!_ |
