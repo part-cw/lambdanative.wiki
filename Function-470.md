@@ -1,13 +1,16 @@
 # [(graph-aorigin g x y)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+Places the origin of the graph `x` inches to the right and `y` inches above the lower left corner of the page. The axis coordinate system becomes identical to the inch coordinate system.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| g | graph context |
+| x | x position |
+| y | y position |
 
 ### Example
 
-This is the example
+```
+(define g (graph-new 330 290))
+(graph-aorigin g 1.1 0.75)
+```
