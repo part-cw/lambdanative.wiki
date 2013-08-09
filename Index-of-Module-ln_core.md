@@ -113,12 +113,9 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | (time<? time1 time2) | _SRFI-19_: #t if time1 is before (less than) time2 |
 | (time>=? time1 time2) | _SRFI-19_: #t if time1 is at or after (greater than or equal to) time2 |
 | (time<=? time1 time2) | _SRFI-19_: #t if time1 is before or at (less than or equal to) time2 |
-| [(time-difference time1 time2)](Function-142) | _placeholder, please help expand!_ |
-| [(time-difference! time1 time2)](Function-143) | _placeholder, please help expand!_ |
-| [(add-duration time1 duration)](Function-144) | _placeholder, please help expand!_ |
-| [(add-duration! time1 duration)](Function-145) | _placeholder, please help expand!_ |
-| [(subtract-duration time1 duration)](Function-146) | _placeholder, please help expand!_ |
-| [(subtract-duration! time1 duration)](Function-147) | _placeholder, please help expand!_ |
+| (time-difference time1 time2) | _SRFI-19_: The time-duration between time1 and time2 |
+| (add-duration time1 duration) | _SRFI-19_: The time resulting from adding time-duration to time1 |
+| (subtract-duration time1 duration) | _SRFI-19_: The time resulting from subtracting time-duration to time1 |
 | [(time-tai->time-utc time-in)](Function-148) | _placeholder, please help expand!_ |
 | [(time-tai->time-utc! time-in)](Function-149) | _placeholder, please help expand!_ |
 | [(time-utc->time-tai time-in)](Function-150) | _placeholder, please help expand!_ |
