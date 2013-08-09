@@ -22,7 +22,7 @@
 + [[ln_glcore|Index-of-Module-ln_glcore]] @
 + [[ln_glgui|Index-of-Module-ln_glgui]]
 + [[ln_store|Index-of-Module-ln_store]]
-+ [[multitouch|Index-of-Module-multitouch]] @
++ [[multitouch|Index-of-Module-multitouch]]
 + [[pressure|Index-of-Module-pressure]]
 + [[redcap|Index-of-Module-redcap]]
 + [[rupi|Index-of-Module-rupi]]
