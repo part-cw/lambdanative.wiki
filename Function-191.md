@@ -4,7 +4,7 @@ string->seconds converts a string with the given format into seconds.
 |Parameter | Description |
 |:--------:|-------------|
 | str | String to be converted |
-| fmt | time format, accepting printf % notation and SRFI-19 ~ notation | 
+| fmt | Time format string. Accepting printf % notation and SRFI-19 ~ notation | 
 | _tz0_ | Optional: Specification of the timezone |
 
 ### Example
