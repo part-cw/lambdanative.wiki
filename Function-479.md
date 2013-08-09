@@ -1,13 +1,15 @@
 # [(graph-htextcenter g x y s)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+This function draws horizontal centered text at position (x,y).
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| g | graph context |
+| x, y | location of text |
+| s | text string |
 
 ### Example
 
-This is the example
+```
+(graph-htextcenter g 0. -0.8 "this is a text string")
+```
