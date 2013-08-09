@@ -48,10 +48,10 @@ Simple examples of usage can be found [here](../blob/master/modules/graph/exampl
 | [(graph-vtextcenter g x y s)](Function 501) | Draws vertical centered text |
 | [(graph-vtexttop g x y s)](Function 502) | Draws vertical top-aligned text |
 | [(graph-xaxis g)](Function 503) | _placeholder, please expand!_ |
-| [(graph-xlabel g v)](Function 504) | _placeholder, please expand!_ |
+| [(graph-xlabel g v)](Function 504) | Sets the X axis label |
 | [(graph-xlinear g a b c d e f)](Function 505) | _placeholder, please expand!_ |
 | [(graph-xlog g a b c d)](Function 506) | _placeholder, please expand!_ |
 | [(graph-yaxis g)](Function 507) | _placeholder, please expand!_ |
-| [(graph-ylabel g v)](Function 508) | _placeholder, please expand!_ |
+| [(graph-ylabel g s)](Function 508) | Sets the Y axis label |
 | [(graph-ylinear g a b c d e f)](Function 509) | _placeholder, please expand!_ |
 | [(graph-ylog g a b c d)](Function 510) | _placeholder, please expand!_ |
