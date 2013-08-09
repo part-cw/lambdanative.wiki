@@ -1,14 +1,12 @@
 # [(seconds->timestamp arg1)](../blob/master/modules/ln_core/time.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+seconds->timestamp converts a time in seconds (Unix epoch) to string timestamp of format `YYMMDD-hhmmss`.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| arg1 | Time in seconds to be converted to string |
 
 ### Example
+Example 1:
 
-This is the example
-
+    > (seconds->timestamp (current-time-seconds))
+    "130808-234233"
