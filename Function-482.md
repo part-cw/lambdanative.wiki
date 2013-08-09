@@ -12,4 +12,6 @@ This is the description
 
 ### Example
 
-This is the example
+```
+(graph-line g 0.0 0.0 1.0 -1.0)
+```
