@@ -1,10 +1,10 @@
 # [(rtaudio-start flag volume)](../blob/master/modules/ln_audio/rtaudio.scm)
 
-This function starts the real-time audio subsystem. The flag is passed to the initialization handle, and volume is used to initialize the sound output volume.
+This function starts the real-time audio subsystem. C-side real-time hooks must first be registered with the `rtaudio_register` function, see below. The flag is passed to the initialization handle, and volume is used to initialize the sound output volume.
 
 | Parameter | Description |
 |--------|--------|
-| flag | integer argument passed to initializer |
+| flag | integer argument passed to initializer hook |
 | volume | normalized output volume (0.0-1.0) |
 
 ### Example
