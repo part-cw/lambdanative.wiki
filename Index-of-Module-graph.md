@@ -44,9 +44,9 @@ Simple examples of usage can be found [here](../blob/master/modules/graph/exampl
 | [(graph-solidtriangle g x1 y1 x2 y2 x3 y3)](Function 497) | Draws a filled triangle |
 | [(graph-stroke g)](Function 498) | Strokes the current path |
 | [(graph-triangle g x1 y1 x2 y2 x3 y3)](Function 499) | Draws an open triangle |
-| [(graph-vtextbottom g x y s)](Function 500) | _placeholder, please expand!_ |
-| [(graph-vtextcenter g x y s)](Function 501) | _placeholder, please expand!_ |
-| [(graph-vtexttop g x y s)](Function 502) | _placeholder, please expand!_ |
+| [(graph-vtextbottom g x y s)](Function 500) | Draws vertical bottom-aligned text |
+| [(graph-vtextcenter g x y s)](Function 501) | Draws vertical centered text |
+| [(graph-vtexttop g x y s)](Function 502) | Draws vertical top-aligned text |
 | [(graph-xaxis g)](Function 503) | _placeholder, please expand!_ |
 | [(graph-xlabel g v)](Function 504) | _placeholder, please expand!_ |
 | [(graph-xlinear g a b c d e f)](Function 505) | _placeholder, please expand!_ |
