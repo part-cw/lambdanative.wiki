@@ -125,13 +125,13 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | (time-tai->date time . tz-offset) | _SRFI-19_: Convert TAI time to date, using time zone offset|
 | (time-utc->date time . tz-offset) | _SRFI-19_: Convert UTC time to date, using time zone offset |
 | (time-monotonic->date time . tz-offset) | _SRFI-19_: Convert monotonic time to date, using time zone offset |
-| [(date->time-utc date)](Function-163) | _placeholder, please help expand!_ |
-| [(date->time-tai d)](Function-164) | _placeholder, please help expand!_ |
-| [(date->time-monotonic date)](Function-165) | _placeholder, please help expand!_ |
-| [(leap-year? date)](Function-166) | _placeholder, please help expand!_ |
-| [(date-year-day date)](Function-167) | _placeholder, please help expand!_ |
-| [(date-week-day date)](Function-168) | _placeholder, please help expand!_ |
-| [(date-week-number date day-of-week-starting-week)](Function-169) | _placeholder, please help expand!_ |
+| (date->time-utc date) | _SRFI-19_: Convert date to UTC time  |
+| (date->time-tai d) | _SRFI-19_: Convert date to TAI time |
+| (date->time-monotonic date) | _SRFI-19_: Convert date to monotonic time  |
+| (leap-year? date) | Test if a year is a leap year  |
+| (date-year-day date) | _SRFI-19_: The ordinal day of the year of this date. January 1 is 1, etc |
+| (date-week-day date) | _SRFI-19_: The day of the week of this date, where Sunday=0 |
+| (date-week-number date day-of-week-starting-week) | _SRFI-19_: The ordinal week of the year which holds this date, ignoring a first partial week |
 | [(current-date . tz-offset)](Function-170) | _placeholder, please help expand!_ |
 | [(date->julian-day date)](Function-171) | _placeholder, please help expand!_ |
 | [(date->modified-julian-day date)](Function-172) | _placeholder, please help expand!_ |
