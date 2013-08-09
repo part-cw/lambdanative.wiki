@@ -1,14 +1,12 @@
 # [(time->timestamp arg1)](../blob/master/modules/ln_core/time.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+time->timestamp convert time object to string timestamp of format `YYMMDD-hhmmss`.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| arg1 | Time in seconds (Unix epoch) |
 
 ### Example
+Example 1: Timestamp of current time.
 
-This is the example
-
+     > (time->timestamp (current-time))
+     "130808-233853"
