@@ -1,13 +1,15 @@
 # [(graph-htextleft g x y s)](../blob/master/modules/graph/graph.scm)
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+This function draws left-aligned horizontal text.
 
 |Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+|--------|-------------|
+| g | graph context |
+| x,y | location of text |
+| s | text string |
 
 ### Example
 
-This is the example
+```
+(graph-htextleft g 1000. 0.8 "Left aligned text here")
+```
