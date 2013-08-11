@@ -1,5 +1,5 @@
 # [(log-debug  s v . x)](../blob/master/modules/ln_core/log.scm)
-log-debug generate a debug entry in to the current logfile. It only generates a log entry if the verbosity level is greater than log:verbose.
+log-debug generate a debug entry in to the current logfile. It only generates a log entry if the verbosity level is greater than the level set by `(log-verbose n)`, which defaults to zero.
 
 **Note**: The logger only writes logfiles if the folder `log` exists.
 It may need to be created using `(if (not (file-exists? log:path)) (create-directory log:path))`
