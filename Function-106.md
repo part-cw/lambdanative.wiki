@@ -1,14 +1,14 @@
 # [(exact-round x)](../blob/master/modules/ln_core/math.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+exact-round returns a rounded number. This one rounds up or down as appropriate.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| x | Number to be rounded |
 
 ### Example
+Example 1: Round a number
 
-This is the example
-
+    > (exact-round 3.1)
+    3
+    > (exact-round 3.99)  
+    4
