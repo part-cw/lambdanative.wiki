@@ -56,10 +56,10 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(maps fcn lst)](Function-82) | Behaves like map but removes empty lists |
 | [(list-interpolate lst x0)](Function-83) | Interpolate list elements |
 | [(list-resample lst n)](Function-84) | Resample a list by linear interpolation |
-| [(sublist lst start end)](Function-85) | _placeholder, please help expand!_ |
-| [(list-remove-duplicates lst)](Function-86) | _placeholder, please help expand!_ |
-| [(list-delete-item lst item)](Function-87) | _placeholder, please help expand!_ |
-| [(list-set! lst pos item)](Function-88) | _placeholder, please help expand!_ |
+| [(sublist lst start end)](Function-85) | Returns a part of a list |
+| [(list-remove-duplicates lst)](Function-86) | Removes duplicate elements from a list |
+| [(list-delete-item lst item)](Function-87) | Remove an item from a list |
+| [(list-set! lst pos item)](Function-88) | Replaces a list item |
 | [(list-pos lst element)](Function-89) | Determine the position of an element in a list |
 | [(log-debug  s v . x)](Function-90) | _placeholder, please help expand!_ |
 | [(log-folder-cleanup)](Function-91) | _placeholder, please help expand!_ |
