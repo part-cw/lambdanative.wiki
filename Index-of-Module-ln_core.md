@@ -106,7 +106,7 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(string-replace-char str oldchr newchr)](Function-128) | _placeholder, please help expand!_ |
 | [(string-replace-substring str searchstr replacestr)](Function-129) | _placeholder, please help expand!_ |
 | [(string-split-into-two str)](Function-130) | _placeholder, please help expand!_ |
-| [(read-leap-second-table filename)](Function-131) | _placeholder, please help expand!_ |
+| (read-leap-second-table filename) | _SRFI-19_: Updates the leap seconds table with a tai-utc.dat file |
 | (copy-time time) | _SRFI-19_: Creates a new time object, with the same time type, nanosecond, and second as time1 |
 | (current-seconds) | Returns the number of seconds since 1970-01-01T00:00:00Z+00:00 |
 | (current-milliseconds) | Returns the number of milliseconds since 1970-01-01T00:00:00Z+00:00 |
