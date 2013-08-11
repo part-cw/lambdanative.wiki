@@ -1,14 +1,16 @@
 # [(sign x)](../blob/master/modules/ln_core/math.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+sign returns the sign of a number.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| x | Number operated on |
 
 ### Example
+Example 1: Get the sign of some values.
 
-This is the example
-
+    > (sign 3)
+    1
+    > (sign -3)
+    -1
+    > (sign 0)
+    1
