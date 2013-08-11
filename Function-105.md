@@ -1,14 +1,12 @@
 # [(sinc x)](../blob/master/modules/ln_core/math.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+sinc returns the sinc (sinus cardinal) function of x.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| x | Number to operate on |
 
 ### Example
+Example 1: Get sinc of 3
 
-This is the example
-
+    > (sinc 0.5)
+    .6366197629629072
