@@ -1,14 +1,18 @@
 # [(list-set! lst pos item)](../blob/master/modules/ln_core/list.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+list-set! sets a list item (using position number) to a new value
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| lst | List to be changed |
+| pos | Item position to be replaced |
+| item | New item to be placed in position pos |
 
 ### Example
+Example 1:
 
-This is the example
+    > (define lst '("a" "b" "c")) 
+    > (list-set! lst 1 "d") 
+    > lst
+    ("a" "d" "c")
+
 
