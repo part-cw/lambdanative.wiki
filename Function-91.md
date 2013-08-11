@@ -1,14 +1,2 @@
 # [(log-folder-cleanup)](../blob/master/modules/ln_core/log.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
-
-|Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
-
-### Example
-
-This is the example
-
+log-folder-cleanup trims log files to keep a maximum of 10 by deleting oldest logfiles. It is called automatically at program start.
