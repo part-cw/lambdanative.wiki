@@ -81,6 +81,24 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(inverse x)](Function-103) | Returns the multiplicative inverse of x |
 | [(square x)](Function-104) | Returns the square of x |
 | [(sinc x)](Function-105) | Returns the value of sinus cardinal function |
+| [(acosh x)](Function-131) | Returns the hyperbolic arcsine of x |
+| [(acot x)](Function-132) | Returns the arccotangent of x|
+| [(acoth x)](Function-133) | Returns the hyperbolic arccotangent of x |
+| [(acsc x)](Function-134) | Returns the arccosecant of x |
+| [(acsch x)](Function-135) | Returns the hyperbolic arccosecant of x |
+| [(asec x)](Function-136) | Returns the arcsecant of x |
+| [(asech x)](Function-137) | Returns the hyperbolic arcsecant of x |
+| [(asinh x)](Function-138) | Returns the hyperbolic arcsine of x |
+| [(atanh x)](Function-139) | Returns the hyperbolic arctangent of x |
+| [(cosh x)](Function-140) | Returns the hyperbolic cosine of x |
+| [(cot x)](Function-141) | Returns the cotangent of x |
+| [(coth x)](Function-142) | Returns the hyperbolic cotangent of x |
+| [(csc x)](Function-143) | Returns the cosecant of x |
+| [(csch x)](Function-144) | Returns the hyperbolic cosecant of x |
+| [(sec x)](Function-145) | Returns the secant of x |
+| [(sech x)](Function-146) | Returns the hyperbolic secant of x |
+| [(sinh x)](Function-147) | Returns the hyperbolic arcsine of x |
+| [(tanh x)](Function-148) | Returns the hyperbolic tangent of x |
 | [(exact-round x)](Function-106) | Returns the rounded value |
 | [(exact-floor x)](Function-107) | Returns the rounded down value |
 | [(exact-ceiling x)](Function-108) | Returns the rounded up value |
