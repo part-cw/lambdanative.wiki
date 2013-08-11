@@ -1,14 +1,16 @@
 # [(log-debug  s v . x)](../blob/master/modules/ln_core/log.scm)
+log-debug generate a debug entry in to the current logfile. It only generates a log entry if the verbosity level is greater than log:verbose.
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+**Note**: The logger only writes logfiles if the folder `log` exists.
+It may need to be created using `(if (not (file-exists? log:path)) (create-directory log:path))`
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| s | String to log |
+| v | Verbosity level |
+| _x_ | Optional: Secondary information (e.g. value or values needed for debugging) |
 
 ### Example
+Example 1: Keep a path for logging debugging purposes
 
-This is the example
-
+    (log-debug "Linux USB path: " 1 path)
