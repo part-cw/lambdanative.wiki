@@ -1,5 +1,5 @@
 # [(log-status s . x)](../blob/master/modules/ln_core/log.scm)
-log-status logs message with ETATUS prefix. 
+log-status logs message with STATUS prefix. 
 
 **Note**: The logger only writes logfiles if the folder `log` exists.
 It may need to be created using `(if (not (file-exists? log:path)) (create-directory log:path))`
