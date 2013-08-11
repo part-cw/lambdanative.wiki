@@ -1,4 +1,4 @@
-# [(string-remove-qoutes str)](../blob/master/modules/ln_core/string.scm)
+# [(string-remove-quotes str)](../blob/master/modules/ln_core/string.scm)
 
 _this is a placeholder, please help expand it!_
 
