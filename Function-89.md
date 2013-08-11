@@ -1,14 +1,13 @@
 # [(list-pos lst element)](../blob/master/modules/ln_core/list.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+list-pos determines the position of an element in a list
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| lst | The list to be searched |
+| element | The element to be found |
 
 ### Example
+Example 1: Find the element "dog" in a list of animal names.
 
-This is the example
-
+   > (list-pos '("cat" "cow" "pig" "dog" "horse" "squirrel") "dog") 
+   3
