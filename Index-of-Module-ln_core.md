@@ -60,7 +60,7 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(list-remove-duplicates lst)](Function-86) | _placeholder, please help expand!_ |
 | [(list-delete-item lst item)](Function-87) | _placeholder, please help expand!_ |
 | [(list-set! lst pos item)](Function-88) | _placeholder, please help expand!_ |
-| [(list-pos lst element)](Function-89) | _placeholder, please help expand!_ |
+| [(list-pos lst element)](Function-89) | Determine the position of an element in a list |
 | [(log-debug  s v . x)](Function-90) | _placeholder, please help expand!_ |
 | [(log-folder-cleanup)](Function-91) | _placeholder, please help expand!_ |
 | [(log-trace thread)](Function-92) | _placeholder, please help expand!_ |
