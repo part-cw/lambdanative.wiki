@@ -1,14 +1,15 @@
 # [(fmodulo x y)](../blob/master/modules/ln_core/math.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+fmodulo returns the remainder on divison of x/y. In contrast to `modulo` this one allows floating point numbers to be used.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| x | Dividend value |
+| y | Divisor value |
 
 ### Example
+Example 1: Comparison of modulo and fmodulo
 
-This is the example
-
+    > (modulo 33 2)
+    1
+    > (fmodulo 33 2.5)
+    .4999999999999982
