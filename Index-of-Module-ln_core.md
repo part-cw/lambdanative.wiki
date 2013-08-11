@@ -61,8 +61,8 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(list-delete-item lst item)](Function-87) | Remove an item from a list |
 | [(list-set! lst pos item)](Function-88) | Replaces a list item |
 | [(list-pos lst element)](Function-89) | Determine the position of an element in a list |
-| [(log-debug  s v . x)](Function-90) | _placeholder, please help expand!_ |
-| [(log-folder-cleanup)](Function-91) | _placeholder, please help expand!_ |
+| [(log-debug  s v . x)](Function-90) | Generate a debug entry in log |
+| [_(log-folder-cleanup)_](Function-91) | _Internal use_: Keeps only last 10 log files. |
 | [(log-trace thread)](Function-92) | _placeholder, please help expand!_ |
 | [(exception->string e)](Function-93) | _placeholder, please help expand!_ |
 | [(exception-handler e)](Function-94) | _placeholder, please help expand!_ |
