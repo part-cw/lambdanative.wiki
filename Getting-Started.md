@@ -1,11 +1,15 @@
 ### Required SDKs
 The minimum requirement for developing applications is the presence of a **working gcc compiler**. 
 
-### Required tools
+### Required tools and libraries
 A number of tools are needed to support the framework. Please ensure that these are installed on your system:
 
-* `wget` for pulling library code from the net
+#### Libraries
 * `libfreetype` for rendering vector fonts
+* `OpenGL` API (headers) and libraries
+
+#### Tools
+* `wget` for pulling library code from the net
 * `netpbm` and `ImageMagick` for miscellaneous pixmap manipulation
 * `ghostscript` for converting vector artwork
 * `xelatex` (the unicode version of  `latex`) for generating string textures
