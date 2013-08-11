@@ -71,25 +71,25 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(log-trace thread)](Function-92) | _placeholder, please help expand!_ |
 | [(exception->string e)](Function-93) | Convert an exception into readable string |
 | [(make-safe-thread p . name)](Function-95) | Wrapper for `(make-thread p . name)` that catches exceptions |
-| [(logb x b)](Function-96) | _placeholder, please help expand!_ |
-| [(log10 x)](Function-97) | _placeholder, please help expand!_ |
-| [(lg x)](Function-98) | _placeholder, please help expand!_ |
-| [(10log10 x)](Function-99) | _placeholder, please help expand!_ |
-| [(20log10 x)](Function-100) | _placeholder, please help expand!_ |
-| [(logsig x)](Function-101) | _placeholder, please help expand!_ |
-| [(sign x)](Function-102) | _placeholder, please help expand!_ |
-| [(inverse x)](Function-103) | _placeholder, please help expand!_ |
-| [(square x)](Function-104) | _placeholder, please help expand!_ |
-| [(sinc x)](Function-105) | _placeholder, please help expand!_ |
-| [(exact-round x)](Function-106) | _placeholder, please help expand!_ |
-| [(exact-floor x)](Function-107) | _placeholder, please help expand!_ |
-| [(exact-ceiling x)](Function-108) | _placeholder, please help expand!_ |
-| [(fmodulo x y)](Function-109) | _placeholder, please help expand!_ |
-| [(ffloor x y)](Function-110) | _placeholder, please help expand!_ |
-| [(fceiling x y)](Function-111) | _placeholder, please help expand!_ |
+| [(logb x b)](Function-96) | Returns the logarithm of x in base b |
+| [(log10 x)](Function-97) | Returns the logarithm of x in base 10 |
+| [(lg x)](Function-98) | Returns the logarithm of x in base 2 |
+| [(10log10 x)](Function-99) | Returns 10 multiplied by logarithm of x in base 10 |
+| [(20log10 x)](Function-100) | Returns 20 multiplied by logarithm of x in base 10 |
+| [(logsig x)](Function-101) | Returns the floating point of a sigmoid function |
+| [(sign x)](Function-102) | Returns the signs of a value |
+| [(inverse x)](Function-103) | Returns the multiplicative inverse of x |
+| [(square x)](Function-104) | Returns the square of x |
+| [(sinc x)](Function-105) | Returns the value of sinus cardinal function |
+| [(exact-round x)](Function-106) | Returns the rounded value |
+| [(exact-floor x)](Function-107) | Returns the rounded down value |
+| [(exact-ceiling x)](Function-108) | Returns the rounded up value |
+| [(fmodulo x y)](Function-109) | Returns the remainder on division of x/y |
+| [(ffloor x y)](Function-110) | Floor relative to multiples of a float (ffloor+fmodulo = x) |
+| [(fceiling x y)](Function-111) | Ceiling relative to multiples of a float (fceiling = ffloor + y) |
 | [(pos-lin x)](Function-112) | _placeholder, please help expand!_ |
 | [(lambda-fmodulo y)](Function-113) | _placeholder, please help expand!_ |
-| [(round-decimal num place)](Function-114) | _placeholder, please help expand!_ |
+| [(round-decimal num place)](Function-114) | Round to decimal place |
 | [(string-trim str)](Function-115) | _placeholder, please help expand!_ |
 | [(string-remove-qoutes str)](Function-116) | _placeholder, please help expand!_ |
 | [(string-remove-spaces str)](Function-117) | _placeholder, please help expand!_ |
