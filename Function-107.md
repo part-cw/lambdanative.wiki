@@ -1,14 +1,14 @@
 # [(exact-floor x)](../blob/master/modules/ln_core/math.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+exact-floor returns a rounded number. This one rounds down!
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| x | Number to be rounded |
 
 ### Example
+Example 1: Round a number
 
-This is the example
-
+    > (exact-floor 3.1)
+    3
+    > (exact-floor 3.999)  
+    3
