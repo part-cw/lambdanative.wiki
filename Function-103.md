@@ -1,14 +1,14 @@
 # [(inverse x)](../blob/master/modules/ln_core/math.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+inverse returns the multiplicative inverse of x.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| x | value to be inverted |
 
 ### Example
+Example 1: Invert some numbers
 
-This is the example
-
+    > (inverse 2)
+    1/2
+    > (inverse 1/4)
+    4
