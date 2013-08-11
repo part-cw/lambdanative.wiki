@@ -1,14 +1,14 @@
 # [(square x)](../blob/master/modules/ln_core/math.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+square returns the square of x.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| x | value to be squared |
 
 ### Example
+Example 1: Square some numbers
 
-This is the example
-
+    > (square 2)
+    4
+    > (square 1/4)
+    1/16
