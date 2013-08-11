@@ -70,7 +70,7 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [_(log-folder-cleanup)_](Function-91) | _Internal use_: Keeps only last 10 log files. |
 | [(log-trace thread)](Function-92) | _placeholder, please help expand!_ |
 | [(exception->string e)](Function-93) | Convert an exception into readable string |
-| [(make-safe-thread p . name)](Function-95) | _placeholder, please help expand!_ |
+| [(make-safe-thread p . name)](Function-95) | Wrapper for `(make-thread p . name)` that catches exceptions |
 | [(logb x b)](Function-96) | _placeholder, please help expand!_ |
 | [(log10 x)](Function-97) | _placeholder, please help expand!_ |
 | [(lg x)](Function-98) | _placeholder, please help expand!_ |
