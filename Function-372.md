@@ -10,6 +10,6 @@ It may need to be created using `(if (not (file-exists? log:path)) (create-direc
 | _x_ | Optional: Additional information to be logged (e.g. values needed for debugging) |
 
 ### Example
-Example 1: As used in the [(redcap](../blob/master/modules/redcap/redcap.scm) module:
+Example 1: As used in the [redcap](../blob/master/modules/redcap/redcap.scm) module:
 
     (log-warning "Cannot import to REDCap, no valid connection")
