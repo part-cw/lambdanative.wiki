@@ -14,4 +14,3 @@ Example 1: Comparisons of different logarithm functions
     4.906890595608519
     > (logb 30 5)
     2.1132827525593787
-    
