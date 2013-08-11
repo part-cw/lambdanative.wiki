@@ -1,14 +1,13 @@
 # [(list-delete-item lst item)](../blob/master/modules/ln_core/list.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+list-delete-item removes an item from a list.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| lst | The list operated on |
+| item | The item to be removed |
 
 ### Example
+Example 1: Remove item "b" from a list '("a" "b" "c").
 
-This is the example
-
+    > (list-delete-item '("a" "b" "c") "b") 
+    ("a" "c")
