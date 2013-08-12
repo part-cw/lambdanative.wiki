@@ -4,6 +4,7 @@ string-remove-char removes all occurrences of character chr from string
 |Parameter | Description |
 |:--------:|-------------|
 | str | Input string |
+| chr | Character to be removed |
 
 ### Example
 Example 1: Remove all a's from a string
