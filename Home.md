@@ -7,6 +7,7 @@ supporting tools and SDKs.
 
 | Date | Documentation status |
 |:----:|--------|
+|2013-08-12 | API expansion 75% complete |
 |2013-08-08 | API expansion 50% complete |
 |2013-08-06 | API expansion 30% complete |
 | | Added application  and compilation information |
