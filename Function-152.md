@@ -1,4 +1,4 @@
-# [((string-contains-ci str pattern)](../blob/master/modules/ln_core/string.scm)
+# [(string-contains-ci str pattern)](../blob/master/modules/ln_core/string.scm)
 string-contains-ci return the index of the first case-insensitive occurrence of pattern in str
 
 |Parameter | Description |
