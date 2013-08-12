@@ -9,7 +9,7 @@ string-contains-ci return the index of the first case-insensitive occurrence of 
 ### Example
 Example 1: String comparisons performed in a search field of an application
 
-    > (if (fx= (string-length text) 1)  
+    (if (fx= (string-length text) 1)  
       ;; If only one character, just display things that start with it
       (lambda (str1 str2) (string-ci=? (substring str1 0 1) str2))
       ;; Otherwise display all that contain it
