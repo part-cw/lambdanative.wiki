@@ -1,14 +1,15 @@
 # [(string-replace-substring str searchstr replacestr)](../blob/master/modules/ln_core/string.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+string-replace-substring replaces searchstr with replacestr throughout a string.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| str | Input string |
+| searchstr | The string searched for |
+| replacestr | The string to replace with |
 
 ### Example
+Example 1:  Replace the substring "brown fox" with a "dinosaur".
 
-This is the example
-
+    > (define a "The quick brown fox jumps over the lazy dog.")
+    > (string-replace-substring a "brown fox" "dinosaur")
+    "The quick dinosaur jumps over the lazy dog."
