@@ -1,5 +1,5 @@
 # [(acosh x)](../blob/master/modules/ln_core/math.scm)
-acosh eturns the hyperbolic arcsine of x.
+acosh returns the hyperbolic arcsine of x.
 
 |Parameter | Description |
 |:--------:|-------------|
