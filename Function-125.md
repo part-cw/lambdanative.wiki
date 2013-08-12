@@ -1,14 +1,14 @@
 # [(string-index str a-char cmp)](../blob/master/modules/ln_core/string.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+string-index return the index of the first occurrence of char in str.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| str | Input string |
+| a-char | The character searched for |
+| cmp | The comparison operator |
 
 ### Example
+Example 1: Find position of "(" bracket in a string.
 
-This is the example
-
+    > (define str "[(a,v,b)]")
+    > (string-index str #\( char=?)
