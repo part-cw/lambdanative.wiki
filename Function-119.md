@@ -1,5 +1,5 @@
 # [(string-upcase! str)](../blob/master/modules/ln_core/string.scm)
-string-upcase! converts the original string to uppercase.
+string-upcase! converts the original string to uppercase. This one replaces the original string too!
 
 |Parameter | Description |
 |:--------:|-------------|
