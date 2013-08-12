@@ -187,7 +187,7 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(time->timestamp arg1)](Function-196) | Convert time to `YYMMDD-hhmmss` string |
 | [(seconds->timestamp arg1)](Function-197) | Convert time in seconds to `YYMMDD-hhmmss` string |
 | [(current-time-seconds)](Function-198) | Returns the current time in seconds (Unix epoch). Consider `##now` instead |
-| [(u8data)](Function-199) | _placeholder, please help expand!_ |
+| [(u8data)](Function-199) | Create a u8data structure |
 | [(u8vector->u8data v . l)](Function-200) | _placeholder, please help expand!_ |
 | [(subu8data data start end)](Function-201) | _placeholder, please help expand!_ |
 | [(u8data-skip data count)](Function-202) | _placeholder, please help expand!_ |
