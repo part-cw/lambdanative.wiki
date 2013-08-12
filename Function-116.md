@@ -1,14 +1,12 @@
 # [(string-remove-quotes str)](../blob/master/modules/ln_core/string.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+string-remove-quotes removes quotation marks from start and end of string.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| str | String input |
 
 ### Example
+Example 1: Trim quotation marks from a string
 
-This is the example
-
+    > (string-remove-quotes "\"This is a test.\"")
+    "This is a test."
