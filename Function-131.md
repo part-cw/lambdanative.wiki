@@ -1,0 +1,9 @@
+# [(acosh x)](../blob/master/modules/ln_core/math.scm)
+acosh eturns the hyperbolic arcsine of x.
+
+|Parameter | Description |
+|:--------:|-------------|
+| x | Number operated on |
+
+### Example
+Example 1:
