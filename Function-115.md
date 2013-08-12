@@ -1,14 +1,12 @@
 # [(string-trim str)](../blob/master/modules/ln_core/string.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+string-trim removes spaces from start and end of string.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| str | String operated on |
 
 ### Example
+Example 1: Trim a string
 
-This is the example
-
+    > (string-trim "   This is a test.  ")
+    "This is a test."
