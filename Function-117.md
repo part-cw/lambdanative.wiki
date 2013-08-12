@@ -1,14 +1,13 @@
 # [(string-remove-spaces str)](../blob/master/modules/ln_core/string.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+string-remove-spaces removes all spaces from string.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| str | Input string |
 
 ### Example
+Example 1: Trim a string
 
-This is the example
+    > (string-remove-spaces "This String Had Spaces")
+    "ThisStringHadSpaces"
 
