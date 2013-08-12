@@ -1,14 +1,12 @@
 # [(string-remove-char str chr)](../blob/master/modules/ln_core/string.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+string-remove-char removes all occurrences of character chr from string
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| str | Input string |
 
 ### Example
+Example 1: Remove all a's from a string
 
-This is the example
-
+    > (string-remove-char "An apple tree has apples." #\a)
+    "An pple tree hs pples."
