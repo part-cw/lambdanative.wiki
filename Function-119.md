@@ -1,14 +1,17 @@
 # [(string-upcase! str)](../blob/master/modules/ln_core/string.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+string-upcase! converts the original string to uppercase.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| str | Input string |
 
 ### Example
+Example 1: Convert a string to uppercase (in place)
 
-This is the example
-
+    > (define mystr "This is a test.")
+    > mystr
+    "This is a test."
+    > (string-upcase! mystr)
+    "THIS IS A TEST."
+    > mystr
+    "THIS IS A TEST."
