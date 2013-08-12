@@ -108,22 +108,26 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(pos-lin x)](Function-112) | _placeholder, please help expand!_ |
 | [(lambda-fmodulo y)](Function-113) | _placeholder, please help expand!_ |
 | [(round-decimal num place)](Function-114) | Round to decimal place |
-| [(string-trim str)](Function-115) | _placeholder, please help expand!_ |
-| [(string-remove-qoutes str)](Function-116) | _placeholder, please help expand!_ |
-| [(string-remove-spaces str)](Function-117) | _placeholder, please help expand!_ |
-| [(string-remove-char str chr)](Function-118) | _placeholder, please help expand!_ |
-| [(string-upcase! str)](Function-119) | _placeholder, please help expand!_ |
-| [(string-upcase str)](Function-120) | _placeholder, please help expand!_ |
-| [(string-downcase! str)](Function-121) | _placeholder, please help expand!_ |
-| [(string-downcase str)](Function-122) | _placeholder, please help expand!_ |
-| [(string-capitalize! str)](Function-123) | _placeholder, please help expand!_ |
-| [(string-capitalize str)](Function-124) | _placeholder, please help expand!_ |
-| [(string-index str a-char cmp)](Function-125) | _placeholder, please help expand!_ |
-| [(string-count str pattern)](Function-126) | _placeholder, please help expand!_ |
-| [(string-mapconcat sequence separator . proc)](Function-127) | _placeholder, please help expand!_ |
-| [(string-replace-char str oldchr newchr)](Function-128) | _placeholder, please help expand!_ |
-| [(string-replace-substring str searchstr replacestr)](Function-129) | _placeholder, please help expand!_ |
-| [(string-split-into-two str)](Function-130) | _placeholder, please help expand!_ |
+| [(string-trim str)](Function-115) | Removing spaces from start and end of string |
+| [(string-remove-quotes str)](Function-116) | Removing quotation marks from start and end of string |
+| [(string-remove-spaces str)](Function-117) | Removes all spaces from string |
+| [(string-remove-char str chr)](Function-118) | Removes all occurrences of character chr from string |
+| [(string-split str sep)](Function-149) | Split a string into a list at character sep |
+| [(string-upcase! str)](Function-119) | Convert the original string to uppercase |
+| [(string-upcase str)](Function-120) | Convert a string to uppercase |
+| [(string-downcase! str)](Function-121) | Convert the original string to lowercase |
+| [(string-downcase str)](Function-122) | Convert a string to lowercase |
+| [(string-capitalize! str)](Function-123) | Convert the first letter of every word in the original string to an uppercase |
+| [(string-capitalize str)](Function-124) | Convert the first letter of every word in a string to an uppercase |
+| [(string-explode str seplst)](Function-150) | Split a string with multiple separators |
+| [(string-index str a-char cmp)](Function-125) | Return the index of the first occurrence of char in str |
+| (string-contains str pattern)](Function-151) | Return the index of the first occurrence of pattern in str |
+| (string-contain-ci str pattern)](Function-152) | Return the index of the first case-insensitive occurrence of pattern in str |
+| [(string-count str pattern)](Function-126) | Return the number of occurrences of pattern in str |
+| [(string-mapconcat sequence separator . proc)](Function-127) | Return string concatenating the sequence after applying the optional procedure and separating the elements by separator |
+| [(string-replace-char str oldchr newchr)](Function-128) | Replaces oldchr with newchr throughout a string |
+| [(string-replace-substring str searchstr replacestr)](Function-129) | Replaces searchstr with replacestr throughout a string |
+| [(string-split-into-two str)](Function-130) | Determines the best way to wrap a string between two lines. Minimizes the number of characters on each line. |
 | (read-leap-second-table filename) | _SRFI-19_: Updates the leap seconds table with a tai-utc.dat file |
 | (copy-time time) | _SRFI-19_: Creates a new time object, with the same time type, nanosecond, and second as time1 |
 | (current-seconds) | Returns the number of seconds since 1970-01-01T00:00:00Z+00:00 |
