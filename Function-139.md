@@ -1,4 +1,4 @@
-# [(atanh x)](../blob/master/modules/ln_core/math.scm
+# [(atanh x)](../blob/master/modules/ln_core/math.scm)
 atanh returns the hyperbolic arctangent of x.
 
 |Parameter | Description |
