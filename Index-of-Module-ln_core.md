@@ -122,7 +122,7 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(string-explode str seplst)](Function-150) | Split a string with multiple separators |
 | [(string-index str a-char cmp)](Function-125) | Return the index of the first occurrence of char in str |
 | [(string-contains str pattern)](Function-151) | Return the index of the first occurrence of pattern in str |
-| [(string-contain-ci str pattern)](Function-152) | Return the index of the first case-insensitive occurrence of pattern in str |
+| [(string-contains-ci str pattern)](Function-152) | Return the index of the first case-insensitive occurrence of pattern in str |
 | [(string-count str pattern)](Function-126) | Return the number of occurrences of pattern in str |
 | [(string-mapconcat sequence separator . proc)](Function-127) | Return string concatenating the sequence after applying the optional procedure and separating the elements by separator |
 | [(string-replace-char str oldchr newchr)](Function-128) | Replaces oldchr with newchr throughout a string |
