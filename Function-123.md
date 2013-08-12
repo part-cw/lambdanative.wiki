@@ -1,14 +1,16 @@
 # [(string-capitalize! str)](../blob/master/modules/ln_core/string.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+string-capitalize! converts the first letter of every word in the original string to an uppercase. Non first letters will be converted to lower case. This one replaces the original string too!
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| str | Input string |
 
 ### Example
+Example 1: Show the usage of string-capitalize!, which replaces the original string too
 
-This is the example
-
+    > (define mystr "hello you. Hello hELLO")
+    > mystr
+    > (string-capitalize! mystr)
+    "Hello You. Hello Hello"
+    > mystr
+    "Hello You. Hello Hello"
