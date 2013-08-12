@@ -1,14 +1,12 @@
 # [(string-count str pattern)](../blob/master/modules/ln_core/string.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+string-count return the number of occurrences of pattern in str
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| str | Input string |
+| pattern | String pattern to search for |
 
 ### Example
+Example 1: As used in csv module - check if  the number of " are balanced.
 
-This is the example
-
+    (oddq (odd? (string-count current "\"")))
