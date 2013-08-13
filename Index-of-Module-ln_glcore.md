@@ -6,7 +6,7 @@ _Note_: **Unless you are developing new widgets with special features, you will 
 ### Functions in this module:
 
 | Function | Short Description |
-|:--------:|-------------------|
+|--------|-------------------|
 | [(glOrtho arg1 arg2 arg3 arg4 arg5 arg6)](Function-256) | _placeholder, please help expand!_ |
 | [(glColor4f a b c d)](Function-257) | _placeholder, please help expand!_ |
 | [(glTranslatef a b c)](Function-258) | _placeholder, please help expand!_ |
