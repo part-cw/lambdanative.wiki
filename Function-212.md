@@ -24,4 +24,4 @@ Example 1: Demonstrate u8data conversion functions of different endianness
     > (u8data-s32 buf)
     -2195502330
     > (u8data-le-s32 buf)
-    -4206156930
+    -88810366
