@@ -3,7 +3,7 @@ u8data-s32 returns an signed 32-bit integer
 
 |Parameter | Description |
 |:--------:|-------------|
-| v | The u8data to be converted |
+| buf | The u8data to be converted |
 
 ### Example
 Example 1: Show off all u8data conversion functions at once.
