@@ -188,25 +188,25 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(seconds->timestamp arg1)](Function-197) | Convert time in seconds to `YYMMDD-hhmmss` string |
 | [(current-time-seconds)](Function-198) | Returns the current time in seconds (Unix epoch). Consider `##now` instead |
 | [(u8data)](Function-199) | Create a u8data structure |
-| [(u8vector->u8data v . l)](Function-200) | _placeholder, please help expand!_ |
-| [(subu8data data start end)](Function-201) | _placeholder, please help expand!_ |
-| [(u8data-skip data count)](Function-202) | _placeholder, please help expand!_ |
-| [(u8data-ref data idx)](Function-203) | _placeholder, please help expand!_ |
-| [(u8data-set! data idx val)](Function-204) | _placeholder, please help expand!_ |
-| [(u8data-length data)](Function-205) | _placeholder, please help expand!_ |
-| [(u8data-u8 buf)](Function-206) | _placeholder, please help expand!_ |
-| [(u8data-s8 buf)](Function-207) | _placeholder, please help expand!_ |
-| [(u8data-u16 v)](Function-208) | _placeholder, please help expand!_ |
-| [(u8data-s16 buf)](Function-209) | _placeholder, please help expand!_ |
-| [(u8data-u32 v)](Function-210) | _placeholder, please help expand!_ |
-| [(u8data-s32 buf)](Function-211) | _placeholder, please help expand!_ |
-| [(u8data-le-u16 v)](Function-212) | _placeholder, please help expand!_ |
-| [(u8data-le-s16 buf)](Function-213) | _placeholder, please help expand!_ |
-| [(u8data-le-u32 v)](Function-214) | _placeholder, please help expand!_ |
-| [(u8data-le-s32 buf)](Function-215) | _placeholder, please help expand!_ |
-| [(u8data->u8vector data)](Function-216) | _placeholder, please help expand!_ |
-| [(u8data-f32 u)](Function-217) | _placeholder, please help expand!_ |
-| [(u8data-f64 u)](Function-218) | _placeholder, please help expand!_ |
+| [(u8vector->u8data v . l)](Function-200) | Convert a u8vector to u8data |
+| [(subu8data data start end)](Function-201) | Create a subset of u8data |
+| [(u8data-skip data count)](Function-202) | Jump to a point in u8data |
+| [(u8data-ref data idx)](Function-203) | Look up a value at particular index in the u8data |
+| [(u8data-set! data idx val)](Function-204) | Set u8data value |
+| [(u8data-length data)](Function-205) | Return a u8data length |
+| [(u8data-u8 buf)](Function-206) | Return an unsigned 8-bit integer |
+| [(u8data-s8 buf)](Function-207) | Return an signed 8-bit integer |
+| [(u8data-u16 v)](Function-208) | Return an unsigned 16-bit integer |
+| [(u8data-s16 buf)](Function-209) | Return an signed 16-bit integer |
+| [(u8data-u32 v)](Function-210) | Return an unsigned 32-bit integer |
+| [(u8data-s32 buf)](Function-211) | Return a signed 32-bit integer |
+| [(u8data-le-u16 v)](Function-212) | Return an unsigned little endian 16-bit integer |
+| [(u8data-le-s16 buf)](Function-213) | Return a signed little endian 16-bit integer |
+| [(u8data-le-u32 v)](Function-214) | Return an unsigned little endian 32-bit integer |
+| [(u8data-le-s32 buf)](Function-215) | Return a signed little endian 32-bit integer |
+| [(u8data->u8vector data)](Function-216) | Convert u8data to u8vector |
+| [(u8data-f32 u)](Function-217) | Return a 32-bit floating point |
+| [(u8data-f64 u)](Function-218) | Returns a 64-bit floating point |
 | [(u8vector-compress inbuf)](Function-219) | _placeholder, please help expand!_ |
 | [(u8vector-decompress inbuf)](Function-220) | _placeholder, please help expand!_ |
 | [(u8vector-crc32 v)](Function-221) | _placeholder, please help expand!_ |
