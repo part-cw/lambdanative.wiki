@@ -23,7 +23,7 @@ _Note_: **Unless you are developing new widgets with special features, you will 
 | [(glDeleteTextures arg1 arg2)](Function-265) | _placeholder, please help expand!_ |
 | [(glTexImage2D arg1 arg2 arg3 arg4 arg5 arg6 arg7 arg8 arg9)](Function-266) | _placeholder, please help expand!_ |
 | [(glTexSubImage2D arg1 arg2 arg3 arg4 arg5 arg6 arg7 arg8 arg9)](Function-267) | _placeholder, please help expand!_ |
-| [(glCoreInit)](Function-268) | _placeholder, please help expand!_ |
+| [_(glCoreInit)_](Function-268) | OpenGL initialization. Happens automatically in [ln_glgui](Index-of-Module-ln_glgui) |
 | [(glCoreColor c)](Function-269) | _placeholder, please help expand!_ |
 | [(glCoreBegin type)](Function-270) | _placeholder, please help expand!_ |
 | [(glCoreEnd)](Function-271) | _placeholder, please help expand!_ |
