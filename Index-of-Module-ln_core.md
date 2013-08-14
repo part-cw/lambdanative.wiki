@@ -214,27 +214,27 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(string->u8vector str)](Function-223) | Convert a string to u8vector |
 | [(u8vector->string vec)](Function-224) | Convert a u8vector to string. Terminates string at first #\0 |
 | [(u8vector->file u8v filename)](Function-225) | Write a u8vector to a file |
-| [(u8vector->u16 v . ofs)](Function-227) | _placeholder, please help expand!_ |
-| [(u8vector->u24 v . ofs)](Function-228) | _placeholder, please help expand!_ |
-| [(u8vector->u32 v . ofs)](Function-229) | _placeholder, please help expand!_ |
-| [(u8vector->u48 v . ofs)](Function-230) | _placeholder, please help expand!_ |
-| [(u8vector->u64 v . ofs)](Function-231) | _placeholder, please help expand!_ |
-| [(u8vector->u96 v . ofs)](Function-232) | _placeholder, please help expand!_ |
-| [(u16->u8vector v)](Function-234) | _placeholder, please help expand!_ |
-| [(u24->u8vector v)](Function-235) | _placeholder, please help expand!_ |
-| [(u32->u8vector v)](Function-236) | _placeholder, please help expand!_ |
-| [(u48->u8vector v)](Function-237) | _placeholder, please help expand!_ |
-| [(u64->u8vector v)](Function-238) | _placeholder, please help expand!_ |
-| [(u96->u8vector v)](Function-239) | _placeholder, please help expand!_ |
-| [(u8vector->s16 v . ofs)](Function-244) | _placeholder, please help expand!_ |
-| [(u8vector->s24 v . ofs)](Function-245) | _placeholder, please help expand!_ |
-| [(u8vector->s32 v . ofs)](Function-246) | _placeholder, please help expand!_ |
-| [(u8vector->s48 v . ofs)](Function-247) | _placeholder, please help expand!_ |
-| [(u8vector->s64 v . ofs)](Function-248) | _placeholder, please help expand!_ |
-| [(u8vector->s96 v . ofs)](Function-249) | _placeholder, please help expand!_ |
-| [(s16->u8vector v)](Function-250) | _placeholder, please help expand!_ |
-| [(s24->u8vector v)](Function-251) | _placeholder, please help expand!_ |
-| [(s32->u8vector v)](Function-252) | _placeholder, please help expand!_ |
-| [(s48->u8vector v)](Function-253) | _placeholder, please help expand!_ |
-| [(s64->u8vector v)](Function-254) | _placeholder, please help expand!_ |
-| [(s96->u8vector v)](Function-255) | _placeholder, please help expand!_ |
+| [(u8vector->u16 v . ofs)](Function-227) | Convert a u8vector to an 16bit unsigned integer |
+| [(u8vector->u24 v . ofs)](Function-228) | Convert a u8vector to an 24bit unsigned integer |
+| [(u8vector->u32 v . ofs)](Function-229) | Convert a u8vector to an 32bit unsigned integer |
+| [(u8vector->u48 v . ofs)](Function-230) | Convert a u8vector to an 48bit unsigned integer |
+| [(u8vector->u64 v . ofs)](Function-231) | Convert a u8vector to an 64bit unsigned integer |
+| [(u8vector->u96 v . ofs)](Function-232) | Convert a u8vector to an 96bit unsigned integer |
+| [(u16->u8vector v)](Function-234) | Convert a 16bit unsigned integer to a u8vector |
+| [(u24->u8vector v)](Function-235) | Convert a 24bit unsigned integer to a u8vector |
+| [(u32->u8vector v)](Function-236) | Convert a 32bit unsigned integer to a u8vector |
+| [(u48->u8vector v)](Function-237) | Convert a 48bit unsigned integer to a u8vector |
+| [(u64->u8vector v)](Function-238) | Convert a 64bit unsigned integer to a u8vector |
+| [(u96->u8vector v)](Function-239) | Convert a 96bit unsigned integer to a u8vector |
+| [(u8vector->s16 v . ofs)](Function-244) | Convert a u8vector to an 16bit signed integer |
+| [(u8vector->s24 v . ofs)](Function-245) | Convert a u8vector to an 24bit signed integer |
+| [(u8vector->s32 v . ofs)](Function-246) | Convert a u8vector to an 32bit signed integer |
+| [(u8vector->s48 v . ofs)](Function-247) | Convert a u8vector to an 48bit signed integer |
+| [(u8vector->s64 v . ofs)](Function-248) | Convert a u8vector to an 64bit signed integer |
+| [(u8vector->s96 v . ofs)](Function-249) | Convert a u8vector to an 96bit signed integer |
+| [(s16->u8vector v)](Function-250) | Convert a 16bit signed integer to a u8vector |
+| [(s24->u8vector v)](Function-251) | Convert a 24bit signed integer to a u8vector |
+| [(s32->u8vector v)](Function-252) | Convert a 32bit signed integer to a u8vector |
+| [(s48->u8vector v)](Function-253) | Convert a 48bit signed integer to a u8vector |
+| [(s64->u8vector v)](Function-254) | Convert a 64bit signed integer to a u8vector |
+| [(s96->u8vector v)](Function-255) | Convert a 96bit signed integer to a u8vector |
