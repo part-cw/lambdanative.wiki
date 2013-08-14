@@ -1,5 +1,5 @@
 # [(s32->u8vector v)](../blob/master/modules/ln_core/u8vector.scm)
-s32->u8vector converts an 16bit signed integer to a u8vector in big endian order.
+s32->u8vector converts an 32bit signed integer to a u8vector in big endian order.
 
 |Parameter | Description |
 |:--------:|-------------|
