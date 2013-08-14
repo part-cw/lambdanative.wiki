@@ -1,14 +1,15 @@
 # [(gltrace-draw t x y w h)](../blob/master/modules/ln_glcore/gltrace.scm)
+gltrace-draw draws a texture. This function is **deprecated**!
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+**Note**: Use [(glgui-trace g x y w h trace color . lim)](Function-333) instead.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| t | Texture to be drawn |
+| x | x-axis starting coordinate |
+| y | y-axis starting coordinate |
+| w | Width |
+| h | Height|
 
 ### Example
-
-This is the example
-
+None provided here!
