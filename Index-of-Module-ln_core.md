@@ -211,8 +211,8 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(u8vector-decompress inbuf)](Function-220) | Returns a compressed vector |
 | [(u8vector-crc32 v)](Function-221) | Return a 32bit cyclic redundancy checksum |
 | [(u8vector-crc8 v)](Function-222) | Return a 8bit cyclic redundancy checksum |
-| [(string->u8vector str)](Function-223) | _placeholder, please help expand!_ |
-| [(u8vector->string vec)](Function-224) | _placeholder, please help expand!_ |
+| [(string->u8vector str)](Function-223) | Convert a string to u8vector |
+| [(u8vector->string vec)](Function-224) | Convert a u8vector to string. Terminates string at first #\0 |
 | [(u8vector->file u8v filename)](Function-225) | _placeholder, please help expand!_ |
 | [(u8vector->u16 v . ofs)](Function-227) | _placeholder, please help expand!_ |
 | [(u8vector->u24 v . ofs)](Function-228) | _placeholder, please help expand!_ |
