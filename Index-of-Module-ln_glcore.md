@@ -9,7 +9,7 @@ _Note_: **Unless you are developing new widgets with special features, you will 
 |--------|-------------------|
 | [(make-gltrace w h mode vmin vmax vlo vhi)](Function-285) | Make a graphical data trace |
 | [(gltrace-add t val)](Function-286) | Add a new data point to a trace |
-| [(gltrace-draw t x y w h)](Function-287) | Draw a trace on a gui |
+| [_(gltrace-draw t x y w h)_](Function-287) | **Deprecated** Draws a trace on a gui, use `glgui-draw` widget instead |
 | [(gltrace-update t)](Function-288) | Update a trace |
 | [(glOrtho arg1 arg2 arg3 arg4 arg5 arg6)](Function-256) | _placeholder, please help expand!_ |
 | [(glColor4f a b c d)](Function-257) | _placeholder, please help expand!_ |
