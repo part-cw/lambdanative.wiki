@@ -1,14 +1,14 @@
 # [(glCoreEnd)](../blob/master/modules/ln_glcore/glcore.scm)
+glCoreEnd simulates an OpenGL `end` call.
 
-_this is a placeholder, please help expand it!_
-
-This is the description
-
-|Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+**Note**: This should not be called by a user directly
 
 ### Example
+Example 1: glgui:draw-line, a very inefficient way of drawing a line
 
-This is the example
-
+    (define (glgui:draw-line x1 y1 x2 y2 color)
+      (glCoreColor color)
+      (glCoreBegin GL_LINES)
+      (glCoreVertex2f (flo x1) (flo y1))
+      (glCoreVertex2f (flo x2) (flo y2))
+      (glCoreEnd))
