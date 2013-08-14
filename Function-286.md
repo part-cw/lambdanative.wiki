@@ -1,5 +1,7 @@
 # [(gltrace-add t val)](../blob/master/modules/ln_glcore/gltrace.scm)
-gltrace-add adds a data point to a trace
+gltrace-add adds a data point to a trace.
+
+**Note**: This doesn't update the texture immediately to save overhead but instead buffers new data points until `gltrace-update` is called.
 
 |Parameter | Description |
 |:--------:|-------------|
