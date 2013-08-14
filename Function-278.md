@@ -20,7 +20,7 @@ Example 1: Draw a box, as specified in [modules/ln_glgui/primitives.scm](../blob
     (define glgui:box (glCoreTextureCreate 4 4 (make-u8vector 16 #xff)))
     (define (glgui:draw-box x y w h c)
       (if (list? c)
-        (glCoreTextureGradientDraw x y w h glgui:box 0.1 0.1 .9 .9 0. c)
+        (glCoreTextureDraw x y w h glgui:box 0.1 0.1 .9 .9 0. c)
         (begin
           (glCoreColor c)
           (glCoreTextureDraw x y w h glgui:box 0.1 0.1 .9 .9 0.)
