@@ -26,7 +26,7 @@ _Note_: **Unless you are developing new widgets with special features, you will 
 | [_(glCoreInit)_](Function-268) | OpenGL initialization. Happens automatically in [ln_glgui](Index-of-Module-ln_glgui) |
 | [(glCoreColor c)](Function-269) | _placeholder, please help expand!_ |
 | [(glCoreBegin type)](Function-270) | _placeholder, please help expand!_ |
-| [(glCoreEnd)](Function-271) | _placeholder, please help expand!_ |
+| [(glCoreEnd)](Function-271) | Simulates an OpenGL `end` call |
 | [(glCoreVertex2f x0 y0 . xtra)](Function-272) | _placeholder, please help expand!_ |
 | [(glCoreTextureCreate w h data . aux)](Function-273) | _placeholder, please help expand!_ |
 | [(glCoreTextureWidth t)](Function-274) | _placeholder, please help expand!_ |
