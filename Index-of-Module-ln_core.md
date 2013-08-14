@@ -208,7 +208,7 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(u8data-f32 u)](Function-217) | Return a 32-bit floating point |
 | [(u8data-f64 u)](Function-218) | Returns a 64-bit floating point |
 | [(u8vector-compress inbuf)](Function-219) | Returns a compressed vector |
-| [(u8vector-decompress inbuf)](Function-220) | Returns a compressed vector |
+| [(u8vector-decompress inbuf)](Function-220) | Returns a decompressed vector |
 | [(u8vector-crc32 v)](Function-221) | Return a 32bit cyclic redundancy checksum |
 | [(u8vector-crc8 v)](Function-222) | Return a 8bit cyclic redundancy checksum |
 | [(string->u8vector str)](Function-223) | Convert a string to u8vector |
