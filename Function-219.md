@@ -1,14 +1,20 @@
 # [(u8vector-compress inbuf)](../blob/master/modules/ln_core/u8vector-compress.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+u8vector-compress returns a compressed u8vector vector or false. It uses FastLZ - lightning-fast lossless compression library.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| inbuf | u8vector to be compressed |
 
 ### Example
+Example 1: Show effects of fastLZ compression and decompression for u8vectors.
 
-This is the example
-
+    > (define v (make-u8vector 200))
+    > (define vc (u8vector-compress v))
+    > (u8vector-length v)
+    200
+    > (u8vector-length vc)
+    11
+    > (define vcu (u8vector-decompress vc))
+    ;; We lack a proper comparison so this will have to do.
+    > (string=? (u8vector->string vcu) (u8vector->string v))
+    #t
