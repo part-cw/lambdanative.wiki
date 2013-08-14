@@ -7,6 +7,10 @@ _Note_: **Unless you are developing new widgets with special features, you will 
 
 | Function | Short Description |
 |--------|-------------------|
+| [(make-gltrace w h mode vmin vmax vlo vhi)](Function-285) | Make a graphical data trace |
+| [(gltrace-add t val)](Function-286) | Add a new data point to a trace |
+| [(gltrace-draw t x y w h)](Function-287) | Draw a trace on a gui |
+| [(gltrace-update t)](Function-288) | Update a trace |
 | [(glOrtho arg1 arg2 arg3 arg4 arg5 arg6)](Function-256) | _placeholder, please help expand!_ |
 | [(glColor4f a b c d)](Function-257) | _placeholder, please help expand!_ |
 | [(glTranslatef a b c)](Function-258) | _placeholder, please help expand!_ |
@@ -36,7 +40,3 @@ _Note_: **Unless you are developing new widgets with special features, you will 
 | [(_glCoreTextureInit t)](Function-282) | _placeholder, please help expand!_ |
 | [(_glCoreTextureReset t)](Function-283) | _placeholder, please help expand!_ |
 | [(glCoreTextureReset)](Function-284) | _placeholder, please help expand!_ |
-| [(make-gltrace w h mode vmin vmax vlo vhi)](Function-285) | _placeholder, please help expand!_ |
-| [(gltrace-add t val)](Function-286) | _placeholder, please help expand!_ |
-| [(gltrace-draw t x y w h)](Function-287) | _placeholder, please help expand!_ |
-| [(gltrace-update t)](Function-288) | _placeholder, please help expand!_ |
