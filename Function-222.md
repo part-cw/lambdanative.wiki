@@ -1,14 +1,15 @@
 # [(u8vector-crc8 v)](../blob/master/modules/ln_core/u8vector-crcs.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+u8vector-crc8 returns a 8bit cyclic redundancy check sum.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| v | u8vector |
 
 ### Example
+Example 1: Run 8 and 32 bit checksums on a u8vector
 
-This is the example
-
+    > (define vec (u8vector 0 1 2 3 4 5 6 7 8 9 10 11))
+    > (u8vector-crc8 vec)
+    51
+    > (u8vector-crc32 vec)
+    3174836710
