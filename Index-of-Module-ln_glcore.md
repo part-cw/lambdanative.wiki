@@ -33,7 +33,7 @@ _Note_: **Unless you are developing new widgets with special features, you will 
 | [(glCoreTextureHeight t)](Function-275) | _placeholder, please help expand!_ |
 | [(glCoreTextureData t)](Function-276) | _placeholder, please help expand!_ |
 | [(glCoreClipPush . coords)](Function-277) | _placeholder, please help expand!_ |
-| [(glCoreTextureDraw x y w0 h0 t x1 y1 x2 y2 r . colors)](Function-278) | _placeholder, please help expand!_ |
+| [(glCoreTextureDraw x y w0 h0 t x1 y1 x2 y2 r . colors)](Function-278) | Draws a rectangular texture with support for basic clipping |
 | [(glCoreTexturePolygonDraw _cx _cy points t _r)](Function-279) | _placeholder, please help expand!_ |
 | [(glCoreTextureUpdate t)](Function-280) | _placeholder, please help expand!_ |
 | [(_glCoreTextureBind t)](Function-281) | _placeholder, please help expand!_ |
