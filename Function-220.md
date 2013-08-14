@@ -3,7 +3,7 @@ u8vector-decompress returns a decompressed u8vector vector or false. It uses Fas
 
 |Parameter | Description |
 |:--------:|-------------|
-| inbuf | u8vector to be compressed |
+| inbuf | u8vector to be decompressed |
 
 ### Example
 Example 1: Show effects of fastLZ compression and decompression for u8vectors.
