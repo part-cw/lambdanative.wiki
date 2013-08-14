@@ -3,7 +3,7 @@ gltrace-add adds a data point to a trace
 
 |Parameter | Description |
 |:--------:|-------------|
-| t | Trace to whic the datum is added |
+| t | Trace to which the datum is added |
 | val | Value of datum added |
 
 ### Example
