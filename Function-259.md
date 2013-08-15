@@ -1,14 +1,11 @@
-# [(glScalef a b c)](../blob/master/modules/ln_glcore/glcore-ffi.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+# [(glScalef x y z)](../blob/master/modules/ln_glcore/glcore-ffi.scm)
+glScalef produces a nonuniform scaling along the x, y, and z axes
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| x | x scaling factor |
+| y | y scaling factor |
+| z | z scaling factor |
 
 ### Example
-
-This is the example
-
+None provided.
