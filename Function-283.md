@@ -1,14 +1,17 @@
 # [(_glCoreTextureReset t)](../blob/master/modules/ln_glcore/glcore.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+_glCoreTextureReset resets/clears a texture
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| t | Texture to be cleared |
 
 ### Example
+Example 1: As used in [(glCoreTextureReset)](Function-284) in a loop that clears all textures:
 
-This is the example
-
+    (define (glCoreTextureReset)
+      (let ((tlist '()))
+         (table-for-each (lambda (k v) (set! tlist (append tlist (list k)))) glCore:textures)
+         (let loop ((ts tlist))
+            (if (fx> (length ts) 0) (begin
+            (_glCoreTextureReset (car ts))
+            (loop (cdr ts)))))))
