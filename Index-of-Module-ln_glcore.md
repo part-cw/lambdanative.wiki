@@ -16,13 +16,13 @@ _Note_: **Unless you are developing new widgets with special features, you will 
 | [(glTranslatef x y z)](Function-258) | Produces a translation by xyz |
 | [(glScalef x y z)](Function-259) | Produces a nonuniform scaling along xyz axes |
 | [(glRotatef a x y z)](Function-260) | Produces a rotation of angle degrees around xyz |
-| [(glVertexPointer arg1 arg2 arg3 arg4)](Function-261) | _placeholder, please help expand!_ |
-| [(glColorPointer arg1 arg2 arg3 arg4)](Function-262) | _placeholder, please help expand!_ |
-| [(glTexCoordPointer arg1 arg2 arg3 arg4)](Function-263) | _placeholder, please help expand!_ |
-| [(glGenTextures arg1 arg2)](Function-264) | _placeholder, please help expand!_ |
-| [(glDeleteTextures arg1 arg2)](Function-265) | _placeholder, please help expand!_ |
-| [(glTexImage2D arg1 arg2 arg3 arg4 arg5 arg6 arg7 arg8 arg9)](Function-266) | _placeholder, please help expand!_ |
-| [(glTexSubImage2D arg1 arg2 arg3 arg4 arg5 arg6 arg7 arg8 arg9)](Function-267) | _placeholder, please help expand!_ |
+| [(glVertexPointer size type stride pointer)](Function-261) | Define an array of vertex data |
+| [(glColorPointer size type stride pointer)](Function-262) |  Define an array of colors |
+| [(glTexCoordPointer size type stride pointer)](Function-263) | Define an array of texture coordinates |
+| [(glGenTextures n textures)](Function-264) | Generates texture names |
+| [(glDeleteTextures n textures)](Function-265) | Delete named textures |
+| [(glTexImage2D target level internalFormat width height border format type data)](Function-266) | Specify a two-dimensional texture image |
+| [(glTexSubImage2D target level internalFormat width height border format type data)](Function-267) | Specify a two-dimensional texture subimage |
 | [_(glCoreInit)_](Function-268) | OpenGL initialization. Happens automatically in [ln_glgui](Index-of-Module-ln_glgui) |
 | [(glCoreColor c)](Function-269) | Set a texture color |
 | [(glCoreBegin type)](Function-270) | Simulates an OpenGL `begin` call |
