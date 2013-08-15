@@ -1,5 +1,5 @@
 # [(glCoreClipPush . coords)](../blob/master/modules/ln_glcore/glcore.scm)
-glCoreClipPush manages a clip stack. `glCoreClipPop` points to the same function
+glCoreClipPush manages a clip stack, it is used to crop textures. `glCoreClipPop` points to the same function
 
 |Parameter | Description |
 |:--------:|-------------|
