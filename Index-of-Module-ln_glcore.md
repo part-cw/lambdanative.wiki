@@ -24,18 +24,18 @@ _Note_: **Unless you are developing new widgets with special features, you will 
 | [(glTexImage2D arg1 arg2 arg3 arg4 arg5 arg6 arg7 arg8 arg9)](Function-266) | _placeholder, please help expand!_ |
 | [(glTexSubImage2D arg1 arg2 arg3 arg4 arg5 arg6 arg7 arg8 arg9)](Function-267) | _placeholder, please help expand!_ |
 | [_(glCoreInit)_](Function-268) | OpenGL initialization. Happens automatically in [ln_glgui](Index-of-Module-ln_glgui) |
-| [(glCoreColor c)](Function-269) | _placeholder, please help expand!_ |
+| [(glCoreColor c)](Function-269) | Set a texture color |
 | [(glCoreBegin type)](Function-270) | _placeholder, please help expand!_ |
 | [(glCoreEnd)](Function-271) | Simulates an OpenGL `end` call |
 | [(glCoreVertex2f x0 y0 . xtra)](Function-272) | _placeholder, please help expand!_ |
-| [(glCoreTextureCreate w h data . aux)](Function-273) | _placeholder, please help expand!_ |
+| [(glCoreTextureCreate w h data . aux)](Function-273) | Creates a texture |
 | [(glCoreTextureWidth t)](Function-274) | _placeholder, please help expand!_ |
 | [(glCoreTextureHeight t)](Function-275) | _placeholder, please help expand!_ |
-| [(glCoreTextureData t)](Function-276) | _placeholder, please help expand!_ |
-| [(glCoreClipPush . coords)](Function-277) | _placeholder, please help expand!_ |
+| [(glCoreTextureData t)](Function-276) | Returns texture data |
+| [(glCoreClipPush . coords)](Function-277) | Manages a clip stack to crop textures |
 | [(glCoreTextureDraw x y w0 h0 t x1 y1 x2 y2 r . colors)](Function-278) | Draws a rectangular texture with support for basic clipping |
-| [(glCoreTexturePolygonDraw _cx _cy points t _r)](Function-279) | _placeholder, please help expand!_ |
-| [(glCoreTextureUpdate t)](Function-280) | _placeholder, please help expand!_ |
+| [(glCoreTexturePolygonDraw _cx _cy points t _r)](Function-279) | Draws a polygon shaped texture made of triangles |
+| [(glCoreTextureUpdate t)](Function-280) | Updates texture data (for dynamic textures) |
 | [(_glCoreTextureBind t)](Function-281) | _placeholder, please help expand!_ |
 | [(_glCoreTextureInit t)](Function-282) | _placeholder, please help expand!_ |
 | [(_glCoreTextureReset t)](Function-283) | _placeholder, please help expand!_ |
