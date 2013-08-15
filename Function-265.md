@@ -1,14 +1,12 @@
 # [(glDeleteTextures arg1 arg2)](../blob/master/modules/ln_glcore/glcore-ffi.scm)
+glDeleteTextures deletes named textures.
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+**Note**: Not sure this actually works!
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| n | Number of texture names to be deleted |
+| textures | Array of textures to be deleted |
 
 ### Example
-
-This is the example
-
+None provided.
