@@ -1,14 +1,16 @@
 # [(glCoreBegin type)](../blob/master/modules/ln_glcore/glcore.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+glCoreEnd simulates an OpenGL `begin` call.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| type | Geometric Primitive Types, such as GL_LINES |
 
 ### Example
+Example 1: glgui:draw-line, a very inefficient way of drawing a line
 
-This is the example
-
+    (define (glgui:draw-line x1 y1 x2 y2 color)
+      (glCoreColor color)
+      (glCoreBegin GL_LINES)
+      (glCoreVertex2f (flo x1) (flo y1))
+      (glCoreVertex2f (flo x2) (flo y2))
+      (glCoreEnd))
