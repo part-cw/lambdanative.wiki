@@ -1,14 +1,12 @@
-# [(glVertexPointer arg1 arg2 arg3 arg4)](../blob/master/modules/ln_glcore/glcore-ffi.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+# [(glVertexPointer size type stride pointer)](../blob/master/modules/ln_glcore/glcore-ffi.scm)
+glVertexPointer defines an array of vertex data.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| size | Number of coordinates per vertex |
+| type | Data type of each coordinate in the array |
+| stride | Byte offset between consecutive vertices |
+| pointer | Pointer to the first coordinate of the first vertex |
 
 ### Example
-
-This is the example
-
+None provided.
