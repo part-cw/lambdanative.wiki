@@ -13,9 +13,9 @@ _Note_: **Unless you are developing new widgets with special features, you will 
 | [(gltrace-update t)](Function-288) | Update a trace |
 | [(glOrtho arg1 arg2 arg3 arg4 arg5 arg6)](Function-256) | _placeholder, please help expand!_ |
 | [(glColor4f a b c d)](Function-257) | _placeholder, please help expand!_ |
-| [(glTranslatef a b c)](Function-258) | _placeholder, please help expand!_ |
-| [(glScalef a b c)](Function-259) | _placeholder, please help expand!_ |
-| [(glRotatef a b c d)](Function-260) | _placeholder, please help expand!_ |
+| [(glTranslatef x y z)](Function-258) | Produces a translation by xyz |
+| [(glScalef x y z)](Function-259) | Produces a nonuniform scaling along xyz axes |
+| [(glRotatef a x y z)](Function-260) | Produces a rotation of angle degrees around xyz |
 | [(glVertexPointer arg1 arg2 arg3 arg4)](Function-261) | _placeholder, please help expand!_ |
 | [(glColorPointer arg1 arg2 arg3 arg4)](Function-262) | _placeholder, please help expand!_ |
 | [(glTexCoordPointer arg1 arg2 arg3 arg4)](Function-263) | _placeholder, please help expand!_ |
