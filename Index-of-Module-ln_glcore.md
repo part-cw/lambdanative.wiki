@@ -23,6 +23,20 @@ _Note_: **Unless you are developing new widgets with special features, you will 
 | [(glDeleteTextures n textures)](Function-265) | Delete named textures |
 | [(glTexImage2D target level internalFormat width height border format type data)](Function-266) | Specify a two-dimensional texture image |
 | [(glTexSubImage2D target level internalFormat width height border format type data)](Function-267) | Specify a two-dimensional texture subimage |
+| [(glLoadIdentity)](Function-153) | Replace the current matrix with the identity matrix |
+| [(glClear mask)](Function-154) | Clear buffers to preset values  |
+| [(glClearColor r g b a)](Function-155) | Specify clear values for the color buffers |
+| [(glMatrixMode mode)](Function-156) | Specify which matrix is the current matrix |
+| [(glPushMatrix)](Function-157) | Push the current matrix stack |
+| [(glPopMatrix)](Function-158) | Pop the current matrix stack |
+| [(glEnable cap)](Function-159) | Enable server-side GL capabilities |
+| [(glDisable cap)](Function-160) | Disable server-side GL capabilities |
+| [(glBlendFunc sfactor dfactor)](Function-161) | Specify pixel arithmetic |
+| [(glEnableClientState cap)](Function-162) | Enable client-side capability |
+| [(glDisableClientState cap)](Function-163) | Disable client-side capability |
+| [(glDrawArrays mode first count)](Function-164) | Render primitives from array data |
+| [(glBindTexture target texture)](Function-165) | Bind a named texture to a texturing target |
+| [(glTexParameteri target pname param)](Function-166) | Set texture parameters |
 | [_(glCoreInit)_](Function-268) | OpenGL initialization. Happens automatically in [ln_glgui](Index-of-Module-ln_glgui) |
 | [(glCoreColor c)](Function-269) | Set a texture color |
 | [(glCoreBegin type)](Function-270) | Simulates an OpenGL `begin` call |
