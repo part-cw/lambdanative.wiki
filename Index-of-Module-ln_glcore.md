@@ -36,7 +36,7 @@ _Note_: **Unless you are developing new widgets with special features, you will 
 | [(glCoreTextureDraw x y w0 h0 t x1 y1 x2 y2 r . colors)](Function-278) | Draws a rectangular texture with support for basic clipping |
 | [(glCoreTexturePolygonDraw _cx _cy points t _r)](Function-279) | Draws a polygon shaped texture made of triangles |
 | [(glCoreTextureUpdate t)](Function-280) | Updates texture data (for dynamic textures) |
-| [(_glCoreTextureBind t)](Function-281) | _placeholder, please help expand!_ |
-| [(_glCoreTextureInit t)](Function-282) | _placeholder, please help expand!_ |
+| [(_glCoreTextureBind t)](Function-281) | Bind a texture |
+| [(_glCoreTextureInit t)](Function-282) | Initialize a texture |
 | [(_glCoreTextureReset t)](Function-283) | Reset/clears a texture entry |
 | [(glCoreTextureReset)](Function-284) | Clear all textures |
