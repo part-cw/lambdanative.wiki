@@ -38,5 +38,5 @@ _Note_: **Unless you are developing new widgets with special features, you will 
 | [(glCoreTextureUpdate t)](Function-280) | Updates texture data (for dynamic textures) |
 | [(_glCoreTextureBind t)](Function-281) | _placeholder, please help expand!_ |
 | [(_glCoreTextureInit t)](Function-282) | _placeholder, please help expand!_ |
-| [(_glCoreTextureReset t)](Function-283) | _placeholder, please help expand!_ |
-| [(glCoreTextureReset)](Function-284) | _placeholder, please help expand!_ |
+| [(_glCoreTextureReset t)](Function-283) | Reset/clears a texture entry |
+| [(glCoreTextureReset)](Function-284) | Clear all textures |
