@@ -1,14 +1,12 @@
-# [(glColor4f a b c d)](../blob/master/modules/ln_glcore/glcore-ffi.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+# [(glColor4f r g b a)](../blob/master/modules/ln_glcore/glcore-ffi.scm)
+glColor4f sets a new floating point four-valued RGBA color.
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| t | Red channel value |
+| g | Green channel value |
+| b | Blue channel value |
+| a | Alpha (transparency) channel value |
 
 ### Example
-
-This is the example
-
+None provided.
