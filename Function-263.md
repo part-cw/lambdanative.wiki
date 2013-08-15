@@ -1,14 +1,12 @@
-# [(glTexCoordPointer arg1 arg2 arg3 arg4)](../blob/master/modules/ln_glcore/glcore-ffi.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
+# [(glTexCoordPointer size type stride pointer)](../blob/master/modules/ln_glcore/glcore-ffi.scm)
+glTexCoordPointer defines an array of texture coordinates
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| size | Number of coordinates per array element |
+| type | Data type of each texture component |
+| stride | Byte offset between consecutive textures |
+| pointer | Pointer to the first coordinate of the first texture coordinate set |
 
 ### Example
-
-This is the example
-
+None provided.
