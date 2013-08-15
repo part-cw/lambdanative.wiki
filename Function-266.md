@@ -1,14 +1,19 @@
-# [(glTexImage2D arg1 arg2 arg3 arg4 arg5 arg6 arg7 arg8 arg9)](../blob/master/modules/ln_glcore/glcore-ffi.scm)
+# [(glTexImage2D target level internalFormat width height border format type data)](../blob/master/modules/ln_glcore/glcore-ffi.scm)
+glTexImage2D specifies a two-dimensional texture image.
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+**Note:** Unknown if this really works!
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| target | Target texture |
+| level | Level-of-detail number |
+| internalFormat | Number of color components in the texture |
+| width | Width of the texture image |
+| height | Height of the texture image |
+| border | Width of the border |
+| format | Format of the pixel data |
+| type | Data type of the pixel data |
+| data | Pointer to the image data in memory |
 
 ### Example
-
-This is the example
-
+None provided.
