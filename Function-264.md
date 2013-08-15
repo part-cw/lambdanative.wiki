@@ -1,14 +1,12 @@
-# [(glGenTextures arg1 arg2)](../blob/master/modules/ln_glcore/glcore-ffi.scm)
+# [(glGenTextures n textures)](../blob/master/modules/ln_glcore/glcore-ffi.scm)
+glGenTextures generates texture names.
 
-_this is a placeholder, please help expand it!_
-
-This is the description
+**Note**: Not sure this actually works!
 
 |Parameter | Description |
 |:--------:|-------------|
-| P | This is parameter P |
+| n | Number of texture names to be generated |
+| textures | Array in which the generated texture names are stored |
 
 ### Example
-
-This is the example
-
+None provided.
