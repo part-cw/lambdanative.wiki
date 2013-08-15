@@ -25,9 +25,9 @@ _Note_: **Unless you are developing new widgets with special features, you will 
 | [(glTexSubImage2D arg1 arg2 arg3 arg4 arg5 arg6 arg7 arg8 arg9)](Function-267) | _placeholder, please help expand!_ |
 | [_(glCoreInit)_](Function-268) | OpenGL initialization. Happens automatically in [ln_glgui](Index-of-Module-ln_glgui) |
 | [(glCoreColor c)](Function-269) | Set a texture color |
-| [(glCoreBegin type)](Function-270) | _placeholder, please help expand!_ |
+| [(glCoreBegin type)](Function-270) | Simulates an OpenGL `begin` call |
 | [(glCoreEnd)](Function-271) | Simulates an OpenGL `end` call |
-| [(glCoreVertex2f x0 y0 . xtra)](Function-272) | _placeholder, please help expand!_ |
+| [(glCoreVertex2f x0 y0 . xtra)](Function-272) | Simulate OpenGL `vertex` call |
 | [(glCoreTextureCreate w h data . aux)](Function-273) | Creates a texture |
 | [(glCoreTextureWidth t)](Function-274) | Returns the texture width |
 | [(glCoreTextureHeight t)](Function-275) | Returns the texture height |
