@@ -11,8 +11,8 @@ _Note_: **Unless you are developing new widgets with special features, you will 
 | [(gltrace-add t val)](Function-286) | Add a new data point to a trace |
 | [_(gltrace-draw t x y w h)_](Function-287) | **Deprecated** Draws a trace on a gui, use `glgui-draw` widget instead |
 | [(gltrace-update t)](Function-288) | Update a trace |
-| [(glOrtho arg1 arg2 arg3 arg4 arg5 arg6)](Function-256) | _placeholder, please help expand!_ |
-| [(glColor4f a b c d)](Function-257) | _placeholder, please help expand!_ |
+| [(glOrtho arg1 arg2 arg3 arg4 arg5 arg6)](Function-256) | Transformation that produces a parallel projection |
+| [(glColor4f a b c d)](Function-257) | Sets a new floating point four-valued RGBA color |
 | [(glTranslatef x y z)](Function-258) | Produces a translation by xyz |
 | [(glScalef x y z)](Function-259) | Produces a nonuniform scaling along xyz axes |
 | [(glRotatef a x y z)](Function-260) | Produces a rotation of angle degrees around xyz |
