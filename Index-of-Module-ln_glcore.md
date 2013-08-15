@@ -29,8 +29,8 @@ _Note_: **Unless you are developing new widgets with special features, you will 
 | [(glCoreEnd)](Function-271) | Simulates an OpenGL `end` call |
 | [(glCoreVertex2f x0 y0 . xtra)](Function-272) | _placeholder, please help expand!_ |
 | [(glCoreTextureCreate w h data . aux)](Function-273) | Creates a texture |
-| [(glCoreTextureWidth t)](Function-274) | _placeholder, please help expand!_ |
-| [(glCoreTextureHeight t)](Function-275) | _placeholder, please help expand!_ |
+| [(glCoreTextureWidth t)](Function-274) | Returns the texture width |
+| [(glCoreTextureHeight t)](Function-275) | Returns the texture height |
 | [(glCoreTextureData t)](Function-276) | Returns texture data |
 | [(glCoreClipPush . coords)](Function-277) | Manages a clip stack to crop textures |
 | [(glCoreTextureDraw x y w0 h0 t x1 y1 x2 y2 r . colors)](Function-278) | Draws a rectangular texture with support for basic clipping |
