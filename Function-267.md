@@ -1,7 +1,6 @@
 # [(glTexSubImage2D target level internalFormat width height border format type data)](../blob/master/modules/ln_glcore/glcore-ffi.scm)
 glTexSubImage2D specifies a two-dimensional texture subimage.
 
-
 **Note:** Unknown if this really works!
 
 |Parameter | Description |
