@@ -19,7 +19,7 @@
 + [[httpsclient|Index-of-Module-httpsclient]]
 + [[ln_audio|Index-of-Module-ln_audio]]
 + [[ln_core|Index-of-Module-ln_core]] $
-+ [[ln_glcore|Index-of-Module-ln_glcore]] @
++ [[ln_glcore|Index-of-Module-ln_glcore]]
 + [[ln_glgui|Index-of-Module-ln_glgui]]
 + [[ln_store|Index-of-Module-ln_store]]
 + [[multitouch|Index-of-Module-multitouch]]
@@ -38,5 +38,4 @@
 + [[trendoutput|Plugin-trendoutput]]
 + [[waveoutput|Plugin-waveoutput]]
 
-@ incomplete
 $ mostly complete

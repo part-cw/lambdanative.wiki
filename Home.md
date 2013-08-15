@@ -1,17 +1,7 @@
-Welcome to the LambdaNative Wiki.
-Please bear with us as we complete the LambdaNative 450+ API wiki entries!
+**Welcome to the LambdaNative Wiki**.
 
-If you are new to LambdaNative, please read [[Getting Started|Getting Started]] for information on how
-to setup the LambdaNative build environment and install the required
+If you are new to LambdaNative, please read [[Getting Started|Getting Started]] for information on how to setup the LambdaNative build environment and install the required
 supporting tools and SDKs.
-
-| Date | Documentation status |
-|:----:|--------|
-|2013-08-12 | API expansion 75% complete |
-|2013-08-08 | API expansion 50% complete |
-|2013-08-06 | API expansion 30% complete |
-| | Added application  and compilation information |
-|2013-08-02 |  First push of API skeleton |
 
 ### Introduction
 
