@@ -1,14 +1,12 @@
 # [(glCoreTextureReset)](../blob/master/modules/ln_glcore/glcore.scm)
-
-_this is a placeholder, please help expand it!_
-
-This is the description
-
-|Parameter | Description |
-|:--------:|-------------|
-| P | This is parameter P |
+glCoreTextureReset clears all textures.
 
 ### Example
+Example 1: As used in (glCoreInit) as suspend/resume might invalidate the textures
 
-This is the example
-
+    (define (glCoreInit)
+      (if glCore:needsinit (begin
+        (glCoreTextureReset)
+        (glClearColor 0. 0. 0. 0.)
+        ;; Many more omitted here
+      )))
