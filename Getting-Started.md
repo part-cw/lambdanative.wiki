@@ -8,6 +8,7 @@ A number of tools are needed to support the framework. Please ensure that these 
 * `libfreetype` for rendering vector fonts
 * `OpenGL` API (headers) and libraries
 * `libasound` for sound if developing on/for Linux
+* `libportaudio` from ports if developing on OpenBSD
 
 #### Tools
 * `wget` for pulling library code from the net
