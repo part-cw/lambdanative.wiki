@@ -13,9 +13,9 @@ glgui-label-wrapped creates a wrapping Label widget from a string. It behaves ju
 | color | The widget color |
 | _bgcolor_ | Optional: The widget background color |
 
-Additional parameters that can be set using glgui-widget-set:
+Additional attributes that can be set using glgui-widget-set:
 
-|Parameter | Default Value | Description |
+|Attribute | Default Value | Description |
 |:--------:|:-------:|-------------|
 | rounded | False | If true, the background rectangle has rounded corners. |
 | aftercharcb | False | If set to a procedure and focus is true, then the procedure is called after each character is typed or deleted. |
