@@ -61,11 +61,11 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(list-delete-item lst item)](Function-87) | Remove an item from a list |
 | [(list-set! lst pos item)](Function-88) | Replaces a list item |
 | [(list-pos lst element)](Function-89) | Determine the position of an element in a list |
-| [(listlist? obj)(Function-167) | Check if an object is a list of lists |
-| [(listlist-map m ll)(Function-168) | Apply mapping to list of lists |
-| [(listlist-apply f ll)(Function-169) | Apply a function to a list of lists |
-| [(transpose lst) (Function-170) | Transpose a list of lists |
-| [(flatten lst) (Function-171) | Flatten a list of lists |
+| [(listlist? obj)](Function-167) | Check if an object is a list of lists |
+| [(listlist-map m ll)](Function-168) | Apply mapping to list of lists |
+| [(listlist-apply f ll)](Function-169) | Apply a function to a list of lists |
+| [(transpose lst)](Function-170) | Transpose a list of lists |
+| [(flatten lst)](Function-171) | Flatten a list of lists |
 | [(log-debug  s v . x)](Function-90) | Log information with DEBUG prefix, if verbosity is sufficiently high |
 | [(log-error  s . x)](Function-370) | Log information with ERROR prefix |
 | [(log-status s . x)](Function-371) | Log information with STATUS prefix |
