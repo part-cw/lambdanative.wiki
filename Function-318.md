@@ -1,5 +1,5 @@
 # [(glgui-label-wrapped g x y w h label fnt color . bgcolor)](../blob/master/modules/ln_glgui/label.scm)
-glgui-label-wrapped creates a wrapping Label widget from a string. It behaves just like glgui-label and takes the same parameters. The only difference is that this function wraps the text. It starts the text in the upper left corner and continues in rows if the string is longer, until the box is full.
+glgui-label-wrapped creates a wrapping Label widget from a string. It behaves just like glgui-label and takes the same parameters. The only difference is that this function wraps the text. It starts the text in the upper left corner and continues in rows if the string is longer, until the box is full. Other attributes of the widget that can be set after this procedure are listed below the example.
 
 |Parameter | Description |
 |:--------:|-------------|
@@ -20,7 +20,7 @@ Example 1: Create a label to be used in a popup box,which wraps the text at appr
 
 ### Attributes
 
-Besides the parameters set in the procedure, the label has the following attributes that can be set using glgui-widget-set:
+Besides the parameters set in the procedure, the widget has the following attributes that can be set using glgui-widget-set:
 
 |Attribute | Default Value | Description |
 |:--------:|:-------:|-------------|
@@ -36,6 +36,6 @@ Besides the parameters set in the procedure, the label has the following attribu
 | align | GUI_ALIGNLEFT | This controls the alignment of the text within the horizontal dimensions of the label. If set to GUI_ALIGNCENTER, the text is centered and if set to GUI_ALIGNRIGHT the text is aligned to the right. |
 
 ### Example
-Example 2: Hides the label popup-text that was created in Example 1.
+Example 2: Hides the widget popup-text that was created in Example 1.
 
     (glgui-widget-set! gui:popup popup-text 'hidden #t)
