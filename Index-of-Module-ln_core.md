@@ -113,6 +113,7 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(pos-lin x)](Function-112) | _placeholder, please help expand!_ |
 | [(lambda-fmodulo y)](Function-113) | _placeholder, please help expand!_ |
 | [(round-decimal num place)](Function-114) | Round to decimal place |
+| [(packtool-unpack file cdata)](Function-173) | Extract an embedded file at startup |
 | [(string-trim str)](Function-115) | Removing spaces from start and end of string |
 | [(string-remove-quotes str)](Function-116) | Removing quotation marks from start and end of string |
 | [(string-remove-spaces str)](Function-117) | Removes all spaces from string |
