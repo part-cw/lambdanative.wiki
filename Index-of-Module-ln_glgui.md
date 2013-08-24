@@ -36,6 +36,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-modal g img color)](Function-323) | Adds a simple modal widget |
 | [(glgui-numberwheel g x y w h vmin vmax icon coloricon colorvalue colorshade font1 font2 icon2 . steps)](Function-324) | Creates a horizontal oriented number/text wheel widget |
 | [(glgui-pixmap g x y img . stretch)](Function-325) | Creates a pixmap image |
+| [(glgui-utf8-set! flag)](Function-174) | Changes UTF8 use for string<->glyphs conversion |
 | [(string-split-width str w fnt)](Function-327) | Returns a modified version of a string wrapped to fit into a specified width |
 | [(string-split-width-rtl str w fnt)](Function-172) | Returns a modified version of a right-to-left string wrapped to fit into a specified width |
 | [(glgui-screenindicator g x y w h c)](Function-328) | Create a screen indicator, mainly to indicate screen that can be navigated to using sliding motions |
