@@ -1,13 +1,13 @@
 # [(unicode->utf8string src)](../blob/master/modules/ln_core/utf8string.scm)
-unicode->utf8string converts a Unicode string to UTF8.
+unicode->utf8string converts a Unicode string to UTF8. Unicode strings are lists of numbers.
 
 |Parameter | Description |
 |:--------:|-------------|
 | src | Unicode string operated on |
 
 ### Example
-Example 1: Convert Sindhi UTF8 string for "Username" to Unicode string
+Example 1: Convert Unicode string for "Fußball" to UTF8
 
-    > (define str "استعمال ڪندڙ جو نالو")
-    > (utf8string->unicode str)
-    (1575 1587 1578 1593 1605 1575 1604 32 1706 1606 1583 1689 32 1580 1608 32 1606 1575 1604 1608)
+    > (define str '(70 117 223 98 97 108 108))
+    > (unicode->utf8string str)
+    "Fu\303\237ball"
