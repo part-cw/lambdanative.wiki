@@ -3,6 +3,7 @@ The REDCap module allows data export-/import to an Research Electronic Data Capt
 
 | Function | Short Description |
 |--------|-------------------|
+| [(redcap-url-set! url)](Function-178) | Set the REDCap URL if server uses non-standard url |
 | [(redcap-export-metadata host token . xargs)](Function-384) | Export the REDCap data dictionary |
 | [(redcap-import-record host token record data . xargs)](Function-385) | Import Record into REDCap using lists of data |
 | [(redcap-import-record-csv host token str . xargs)](Function-386) | Import Record into REDCap using csv strings |
