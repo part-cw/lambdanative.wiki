@@ -8,6 +8,6 @@ unicode->utf8string converts a Unicode string to UTF8. Unicode strings are lists
 ### Example
 Example 1: Convert Unicode string for "Fußball" to UTF8
 
-    > (define str '(70 117 223 98 97 108 108))
+    > (define str '(70 117 195 159 98 97 108 108))
     > (unicode->utf8string str)
-    "Fu\303\237ball"
+    "Fu\303\203\302\237ball"
