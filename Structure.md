@@ -12,7 +12,7 @@ The LambdaNative framework is organized in a modular way to facilitate concurren
 | modules/ | Application modules |
 | plugins/ | Application plugins |
 | bootstraps/ |  Platform launchers |
-| tools | Resource compilation tools and misc utilities |
+| tools/ | Resource compilation tools and misc utilities |
 
 ### Framework Cache
 
