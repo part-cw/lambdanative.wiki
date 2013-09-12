@@ -33,6 +33,12 @@ permissions on the directories to allow your development account full access.
 2. Follow the standard online procedures to create an iOS Development Certificate, and, optionally, an iOS Distribution Certificate, and register your device(s) for development.
 3. Use XCode to create and sync a Provisioning Profile onto your device(s). The XCode build chain will not work properly if you do this step outside of XCode.
 
+#### BlackBerry 10 (mac or linux)
+1. Install the BlackBerry Native SDK. 
+2. Register as a BlackBerry developer and generate a BlackBerry ID token
+3. Use the SDK Wizard to generate certificates and setup a device for development; generating a debug token and installing it on the device.
+4. Update SETUP and PROFILE with the relevant passwords and paths
+
 #### Linux cross-compilation (mac)
 Install a linux cross-compiler under `/usr/local` to create linux binaries.
 
