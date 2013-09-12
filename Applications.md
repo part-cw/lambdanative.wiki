@@ -12,3 +12,4 @@ These are the files that make up an application:
 | [[sounds(dir)|sounds(dir)]] | Directory of WAV and OGG sounds |
 | [FONTS](FONTS) | List of pre-rendered bitmap fonts |
 | [STRINGS](STRINGS) | List of pre-rendered strings |
+| [EMBED](EMBED) | List of files to embed into the application |
