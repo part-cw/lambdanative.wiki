@@ -7,7 +7,7 @@ supporting tools and SDKs.
 
 LambdaNative is an open-source (BSD licensed) cross-platform
 development environment written in Scheme ([Gambit-C](https://github.com/feeley/gambit)), supporting
-Android, iOS, OS X, Linux, Windows and OpenBSD.
+Android, BlackBerry 10, iOS, OS X, Linux, Windows and OpenBSD.
 
 LambdaNative is actively developed and used at the
 University of British Columbia by the [Pediatric Anesthesia
