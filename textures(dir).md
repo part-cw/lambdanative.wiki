@@ -2,7 +2,7 @@ The `textures` directory contains PNG files to be converted into OpenGL textures
 
 Textures are accessible as `<png name>.img` in the application. For example, the texture corresponding to the image file `splash.png` can be referenced as `splash.img` in the code.
 
-The texture `.img` parameters are lists,
+The texture `<png name>.img` parameters are actually lists,
 
 ```
 (w h texturedata x1 y1 x2 y2)
