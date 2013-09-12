@@ -5,5 +5,5 @@ The `config` module is *REQUIRED* for all applications, and
 
 ```
 $ cat apps/uSquish/MODULES 
-config eventloop ln_core ln_glcore ln_glgui ln_audio csv
+config eventloop ln_core ln_glcore ln_glgui audio csv
 ```
