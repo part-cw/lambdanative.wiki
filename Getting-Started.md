@@ -35,9 +35,9 @@ permissions on the directories to allow your development account full access.
 
 #### BlackBerry 10 (mac or linux)
 1. Install the BlackBerry Native SDK. 
-2. Register as a BlackBerry developer and generate a BlackBerry ID token
+2. Register as a BlackBerry developer and generate a BlackBerry ID token.
 3. Use the SDK Wizard to generate certificates and setup a device for development; generating a debug token and installing it on the device.
-4. Update SETUP and PROFILE with the relevant passwords and paths
+4. Update SETUP and PROFILE with the relevant passwords and paths.
 
 #### Linux cross-compilation (mac)
 Install a linux cross-compiler under `/usr/local` to create linux binaries.
