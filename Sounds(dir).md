@@ -3,7 +3,7 @@ WAV files must be uncompressed single-chunk 16 bit pcm at 44100Hz sampling rate.
 
 Note that Android is picky about sound file names, and will not accept non-alphanumeric characters like hyphens and underscores.
  
-For example, if `test.ogg` is included in the sounds directory, it can be loaded and played as follows (relies on the `audio` module):
+For example, if `test.ogg` is included in the sounds directory, it can be loaded and played as follows (requires the `audio` module):
 ```
 (audiofile-init)
 ..
@@ -11,5 +11,5 @@ For example, if `test.ogg` is included in the sounds directory, it can be loaded
 ..
 (audiofile-play myid)
 ```
-Note that the argument to `audiofile-load` has no extension.
+Note that the argument to `audiofile-load` has no file extension.
  
