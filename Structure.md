@@ -12,8 +12,7 @@ The LambdaNative framework is organized in a modular way to facilitate concurren
 | modules/ | Application modules |
 | plugins/ | Application plugins |
 | bootstraps/ |  Platform launchers |
-| tools/pngtools | PNG texture generator |
-| tools/ttftools    | TTF texture generator |
+| tools | resource compilation tools and misc utilities |
 
 ### Framework Cache
 
