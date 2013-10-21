@@ -23,6 +23,7 @@ _Note_: **Unless you are developing new widgets with special features, you will 
 | [(glDeleteTextures n textures)](Function-265) | Delete named textures |
 | [(glTexImage2D target level internalFormat width height border format type data)](Function-266) | Specify a two-dimensional texture image |
 | [(glTexSubImage2D target level internalFormat width height border format type data)](Function-267) | Specify a two-dimensional texture subimage |
+| [(glLineWidth width)](Function-308) | Specify the width of rasterized lines |
 | [(glLoadIdentity)](Function-153) | Replace the current matrix with the identity matrix |
 | [(glClear mask)](Function-154) | Clear buffers to preset values  |
 | [(glClearColor r g b a)](Function-155) | Specify clear values for the color buffers |
