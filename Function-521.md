@@ -7,8 +7,8 @@ glFrustum multiplies the current matrix by a perspective matrix.
 | right | Coordinates for right vertical clipping plane |
 | bottom | Coordinate for bottom horizontal clipping plane |
 | top | Coordinate for top horizontal clipping plane |
-| nearVal | Distances to near depth clipping planes. _>0_ |
-| farVal | Distances to far depth clipping planes. _>0_ |
+| nearVal | Distances to near depth clipping plane (**>0**) |
+| farVal | Distances to far depth clipping planes (**>0**) |
 
 ### Example
 Example 1: From [DemoCube](../blob/master/apps/DemoCube/main.scm)'s custom rendering function
