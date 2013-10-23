@@ -47,7 +47,7 @@ _Note_: **Unless you are developing new widgets with special features, you will 
 | [(glCoreBegin type)](Function-270) | Simulates an OpenGL `begin` call |
 | [(glCoreEnd)](Function-271) | Simulates an OpenGL `end` call |
 | [(glCoreVertex2f x0 y0 . xtra)](Function-272) | Simulate OpenGL `vertex` call |
-| [(glCoreVertex3f x0 y0 z0 . xtra)](Function-513) | Simulate OpenGL 3D `vertex` call |
+| [(glCoreVertex3f x0 y0 z0 . xtra)](Function-523) | Simulate OpenGL 3D `vertex` call |
 | [(glCoreTextureCreate w h data . aux)](Function-273) | Creates a texture |
 | [(glCoreTextureWidth t)](Function-274) | Returns the texture width |
 | [(glCoreTextureHeight t)](Function-275) | Returns the texture height |
