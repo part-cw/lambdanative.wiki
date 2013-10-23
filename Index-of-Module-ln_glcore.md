@@ -24,6 +24,9 @@ _Note_: **Unless you are developing new widgets with special features, you will 
 | [(glTexImage2D target level internalFormat width height border format type data)](Function-266) | Specify a two-dimensional texture image |
 | [(glTexSubImage2D target level internalFormat width height border format type data)](Function-267) | Specify a two-dimensional texture subimage |
 | [(glLineWidth width)](Function-308) | Specify the width of rasterized lines |
+| [(glDepthMask flag)](Function-515) | Enables writing into the depth buffer (for 3D use) |
+| [(glCullFace mode)](Function-516) | Determines which facets can be culled (for 3D use) |
+| [(glFrustum left right bottom top nearVal farVal)](Function-517) | Multiplies the current matrix by a perspective matrix (for 3D use) |
 | [(glLoadIdentity)](Function-153) | Replace the current matrix with the identity matrix |
 | [(glClear mask)](Function-154) | Clear buffers to preset values  |
 | [(glClearColor r g b a)](Function-155) | Specify clear values for the color buffers |
@@ -40,9 +43,11 @@ _Note_: **Unless you are developing new widgets with special features, you will 
 | [(glTexParameteri target pname param)](Function-166) | Set texture parameters |
 | [_(glCoreInit)_](Function-268) | OpenGL initialization. Happens automatically in [ln_glgui](Index-of-Module-ln_glgui) |
 | [(glCoreColor c)](Function-269) | Set a texture color |
+| [(glCore-registerhook h)](Function-514) | Registers a custom OpenGL hook to be rendered (for 3D use |
 | [(glCoreBegin type)](Function-270) | Simulates an OpenGL `begin` call |
 | [(glCoreEnd)](Function-271) | Simulates an OpenGL `end` call |
 | [(glCoreVertex2f x0 y0 . xtra)](Function-272) | Simulate OpenGL `vertex` call |
+| [(glCoreVertex3f x0 y0 z0 . xtra)](Function-513) | Simulate OpenGL 3D `vertex` call |
 | [(glCoreTextureCreate w h data . aux)](Function-273) | Creates a texture |
 | [(glCoreTextureWidth t)](Function-274) | Returns the texture width |
 | [(glCoreTextureHeight t)](Function-275) | Returns the texture height |
