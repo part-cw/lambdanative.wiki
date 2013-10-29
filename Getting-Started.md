@@ -45,6 +45,11 @@ Install a linux cross-compiler under `/usr/local` to create linux binaries.
 #### Windows cross-compiler (mac or linux)
 Install a windows cross-compiler under `/usr/local` to create windows binaries.
 
+#### OpenWrt cross-compilers (linux)
+Install the OpenWrt SDK for your target embedded platform and the system tools
+needed by the SDK. Note that only stand-alone (non-gui) applications can be 
+built with OpenWrt.
+
 #### Windows development environment
 If you are developing on a windows machine (not recommended), install the MSYS development environment.
 
