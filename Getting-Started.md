@@ -48,7 +48,7 @@ Install a windows cross-compiler under `/usr/local` to create windows binaries.
 #### OpenWrt cross-compilers (linux)
 Install the OpenWrt SDK for your target embedded platform and the system tools
 needed by the SDK. Note that only stand-alone (non-gui) applications can be 
-built with OpenWrt. The OpenWrt SDK toolchains are 32bit applications, so
+built with OpenWrt. The OpenWrt SDK toolchains contain 32bit applications, so
 support for 32bit binaries are required on the host.
 
 #### Windows development environment
