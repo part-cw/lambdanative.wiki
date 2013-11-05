@@ -19,7 +19,7 @@ have been used in clinical trials on >10,000 subjects in
 Canada, France, India, Uganda, Bangladesh, and South
 Africa, in >10 separate clinical studies:
 
-[Petersen CL, Görges M, Dunsmuir D, Ansermino JM, Dumont GA. "Experience Report: Functional Programming of mHealth Applications". The 18th ACM SIGPLAN International Conference on Functional Programming, ICFP'13, Boston, MA, USA](http://ecem.ece.ubc.ca/~cpetersen/lambdanative_icfp13.pdf)
+[Petersen CL, Görges M, Dunsmuir D, Ansermino JM, Dumont GA. "Experience Report: Functional Programming of mHealth Applications". Proceedings of the 18th ACM SIGPLAN international conference on Functional programming - ICFP '13, Pages 357-362, Boston, MA, USA](http://ecem.ece.ubc.ca/~cpetersen/lambdanative_icfp13.pdf)
 
 If you use the LambdaNative framework for your own work, please reference this paper. A list of other publications that use LambdaNative and Gambit is [[here|Publications]].
 
