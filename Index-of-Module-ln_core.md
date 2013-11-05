@@ -66,6 +66,7 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(listlist-apply f ll)](Function-169) | Apply a function to a list of lists |
 | [(transpose lst)](Function-170) | Transpose a list of lists |
 | [(flatten lst)](Function-171) | Flatten a list of lists |
+| [(sort lst cmp)](Function-441) | Sorts a list |
 | [(log-debug  s v . x)](Function-90) | Log information with DEBUG prefix, if verbosity is sufficiently high |
 | [(log-error  s . x)](Function-370) | Log information with ERROR prefix |
 | [(log-status s . x)](Function-371) | Log information with STATUS prefix |
@@ -114,7 +115,6 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(lambda-fmodulo y)](Function-113) | _placeholder, please help expand!_ |
 | [(round-decimal num place)](Function-114) | Round to decimal place |
 | [(packtool-unpack file cdata)](Function-173) | Extract an embedded file at startup |
-| [(sort lst cmp)](Function-441) | Sorts a list |
 | [(utf8string-length src)](Function-175) | Returns length of UTF8 string |
 | [(utf8string->unicode src)](Function-176) | Converts a UTF8 string to Unicode |
 | [(unicode->utf8string src)](Function-177) | Converts a Unicode string to UTF8 |
