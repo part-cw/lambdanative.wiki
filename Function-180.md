@@ -4,7 +4,7 @@ define-syntax defines name as a macro special form, whose expansion is specified
 |Parameter | Description |
 |:--------:|-------------|
 | name | Macro name |
-| expander | Macro exmpander |
+| expander | Macro expander |
 
 ### Example
 Example 1: Example from Gambit
