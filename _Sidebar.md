@@ -30,6 +30,7 @@
 + [[scheduler|Index-of-Module-scheduler]]
 + [[serial|Index-of-Module-serial]]
 + [[settings|Index-of-Module-settings]]
++ [[syntax-case|Index-of-Module-syntax-case]]
 + [[watchdog|Index-of-Module-watchdog]]
 
 ### [[Plugins|Source Plugins]] ###
