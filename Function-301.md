@@ -43,3 +43,20 @@ Besides the parameters set in the above procedure, the widget has the following 
 Example 2: Retrieves the current date value of the datewheels created in Example 1. This is a Unix timestamp (number of seconds since January 1st, 1970).
 
     (glgui-widget-get gui dw 'value)
+
+### Procedures
+Besides glgui-datewheels, there are two other procedures that operate on a set of datewheels.
+
+Under normal circumstances the day, month, and year wheels do not allow the user to choose a date outside the datemin - datemax range or a date that does not exist. For example, if the range is from January 1st, 2013 to March 1st, 2013, the month wheel will not include months after March. Also, if the month wheel were set to February then the date wheel would only show values between 1 and 28, since there is no February 29th in 2013. If the wheels are arranged with the day wheel on the left and the user uses this wheel first these restrictions can be confusing. For example, if the date wheels display **15 Feb 2013** and the user wants to enter **30 Jan 2013**, they will find that the 30 is not visible because **Feb** is chosen.
+
+    (glgui-datewheels-unlimited g wgt)
+
+Calling the above procedure with the GUI and datewheels widget causes the day wheel to display all days from 1-31 and the month wheel to display all months regardless of the datemin and datemax parameters or even which days exist. Thus, a user changing the date from **15 Feb 2013** to **30 Jan 2013** could change the day and then the month rather than having to change the month first. It is useful to call this procedure when first displaying the date wheels.
+
+_Note:_ The effects of the above procedure are temporary. When the year wheel is adjusted, the month and day limits are automatically restricted depending on the year. Similarly, when the month wheel is adjusted, the day wheel limits are automatically restricted as well. If only the day wheel is adjusted after the above procedure this may lead to a date being chosen that is outside the datemin and datemax range or doesn't exist at all.
+
+    (glgui-datawheel-update-limits g wgt)
+
+The above procedure enforces the datemin and datemax as well as the existence of dates across all three wheels. It will also adjust the currently selected date if need be to be within the new range shown on the wheels. It is useful to call this procedure when the user is done entering the date in the date wheels, to ensure this date is a valid one. 
+
+_Note:_ This procedure is only needed if the procedure above it was called sometime before it.
