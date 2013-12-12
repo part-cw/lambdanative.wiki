@@ -20,7 +20,7 @@ Example 1: Create a label to be used in a popup box,which wraps the text at appr
 
 ### Attributes
 
-Besides the parameters set in the procedure, the widget has the following attributes that can be set using glgui-widget-set:
+Besides the parameters set in the procedure, the widget has the following attributes that can be set using glgui-widget-set!:
 
 |Attribute | Default Value | Description |
 |:--------:|:-------:|-------------|
