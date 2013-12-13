@@ -44,7 +44,7 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(first-quartile lst)](Function-70) | Returns the first quartile of the list |
 | [(third-quartile lst)](Function-71) | Returns the third quartile of the list |
 | [(interquartile lst)](Function-72) | Difference between the first and third quartiles |
-| [(percentile lst prc)(Function-524) | Obtain percentile value from list |
+| [(percentile lst prc)](Function-524) | Obtain percentile value from list |
 | [(variance lst)](Function-73) | Variance of a list |
 | [(std lst)](Function-74) | Standard deviation of a list |
 | [(rms lst)](Function-75) | Root mean square or quadratic mean of a list |
