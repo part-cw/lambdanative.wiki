@@ -1,4 +1,4 @@
-# [(audiofile-load name)](../blob/master/modules/ln_audio/audiofile.scm)
+# [(audiofile-load name)](../blob/master/modules/audio/audiofile.scm)
 audiofile-load loads a sound file and return the corresponding id. Do not specify a file name extension.
 
 |Parameter | Description |
