@@ -9,6 +9,7 @@
 ### [[Modules|Source Modules]] ###
 
 + [[accelerometer|Index-of-Module-accelerometer]]
++ [[audio|Index-of-Module-audio]]
 + [[config|Index-of-Module-config]]
 + [[csv|Index-of-Module-csv]]
 + [[eventloop|Index-of-Module-eventloop]]
@@ -17,8 +18,6 @@
 + [[gyro|Index-of-Module-gyro]]
 + [[hpdf|Index-of-Module-hpdf]]
 + [[httpsclient|Index-of-Module-httpsclient]]
-+ [[audio|Index-of-Module-audio]]
-+ [[rtaudio|Index-of-Module-rtaudio]]
 + [[ln_core|Index-of-Module-ln_core]]
 + [[ln_glcore|Index-of-Module-ln_glcore]]
 + [[ln_glgui|Index-of-Module-ln_glgui]]
@@ -26,11 +25,13 @@
 + [[multitouch|Index-of-Module-multitouch]]
 + [[pressure|Index-of-Module-pressure]]
 + [[redcap|Index-of-Module-redcap]]
++ [[rtaudio|Index-of-Module-rtaudio]]
 + [[rupi|Index-of-Module-rupi]]
 + [[scheduler|Index-of-Module-scheduler]]
 + [[serial|Index-of-Module-serial]]
 + [[settings|Index-of-Module-settings]]
 + [[syntax-case|Index-of-Module-syntax-case]]
++ [[vibrate|Index-of-Module-vibrate]]
 + [[watchdog|Index-of-Module-watchdog]]
 
 ### [[Plugins|Source Plugins]] ###
