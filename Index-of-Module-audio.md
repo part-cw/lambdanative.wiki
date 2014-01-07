@@ -9,5 +9,7 @@ The audio module will play Waveform Audio File Format (wav) and OGG sound files.
 | [(audiofile-load name)](Function-29) | Load a sound file (no extension) and return the corresponding id |
 | [(audiofile-play id)](Function-30) | Play a sound file with the given id |
 | [(audiofile-forceplay id)](Function-31) | Play a sound file with the given id even if volume is set to zero. |
+| [(audiofile-start)] | Restarts the audio file playback subsystem. |
+| [(audiofile-stop)](audiofile-stop) | Stops the audio file playback subsystem. |
 
 
