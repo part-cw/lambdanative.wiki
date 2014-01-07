@@ -1,4 +1,4 @@
-# [(audiofile-play id)](../blob/master/modules/ln_audio/audiofile.scm)
+# [(audiofile-play id)](../blob/master/modules/audio/audiofile.scm)
 audiofile-play plays a sound file with the given id, which must be a value returned from audiofile-load.
 
 |Parameter | Description |
