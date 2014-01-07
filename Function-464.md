@@ -1,4 +1,4 @@
-# [(audiofile-init)](../blob/master/modules/ln_audio/audiofile.scm)
+# [(audiofile-init)](../blob/master/modules/audio/audiofile.scm)
 audiofile-init initializes the audio subsystem
 
 ### Example
