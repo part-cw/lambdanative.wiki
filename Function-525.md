@@ -6,7 +6,7 @@ u8vector-crc16-ccitt returns a CCITT 16bit cyclic redundancy check sum.
 | v | u8vector |
 
 ### Example
-Example 1: Run CCITT 16 bit checksums on a u8vector
+Example 1: Run CCITT 16 bit checksum on a u8vector
 
     > (define vec (string->u8vector "123456789"))
     > (u8vector-crc16-ccitt vec)
