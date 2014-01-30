@@ -1,5 +1,5 @@
 # [(pushnotification-send certfile keyfile password token msg . badgenum)](../blob/master/modules/pushnotification/pushnotification.scm)
-pushnotification-send sends a push notification message to a device
+pushnotification-send sends a push notification message to a device. 
 
 |Parameter | Description |
 |:--------:|-------------|
@@ -10,11 +10,13 @@ pushnotification-send sends a push notification message to a device
 | msg | String to be send |
 | _badgenum_ | Optional: Number to be shown on the app icon |
 
+### Note
+http://www.raywenderlich.com/32960/apple-push-notification-services-in-ios-6-tutorial-part-1 demonstrates the process needed to create the required certificates and provisioning profiles for the Apple Push Notification service.
+
 ### Example
 Example 1: Send two messages given the key files are located in the applications directory.
 
 Convert the .cer file into a .pem file: ````openssl x509 -in aps_development.cer -inform der -out AppNameCert.pem````
-
 Convert the private key (.p12 file) into a .pem file: ````openssl pkcs12 -nocerts -in AppName.p12 -out AppNameKey.pem````
 
     (define (pushnotification-test)
