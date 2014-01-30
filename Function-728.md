@@ -11,7 +11,11 @@ pushnotification-send sends a push notification message to a device
 | _badgenum_ | Optional: Number to be shown on the app icon |
 
 ### Example
-Example 1: Send two messages
+Example 1: Send two messages given the key files are located in the applications directory.
+
+Convert the .cer file into a .pem file: ````openssl x509 -in aps_development.cer -inform der -out AppNameCert.pem````
+
+Convert the private key (.p12 file) into a .pem file: ````openssl pkcs12 -nocerts -in AppName.p12 -out AppNameKey.pem````
 
     (define (pushnotification-test)
       (let ((token (u8vector 166 240 26 12 90 100 191 58 48 224 18 178 53 157 103 79 
