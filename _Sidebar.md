@@ -24,6 +24,7 @@
 + [[ln_store|Index-of-Module-ln_store]]
 + [[multitouch|Index-of-Module-multitouch]]
 + [[pressure|Index-of-Module-pressure]]
++ [[pushnotification|Index-of-Module-pushnotification]]
 + [[redcap|Index-of-Module-redcap]]
 + [[rtaudio|Index-of-Module-rtaudio]]
 + [[rupi|Index-of-Module-rupi]]
