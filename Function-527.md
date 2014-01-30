@@ -1,4 +1,4 @@
-# [(pushnotification-gettoken)](../blob/master/modules/csv/csv.scm)
+# [(pushnotification-gettoken)](../blob/master/modules/pushnotification/pushnotification.scm)
 pushnotification-gettoken retrieves the token (unique identifier) required for messages to be send to a given device
 
 ### Example
