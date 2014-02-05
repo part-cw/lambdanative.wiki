@@ -3,8 +3,8 @@ system-cmdargc returns the number of command line argument on Linux, Windows and
 
 ### Example
 Example of starting DemoConsole with a bunch of arguments and extracting them later.
+````./DemoConsole 1 2 3 4 5 5````
 
-    ````./DemoConsole 1 2 3 4 5 5```
     DemoConsole
     > (system-cmdargc)   
     7
