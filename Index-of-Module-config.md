@@ -13,6 +13,8 @@ The config module provides information about the application version, name, dire
 | [(system-appname)](Function-5) | Returns application name |
 | [(system-appversion)](Function-6) | Returns application version string |
 | [(system-cmdarg)](Function-7) | Returns first command line argument, if available |
+| [(system-cmdargv n)](Function-528) | Returns the nth command line argument, if available |
+| [(system-cmdargc)](Function-529) | Returns the number of command line arguments |
 | [(system-buildhash)](Function-8) | Returns the compile time git hash of all frameworks |
 | [(system-buildepoch)](Function-9) | Returns the compile time unix timestamp |
 | [(system-builddate)](Function-10) | Returns a compile time date string |
