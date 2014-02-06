@@ -7,7 +7,7 @@ mqtt-setup initiates the connection to a MQTT broker.
 
 | Attribute | Description |
 |:---------:|-------------|
-| clean-session (Default: 0) | 
+| clean-session | Broker to clean all messages/subscriptions on disconnect (Default: 0) | 
 | host | Hostname or IP (Default: "127.0.0.1") |
 | port | Port number (Default: 1883) |
 | keepalive | Interval of keepalive [sec] (Default: 10) |
