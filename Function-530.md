@@ -3,7 +3,28 @@ mqtt-setup initiates the connection to a MQTT broker.
 
 |Parameter | Description |
 |:--------:|-------------|
-| args | _optional_: Subscription parameters |
+| _args_ | Optional: Subscription parameters |
+
+| Attribute | Description |
+|:---------:|-------------|
+| clean-session 0)
+| host | Hostname (Default: "127.0.0.1") |
+| port | Port number (Default: 1883) |
+| keepalive | (Default: 10) |
+| timeout | (Default:  10) 
+| max-packets | (Default:  100) 
+| handler | (Default:  #f)
+| subscriptions | (Default:  ())
+| will | (Default:  #f) ;;  ("topic" "msg" qos retain)
+| username | (Default:  #f)
+| password | (Default:  #f)
+| tls-version | (Default:  "tlsv1.2")
+| tls-insecure | (Default:  #f)
+| psk | (Default:  #f
+| psk_identity | (Default:  #f)
+| connected | (Default:  #f)
+| id | (Default:  #f)
+| mosq | (Default:  #f) 
 
 ### Example
 Example 1: Make a connection to a mosquitto broker running on localhost:1883, subscribe to two topics, publish some data to them and wait for the results to show. Then unsubscribe from one topic and show that it's handler is no longer called. Finally close the connection properly.
