@@ -1,7 +1,7 @@
 # Module: [serial](../blob/master/modules/serial)
 Module serial provides cross platform rs232 (serial) bindings. This implementation assumes that the communication flow control is completely controlled by the external device, which is the case with most instruments.
 
-**Note**: Android USB requires a library which uses [usb-serial-for-android](https://code.google.com/p/usb-serial-for-android/), which is not included here as it's LGPL. All serial functions are handled in JNI so nothing declared here. (However, two callbacks the other way around are needed if used.)
+**Note**: Android USB requires the [usb-serial-for-android](../blob/master/libraries/usb-serial-for-android) library to be included in the applications `LIBRARIES` file. It uses [https://code.google.com/p/usb-serial-for-android/](https://code.google.com/p/usb-serial-for-android/).
 
 ### Functions in this module:
 
