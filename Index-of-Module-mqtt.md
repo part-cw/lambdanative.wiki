@@ -1,5 +1,5 @@
 # Module: [mqtt](../blob/master/modules/mqtt)
-Module mqtt provides functions for the machine-to-machine (M2M)/"Internet of Things" connectivity protocol. MQ Telemetry Transport [MQTT](http://mqtt.org/) uses a publish-subscribe messaging pattern, which requires a message broker to enable the communication between MQTT clients. The broker is responsible for distributing messages to interested clients based on the topic of a message. 
+Module mqtt provides functions for the machine-to-machine (M2M)/"Internet of Things" connectivity protocol. MQ Telemetry Transport ([MQTT](http://mqtt.org/)) uses a publish-subscribe messaging pattern, which requires a message broker to enable the communication between MQTT clients. The broker is responsible for distributing messages to interested clients based on the topic of a message. 
 
 **Note**: This requires [libcrypto](https://www.openssl.org/), [libssl](https://www.openssl.org/), and [libmosquitto](http://mosquitto.org/) to be included in the applications `LIBRARIES` file.
 
