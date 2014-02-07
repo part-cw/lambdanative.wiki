@@ -12,14 +12,14 @@ mqtt-publish publishes a topic to the MQTT broker.
 ### Example
 Example 1: Make a connection to a mosquitto broker running on localhost:1883, subscribe to two topics, publish some data to them and wait for the results to show. Then unsubscribe from one topic and show that it's handler is no longer called. Finally close the connection properly.
 
-    > (define store (make-store "test"))
     > (define m (mqtt-setup 'host "127.0.0.1" 'port 1883 
-                            'handler (lambda (topic val) (for-each display (list topic ": " val "\n")))))
+                            'handler (lambda (topic val) 
+                              (for-each display (list topic ": " val "\n")))))
     > (thread-sleep! 0.5)
     > (mqtt-subscribe m "Test1" 2)
-    #f
+    #t
     > (mqtt-subscribe m "Test2" 2)
-    #f
+    #t
     > (mqtt-publish m "Test1" 123 2 0)
     #t
     > (mqtt-publish m "Test2" 123456 2 0)
@@ -36,4 +36,4 @@ Example 1: Make a connection to a mosquitto broker running on localhost:1883, su
     > (thread-sleep! 1.)
     Test2: LN1
     > (mqtt-disconnect m)
-    0
+    #t
