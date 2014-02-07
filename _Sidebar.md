@@ -24,6 +24,7 @@
 + [[ln_store|Index-of-Module-ln_store]]
 + [[multitouch|Index-of-Module-multitouch]]
 + [[mqtt|Index-of-Module-mqtt]]
++ [[mqtt-store|Index-of-Module-mqtt-store]]
 + [[pressure|Index-of-Module-pressure]]
 + [[pushnotification|Index-of-Module-pushnotification]]
 + [[redcap|Index-of-Module-redcap]]
