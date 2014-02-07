@@ -12,3 +12,23 @@ mqtt-store-setup sets up [ln_store](../blob/master/modules/ln_store) sharing usi
 |:---------:|-------------|
 | subscribe | List of ("variable" "mqtt-topic" qos) lists, which are imported | 
 | publish | List of ("variable" "mqtt-topic" qos ) lists, which are exported | 
+
+### Example
+Example 1: Make a connection to a mosquitto broker running on localhost:1883. Export the local variables LocalTemp as topics "inside/temperature, while importing the variables "OutsideTemp" "InsideSetTemp" from MQTT "inside/temperature" and "outside/temperature" topics respectively.
+
+    > (define store (make-store "test"))
+    > (mqtt-store-setup store 'host "127.0.0.1" 'port 1883 
+        'subscribe '(("InsideTemp" "inside/temperature" 2)
+                     ("OutsideTemp" "outside/temperature" 0))
+        'publish   '(("LocalTemp" "inside/temperature" 2 0))
+      )
+    #t
+    > (store-ref store "InsideTemp")
+    #f
+    > (store-set! store "LocalTemp" 23.3)
+    #f
+    > (thread-sleep! 0.5)
+    > (store-ref store "LocalTemp")
+    23.3
+    > (store-ref store "InsideTemp")
+    23.3
