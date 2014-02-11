@@ -1,14 +1,14 @@
-# [(mqtt-disconnect t)](../blob/master/modules/mqtt/mqtt.scm)
-mqtt-disconnect disconnects from a MQTT broker.
+# [(mqtt-destroy t)](../blob/master/modules/mqtt/mqtt.scm)
+mqtt-destroy destroys an MQTT instance.
 
 |Parameter | Description |
 |:--------:|-------------|
-| t | MQTT broker to disconnect from |
+| _t_ | MQTT instance |
 
 ### Example
 Example 1: Make a connection to a mosquitto broker running on localhost:1883, subscribe to two topics, publish some data to them and wait for the results to show. Then unsubscribe from one topic and show that it's handler is no longer called. Finally close the connection properly.
 
-    > (define m (mqtt-setup 'host "127.0.0.1" 'port 1883 
+    > (define m (make-mqtt 'host "127.0.0.1" 'port 1883 
                             'handler (lambda (topic val) 
                               (for-each display (list topic ": " val "\n")))))
     > (thread-sleep! 0.5)
@@ -31,5 +31,5 @@ Example 1: Make a connection to a mosquitto broker running on localhost:1883, su
     #t
     > (thread-sleep! 1.)
     Test2: LN1
-    > (mqtt-disconnect m)
+    > (mqtt-destroy m)
     #t
