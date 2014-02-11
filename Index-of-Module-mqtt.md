@@ -9,7 +9,7 @@ This implementation adds automated reconnection in the event of a disconnect, an
 
 | Function | Short Description |
 |--------|-------------------|
-| [(make-mqtt . args)](Function-535) | Create and return an MQTT instance |
+| [(make-mqtt . args)](Function-536) | Create and return an MQTT instance |
 | [(mqtt-reset t . args)](Function-530) | Reset an MQTT instance |
 | [(mqtt-subscribe t topic qos)](Function-531) | Subscribe to an MQTT topic |
 | [(mqtt-unsubscribe t topic)](Function-532) | Unsubscribe from an MQTT topic |
