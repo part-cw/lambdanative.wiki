@@ -1,9 +1,10 @@
-# [(mqtt-setup . args)](../blob/master/modules/mqtt/mqtt.scm)
-mqtt-setup initiates the connection to a MQTT broker.
+# [(mqtt-reset t . args)](../blob/master/modules/mqtt/mqtt.scm)
+mqtt-reset resets an existing MQTT instance.
 
 |Parameter | Description |
 |:--------:|-------------|
-| _args_ | Optional: Subscription arguments |
+| _t_ | MQTT instance |
+| _args_ | Optional: Subscription arguments (below) |
 
 | Attribute | Description |
 |:---------:|-------------|
@@ -24,11 +25,13 @@ mqtt-setup initiates the connection to a MQTT broker.
 | id | Id tag of host (Default: #f, which makes it LN/IP-pid) |
 
 ### Example
-Example 1: Make a connection to a mosquitto broker running on localhost:1883, subscribe to two topics, publish some data to them and wait for the results to show. Then unsubscribe from one topic and show that it's handler is no longer called. Finally close the connection properly.
+Example 1: Make a connection to a mosquitto broker running on localhost:1883, reset instance to connect to broker on 168.1.1.2:1882, subscribe to two topics, publish some data to them and wait for the results to show. Then unsubscribe from one topic and show that it's handler is no longer called. Finally close the connection properly.
 
-    > (define m (mqtt-setup 'host "127.0.0.1" 'port 1883 
-                            'handler (lambda (topic val) 
+    > (define m (make-mqtt 'host "127.0.0.1" 'port 1883 
+                           'handler (lambda (topic val) 
                               (for-each display (list topic ": " val "\n")))))
+    > (mqtt-reset m 'host "168.1.1.2" 'port 1882 'handler (lambda (topic val) 
+                              (for-each display (list topic " = " val "\n")))))
     > (thread-sleep! 0.5)
     > (mqtt-subscribe m "Test1" 2)
     #t
@@ -49,5 +52,5 @@ Example 1: Make a connection to a mosquitto broker running on localhost:1883, su
     #t
     > (thread-sleep! 1.)
     Test2: LN1
-    > (mqtt-disconnect m)
+    > (mqtt-destroy m)
     #t
