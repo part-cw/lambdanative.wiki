@@ -3,7 +3,7 @@ mqtt-destroy destroys an MQTT instance.
 
 |Parameter | Description |
 |:--------:|-------------|
-| _t_ | MQTT instance |
+| t | MQTT instance |
 
 ### Example
 Example 1: Make a connection to a mosquitto broker running on localhost:1883, subscribe to two topics, publish some data to them and wait for the results to show. Then unsubscribe from one topic and show that it's handler is no longer called. Finally close the connection properly.
