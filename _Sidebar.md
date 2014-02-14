@@ -33,6 +33,7 @@
 + [[scheduler|Index-of-Module-scheduler]]
 + [[serial|Index-of-Module-serial]]
 + [[settings|Index-of-Module-settings]]
++ [[sqlite|Index-of-Module-sqlite]]
 + [[syntax-case|Index-of-Module-syntax-case]]
 + [[vibrate|Index-of-Module-vibrate]]
 + [[watchdog|Index-of-Module-watchdog]]
