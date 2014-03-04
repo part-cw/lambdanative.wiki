@@ -6,7 +6,7 @@ fft2 returns the 2d-fft of a list of lists.
 | lstlst | List of lists of real/complex numbers operated on |
 
 ### Example
-Example 1: Calculate FFT and IFFT of a matrix
+Example 1: Calculate FFT of a matrix
 
     > (fft2 (list (list 1 2 3 4 5 6 7 8)(list 1 2 3 4 5 6 7 8)
                   (list 1 2 3 4 5 6 7 8)(list 1 2 3 4 5 6 7 8)
