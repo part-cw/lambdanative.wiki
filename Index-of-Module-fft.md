@@ -1,4 +1,6 @@
 # Module: [fft](../blob/master/modules/fft)
+This module provides 1,2 and n-dimensional fast fourier transform support. The length o lists operated on needs to be powers of 2.
+
 **Note**: This requires [libffts](http://anthonix.com/ffts/) to be included in the applications `LIBRARIES` file.
 
 ### Functions in this module:
