@@ -9,5 +9,5 @@ This module provides 1,2 and n-dimensional fast fourier transform support. The l
 |--------|-------------------|
 | [(fft lst)](Function-540) | Return the fft of a list |
 | [(ifft lst)](Function-541) | Return the ifft of a list |
-| [(fft2 lst)](Function-542) | Return the fft of a list of lists |
-| [(ifft2 lst)](Function-543) | Return the fft of a list of lists |
+| [(fft2 lstlst)](Function-542) | Return the fft of a list of lists |
+| [(ifft2 lstlst)](Function-543) | Return the fft of a list of lists |
