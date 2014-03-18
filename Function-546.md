@@ -9,5 +9,5 @@ listlist-scale scales a matrix (list of lists) by value.
 ### Example
 Example 1: Scale a matrix by 2
 
-    > (listlist-add '((1 2) (3 4)) 2)
+    > (listlist-scale '((1 2) (3 4)) 2)
     ((2 4) (6 8))
