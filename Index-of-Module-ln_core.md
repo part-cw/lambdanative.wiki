@@ -67,6 +67,13 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(listlist-apply f ll)](Function-169) | Apply a function to a list of lists |
 | [(transpose lst)](Function-170) | Transpose a list of lists |
 | [(flatten lst)](Function-171) | Flatten a list of lists |
+| [(listlist-add m1 m2)](Function-544) | Add two matrices (list of lists) |
+| [(listlist-subtract m1 m2)](Function-545) | Subtract matrix (list of lists) from matrix |
+| [(listlist-scale m n)](Function-546) | Scale a matrix (list of lists) by value |
+| [(listlist-multiply m1 m2)](Function-547) | Multiply to matrices (list of lists) |
+| [(listlist-determinant m)](Function-548) | Return the determinant of a matrix (list of lists) |
+| [(listlist-cofactor m)](Function-549) | Obtain the cofactor of a matrix (list of lists) |
+| [(listlist-inverse m)](Function-550) | Invert a matrix (list of lists) |
 | [(sort lst cmp)](Function-441) | Sorts a list |
 | [(log-debug  s v . x)](Function-90) | Log information with DEBUG prefix, if verbosity is sufficiently high |
 | [(log-error  s . x)](Function-370) | Log information with ERROR prefix |
