@@ -70,7 +70,7 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(listlist-add m1 m2)](Function-544) | Add two matrices (list of lists) |
 | [(listlist-subtract m1 m2)](Function-545) | Subtract matrix (list of lists) from matrix |
 | [(listlist-scale m n)](Function-546) | Scale a matrix (list of lists) by value |
-| [(listlist-multiply m1 m2)](Function-547) | Multiply to matrices (list of lists) |
+| [(listlist-multiply m1 m2)](Function-547) | Multiply two matrices (list of lists) |
 | [(listlist-determinant m)](Function-548) | Return the determinant of a matrix (list of lists) |
 | [(listlist-cofactor m)](Function-549) | Obtain the cofactor of a matrix (list of lists) |
 | [(listlist-inverse m)](Function-550) | Invert a matrix (list of lists) |
