@@ -49,6 +49,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-valuelabel g x y img fnt color)](Function-335) | Creates a value/label indicator composed of a right aligned number and a left aligned label |
 | [(glgui-verticalnumberwheel g x y w h vmin vmax icon coloricon colorvalue colorshade font1 font2 icon2 . steps)](Function-336) | Creates a vertical oriented number/text wheel widget |
 | [(glgui-verticalvaluelabel g x y img fnt color)](Function-337) | Creates a value/label indicator composed of a right aligned number on top and a right aligned label below |
+| [(glgui-verticalvaluepicker g x y w h vmin vmax colorarrows colorhighlight colorvalue colorbg font . steps)](glgui-verticalvaluepicker) | Creates a vertically oriented number/text/icon picker widget. |
 | [(glgui-get g id . fb)](Function-338) | Returns a state variable from a GUI context |
 | [(glgui-set! g id val)](Function-339) | Sets a state variable in a GUI context |
 | [(make-glgui . offset)](Function-340) | Creates GUI object to add widgets |
