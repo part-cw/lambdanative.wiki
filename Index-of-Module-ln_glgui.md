@@ -16,6 +16,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-chat g x y w h dh lst fnt cb)](Function-299) |  Adds a chat dialog (list) to the screen |
 | [(glgui-container g x y w h)](Function-300) | Minimal container widget. Used to move or hide many grouped elements together. |
 | [(glgui-datewheels g x y w h datemin datemax colorvalue colorshade numfont1 numfont2 monthfont1 monthfont2)](Function-301) | Creates a date entry widget with YYYY MM DD wheels |
+| [(glgui-datepicker g x y w h datemin datemax colorarrows colorhighlight colorvalue colorbg numfont monthfont)](glgui-datepicker) | Creates a date entry widget with YYYY MM DD value pickers |
 | [(glgui-propagate-set! p)](Function-302) | Controls whether events are sent to all widgets, or only the first one keeping it |
 | [(glgui-resume)](Function-303) | Resume rendering of GUI elements after previous suspend |
 | [(glgui-suspend)](Function-465) | Suspend rendering of GUI elements, e.g. if moved to background |
