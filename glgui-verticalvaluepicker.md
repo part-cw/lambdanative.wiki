@@ -27,3 +27,23 @@ Example 2: Create a minutes picker, with values from 00 to 55 in 5 minute steps.
     (set! minutes-list '("00" "05" "10" "15" "20" "25" "30" "35" "40" "45" "50" "55"))
     (set! minute (glgui-verticalvaluepicker gui 200 10 70 130 #f #f 
       White Orange Red #f ascii_25.fnt minutes-list))
+
+### Attributes
+
+Besides the parameters set in the above procedure, the widget has the following attributes that can be set using glgui-widget-set! and retrieved using glgui-widget-get:
+
+|Attribute | Default Value | Description |
+|:--------:|:-------:|-------------|
+| callback | False | If a procedure, this procedure is called when a selection change is finished being made in the value picker. If Button1 (or your finger on a mobile platform) is being held down for cycling through values, the callback is not called until you release. |
+| cycle | False | If set to true, then both arrow buttons are always present and going passed the maximum value cycles to the minimum value and vice versa. |
+| hidden | False | If true, the widget is not displayed. |
+| topdown | False | If true, the up arrow decreases the current value by the step size (or one index in the list) and the down arrow increases it instead of the other way around. |
+| vallist | List of values or False | This is set indirectly in the creation of the widget, to either the list of values given in _steps_ or False if no list used. |
+| value | vmin or 0 | The current selected number value, or if vallist used the index of the currently selected string or icon. |
+
+### Example
+Example 3: Retrieves the current value from a verticalvaluepicker vvp and hides the widget if the value is over 9000.
+
+    (if (> (glgui-widget-get gui vvp 'value) 9000.)
+      (glgui-widget-set! gui vvp 'hidden #t)
+    )
