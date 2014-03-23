@@ -1,5 +1,5 @@
 # [(glgui-datewheels g x y w h datemin datemax colorvalue colorshade bignumfont smlnumfont2 bigmonthfont smlmonthfont)](../blob/master/modules/ln_glgui/datewheels.scm)
-glgui-datewheels creates a date entry widget consisting of three vertical wheels for month, date (of month), and year. Using this widget, a user can enter a date between the datemin and datemax.
+glgui-datewheels creates a date entry widget consisting of three vertical wheels for month, date (of month), and year. Using this widget, a user can enter a date between the datemin and datemax. Parameters, attributes and procedures in this widget are very similar to those available in [glgui-datepicker](glgui-datepicker).
 
 |Parameter | Description |
 |:--------:|-------------|
@@ -36,7 +36,7 @@ Besides the parameters set in the above procedure, the widget has the following 
 | defaultvalue | Today's Date | This is initially set the same as the value. This is not used internally by the widget, but can be used to store a default date. |
 | displayorder | GUI_YEAR_MONTH_DAY | The order of the date wheels. This can also be set to GUI_DAY_MONTH_YEAR or GUI_MONTH_DAY_YEAR. |
 | hidden | False | If true, the widget is not displayed. |
-| topdown | True | By default, the larger numbers (latest dates) of the date wheels are displayed at the bottom of the wheels. By setting this to true, the values are reversed, with the larger numbers at the top. |
+| topdown | True | By default, the larger numbers (latest dates) of the date wheels are displayed at the bottom of the wheels. By setting this to false, the values are reversed, with the larger numbers at the top. |
 | value | Today's Date | The current date to show on the wheels (in seconds). This defaults to today's date unless that is out of the range given, and then it uses the datemin or datemax, which ever is closest to today's date. |
 
 ### Example
@@ -55,7 +55,7 @@ Calling the above procedure with the GUI and datewheels widget causes the day wh
 
 _Note:_ The effects of the above procedure are temporary. When the year wheel is adjusted, the month and day limits are automatically restricted depending on the year. Similarly, when the month wheel is adjusted, the day wheel limits are automatically restricted as well. If only the day wheel is adjusted after the above procedure this may lead to a date being chosen that is outside the datemin and datemax range or doesn't exist at all.
 
-    (glgui-datawheel-update-limits g wgt)
+    (glgui-datewheel-update-limits g wgt)
 
 The above procedure enforces the datemin and datemax as well as the existence of dates across all three wheels. It will also adjust the currently selected date if need be to be within the new range shown on the wheels. It is useful to call this procedure when the user is done entering the date in the date wheels, to ensure this date is a valid one. 
 
