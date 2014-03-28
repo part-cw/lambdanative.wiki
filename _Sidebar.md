@@ -36,6 +36,7 @@
 + [[settings|Index-of-Module-settings]]
 + [[sqlite|Index-of-Module-sqlite]]
 + [[syntax-case|Index-of-Module-syntax-case]]
++ [[uuid|Index-of-Module-uuid]]
 + [[vibrate|Index-of-Module-vibrate]]
 + [[watchdog|Index-of-Module-watchdog]]
 
