@@ -26,4 +26,5 @@ Example 1: Trace a fake waveform. First define the trace with its boundaries. Th
           (gltrace-add val-trace (list-ref values i))
           (loop (+ i 1))
       )))
-    (gltrace-update val-trace)
+    ...
+    (gltrace-update val-trace)  ;; this must be called in the event loop
