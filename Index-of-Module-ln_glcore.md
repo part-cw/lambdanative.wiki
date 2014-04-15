@@ -10,6 +10,7 @@ _Note_: **Unless you are developing new widgets with special features, you will 
 | [(make-gltrace w h mode vmin vmax vlo vhi)](Function-285) | Make a graphical data trace |
 | [(gltrace-add t val)](Function-286) | Add a new data point to a trace |
 | [_(gltrace-draw t x y w h)_](Function-287) | **Deprecated** Draws a trace on a gui, use `glgui-draw` widget instead |
+| [(gltrace-rescale t vmin vmax)](Function-552) | Update the scaling of a gltrace |
 | [(gltrace-update t)](Function-288) | Update a trace |
 | [(glOrtho left right bottom top near far)](Function-256) | Transformation that produces a parallel projection |
 | [(glColor4f r g b a)](Function-257) | Sets a new floating point four-valued RGBA color |
