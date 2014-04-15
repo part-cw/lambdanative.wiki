@@ -1,5 +1,5 @@
 # [(gltrace-update t)](../blob/master/modules/ln_glcore/gltrace.scm)
-gltrace-update updates a trace. This updates the texture of the trace with points added by `gltrace-add` since the last call of `gltrace-update`.
+gltrace-update updates a trace. This updates the texture of the trace with points added by `gltrace-add` since the last call of `gltrace-update`. Note that `gltrace-update` must be called in the event loop, as it uses OpenGL.
 
 |Parameter | Description |
 |:--------:|-------------|
@@ -19,4 +19,5 @@ Example 1: Trace a fake waveform. First define the trace with its boundaries. Th
           (gltrace-add val-trace (list-ref values i))
           (loop (+ i 1))
       )))
-    (gltrace-update val-trace)
+    ...
+    (gltrace-update val-trace) ;; this must be called in the event loop
