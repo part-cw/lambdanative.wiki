@@ -4,7 +4,7 @@ store-event-listnew lists the message(s)/event(s) that are newer than the timest
 |Parameter | Description |
 |:--------:|-------------|
 | store | Store name |
-| _tstamp_ | Optional: Timestamp past which we went the events |
+| _tstamp_ | Optional: Timestamp past which we want the events |
 
 ### Example
 Example 1: Trigger a paging alarm event for OR5 with string "Out of syringes" and check if new events have occured.
