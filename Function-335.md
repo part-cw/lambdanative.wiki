@@ -1,4 +1,4 @@
-# [(glgui-valuelabel g x y img fnt color)](../blob/master/modules/ln_glgui/valuelabel.scm)
+# [(glgui-valuelabel g x y img fnt color . bgcolor)](../blob/master/modules/ln_glgui/valuelabel.scm)
 glgui-valuelabel creates value indicator composed of a right aligned number and a left aligned label, e.g. for units.
 
 |Parameter | Description |
@@ -9,6 +9,7 @@ glgui-valuelabel creates value indicator composed of a right aligned number and 
 | img | The image or pixmap texture for the unit label |
 | fnt | The font for the number string |
 | color | Color for the value and unit label |
+| _bgcolor_ | Optional: Background color for the value |
 
 ### Example
 Example 1: Display a HR value (of 80) in green. label_hr is a texture created with the "cmss.ttf 16 "HR//bpm" label_hr" entry in the applications STRINGS file, while num_40.fnt is made with the "cmss.ttf 40 num" line in the applications FONTS file.
