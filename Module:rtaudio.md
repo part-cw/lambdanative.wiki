@@ -5,5 +5,5 @@ The rtaudio facilitates real-time full duplex audio to be used for VOIP or simil
 
 | Function | Short Description |
 |--------|-------------------|
-| [(rtaudio-start flag volume)](Function 512)| Starts the real-time audio subsystem |
-| [(rtaudio-stop)](Function 511)| Stops the real-time audio subsystem |
+| [(rtaudio-start flag volume)](rtaudio-start)| Starts the real-time audio subsystem |
+| [(rtaudio-stop)](rtaudio-stop)| Stops the real-time audio subsystem |
