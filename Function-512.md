@@ -1,10 +1,10 @@
-# [(rtaudio-start flag volume)](../blob/master/modules/ln_audio/rtaudio.scm)
+# [(rtaudio-start samplerate volume)](../blob/master/modules/rtaudio/rtaudio.scm)
 
 This function starts the real-time audio subsystem. C-side real-time hooks must first be registered with the `rtaudio_register` function, see example below. The flag is passed to the initialization hook, and volume is used to initialize the sound output volume.
 
 | Parameter | Description |
 |--------|--------|
-| flag | integer argument passed to initializer hook |
+| samplerate | Integer sampling rate (e.g. 8000 Hz) |
 | volume | normalized output volume (0.0-1.0) |
 
 ### Example
@@ -23,6 +23,6 @@ end-of-c-declare
 ..
 (c-initialize "rtaudio_register(my_realtime_init,my_realtime_input,my_realtime_output);")
 ..
-(rtaudio-start 1 1.0)
+(rtaudio-start 8000 1.0)
 ..
 ```
