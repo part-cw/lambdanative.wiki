@@ -1,3 +1,13 @@
+### Bird's eye view
+
+The following is a short outline of how to compile one of the examples (see ```apps/```). If you have some experience in building software then this, and a few minutes, should be enough to build and run one of the examples. If you're stuck with something then continue reading this document.
+
+* Create and edit the files ```SETUP``` and ```PROFILE``` (see the provided *.template files).
+* Run ```./configure Calculator``` (without further arguments it should detect and configure the build for your host platform).
+* Run ```make```.
+
+The executable will be zipped in a sibling of your ```lambdanative``` directory called ```../lambdanative-cache/packages/```.
+
 ### Required SDKs
 The minimum requirement for developing applications is the presence of a **working gcc compiler**. 
 
