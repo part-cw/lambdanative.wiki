@@ -29,7 +29,7 @@
 + [[pressure|Index-of-Module-pressure]]
 + [[pushnotification|Index-of-Module-pushnotification]]
 + [[redcap|Index-of-Module-redcap]]
-+ [[rtaudio|Index-of-Module-rtaudio]]
++ [[rtaudio|Module:rtaudio]]
 + [[rupi|Index-of-Module-rupi]]
 + [[scheduler|Index-of-Module-scheduler]]
 + [[serial|Index-of-Module-serial]]
