@@ -1,12 +1,22 @@
-### Bird's eye view
+### How to build an example
 
-The following is a short outline of how to compile one of the examples (see ```apps/```). If you have some experience in building software then this, and a few minutes, should be enough to build and run one of the examples. If you're stuck with something then continue reading this document.
+The following is a short outline of how to compile one of the examples (see ```apps/```). If you have some experience in building software then this, and a few minutes, should be enough to build and run one of the examples. If you get stuck with something then continue reading this document.
 
-* Create and edit the files ```SETUP``` and ```PROFILE``` (see the provided *.template files).
-* Run ```./configure Calculator``` (without further arguments it should detect and configure the build for your host platform).
-* Run ```make```.
+1. Create and edit the files ```SETUP``` and ```PROFILE``` (see the provided *.template files).
+2. Run ```./configure Calculator``` (without further arguments it should detect and configure the build for your host platform).
+3. Run ```make```.
 
-The executable will be zipped in a sibling of your ```lambdanative``` directory called ```../lambdanative-cache/packages/```.
+The first build will take a while, as the supporting libraries are downloaded and compiled for the first time. The executable will be zipped in a sibling of your ```lambdanative``` directory called ```../lambdanative-cache/packages/```.
+
+On a suitably configured platform, you can now do:
+
+    ./configure DemoHelloWorld android
+    make
+
+    ./configure DemoHelloWorld ios
+    make
+
+and binaries for the specified platforms should be built and packaged.
 
 ### Required SDKs
 The minimum requirement for developing applications is the presence of a **working gcc compiler**. 
@@ -63,24 +73,3 @@ support for 32bit binaries are required on the host.
 
 #### Windows development environment
 If you are developing on a windows machine (not recommended), install the MSYS development environment.
-
-### SETUP and PROFILE
-Use the provided `SETUP.template` and `PROFILE.template` to create files `SETUP` and `PROFILE` in the framework directory matching your setup.
-
-### First build
-To start using the framework, type:
-
-    ./configure DemoHelloWorld
-    make
-
-this will take a while, as the supporting libraries are downloaded and compiled for the first time. On completion, you will have a binary for your local host.
-
-On a suitably configured platform, you can now do:
-
-    ./configure DemoHelloWorld android
-    make
-
-    ./configure DemoHelloWorld ios
-    make
-
-and binaries for the specified platforms will be built and packaged.
