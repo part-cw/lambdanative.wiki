@@ -1,5 +1,5 @@
 # [(glgui-datepicker g x y w h datemin datemax colorarrows colorhighlight colorvalue colorbg numfont monthfont)](../blob/master/modules/ln_glgui/datepicker.scm)
-glgui-datepicker creates a date entry widget consisting of date (of month), month, and year verticalvaluepickers. Using this widget, a user can enter a date between the datemin and datemax. Parameters, attributes and procedures in this widget are very similar to those available in [glgui-datewheels](Function-301).
+glgui-datepicker creates a date entry widget consisting of date (of month), month, and year [verticalvaluepickers](glgui-verticalvaluepicker). Using this widget, a user can enter a date between the datemin and datemax. Parameters, attributes and procedures in this widget are very similar to those available in [glgui-datewheels](Function-301).
 
 |Parameter | Description |
 |:--------:|-------------|
@@ -7,7 +7,7 @@ glgui-datepicker creates a date entry widget consisting of date (of month), mont
 | x | Lower left corner along the x-axis in pixels |
 | y | Lower left corner along the y-axis in pixels |
 | w | Width of the element in pixels |
-| h | Height of the element in pixels. The arrow buttons each are a height of 45, with the date text centered in the remaining h - 90. |
+| h | Height of the element in pixels. The date text is centered in this height. |
 | datemin | The minimum (earliest) date (in seconds) allowed to be chosen in the widget. If false, Jan 1st 1970 is used |
 | datemax | The maximum (latest) date (in seconds) allowed to be chosen in the widget. If false, then the end of the next year is used. |
 | colorarrows | Color of the up and down arrows in the widget |
