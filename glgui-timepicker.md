@@ -17,7 +17,7 @@ glgui-timepicker creates a time entry widget consisting of (24) hours and minute
 ### Example
 Example 1: Creates a timepicker at coordinates 20,20, width 240, and height 110. The arrow buttons are grey with a faded blue highlight when pressed. There is no background color and the text is displayed in arial_20.fnt and is white.
 
-    (set! timep (glgui-datepicker gui 20 20 240 150 
+    (set! timep (glgui-timepicker gui 20 20 240 150 
                    Grey (color-shade Blue 0.5) White #f arial_20.fnt))
 
 ### Attributes
