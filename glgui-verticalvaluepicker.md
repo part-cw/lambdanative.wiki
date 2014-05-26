@@ -7,7 +7,7 @@ glgui-verticalvaluepicker creates a vertically oriented value (number, string, o
 | x | Lower left corner along the x-axis in pixels |
 | y | Lower left corner along the y-axis in pixels |
 | w | Width of the element in pixels |
-| h | Height of the element in pixels. The top and bottom arrow buttons each are a height of 45, with the selected item centered in the remaining h - 90.  |
+| h | Height of the element in pixels. The displayed value is centered within this height. The top and bottom arrow buttons have trigger area of the top and bottom 60 pixels, highlight (when pressed) the top and bottom 45 pixels, and actual arrow icons are 20 pixels high within the 45. |
 | vmin | The minimum value in the value picker. If _steps_ is a list of strings or textures, this parameter is not used. |
 | vmax | The maximum value in the value picker. If _steps_ is a list of strings or textures, this parameter is not used. |
 | colorarrows | Color for the up and down triangle arrows |
