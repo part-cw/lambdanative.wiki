@@ -18,7 +18,7 @@ Example 1: Modify the panda-icon.png from uSquish to remove all RED color.
           #t
           (begin
             (u8vector-set! img i 0)
-            (loop (fx+ i 4)) 
+            (loop (fx+ i png-stride fname))) 
           )
         )
       )
