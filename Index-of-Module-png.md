@@ -13,4 +13,4 @@ The png module provides a wrapper for the libpng image library. It imports and e
 | [(png->img fname)](png->img) | Returns a loaded PNG file as an image texture. |
 | [(img->png img fname)](img->png) | Saves an image texture as a PNG file. |
 | [(png->u8vector fname . xargs)](png->u8vector) | Returns a loaded PNG file as an u8vector. |
-| [(u8vector->png w h data fname)](u8vector->png) | Saves an u8vector as a PNG file. |
+| [(u8vector->png data fname w h)](u8vector->png) | Saves an u8vector as a PNG file. |
