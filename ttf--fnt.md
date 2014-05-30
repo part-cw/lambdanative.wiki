@@ -11,4 +11,4 @@ ttf->fnt returns a scheme font for runtime use.
 Example 1: Render a font at runtime and display some text made with it on the screen.
 
     (set! my-fnt (ttf->fnt "fonts/cmss.ttf" 30))
-    (glgui-label gui 50 50 100 30 "This is a 30pt font test!" my-fnt White)
+    (glgui-label gui 5 50 300 30 "This is a 30pt font test!" my-fnt White)
