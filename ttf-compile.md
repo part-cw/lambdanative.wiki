@@ -1,3 +1,16 @@
+# [(ttf-compile fname pointlist glyphlist name)](../blob/master/modules/ttf/ttf.scm)
+ttf-compile outputs a scheme font file to stdout for compilation.
+
+|Parameter | Description |
+|:--------:|-------------|
+| fname | TTF file name |
+| pointlist | List of font sizes to build |
+| glyphlist | List of characters to render |
+| name | Scheme font name |
+
+### Example
+Example 1: Return image information of the panda-icon.png from uSquish.
+
     > (ttf-compile "fonts/cmss.ttf" '(10 12 14) '(20 127) "ascii")                      
     (c-declare  #<<end-of-c-declare
     #include <string.h>
