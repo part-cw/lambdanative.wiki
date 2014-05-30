@@ -7,5 +7,5 @@ The ttf module provides a wrapper for the freetype library. It allows truetype f
 
 | Function | Short Description |
 |--------|-------------------|
-| [(ttf-compile fname pointlist glyphlist name)](ttf-compile) | Outputs a compiled TTF as a scheme font file |
+| [(ttf-compile fname pointlist glyphlist name)](ttf-compile) | Outputs a scheme font file to stdout for compilation |
 | [(ttf->fnt fname pointsize . glyphlist)](ttf->fnt) | Returns a scheme font for runtime use |
