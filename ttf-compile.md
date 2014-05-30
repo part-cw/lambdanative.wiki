@@ -9,7 +9,7 @@ ttf-compile outputs a scheme font file to stdout for compilation.
 | name | Scheme font name |
 
 ### Example
-Example 1: Return image information of the panda-icon.png from uSquish.
+Example 1: Create the contents for an ascii scheme font file with sizes 10-14 and two characters (20 and 127)
 
     > (ttf-compile "fonts/cmss.ttf" '(10 12 14) '(20 127) "ascii")                      
     (c-declare  #<<end-of-c-declare
