@@ -44,8 +44,9 @@ Besides the parameters set in the above procedure, the widget has the following 
 | icon-align | GUI_ALIGNLEFT | The side the icon is on compared to the text. Choose from GUI_ALIGNLEFT, GUI_ALIGNRIGHT, GUI_ALIGNTOP and GUI_ALIGNBOTTOM. |
 
 ### Example
-Example 2: Aligns the "Me Too!!!" text from Example 1 to the left and changes the normal background color of the button to Dark Green which changes to Green when the mouse is down on it.
+Example 2: Aligns the "Me Too!!!" text from Example 1 to the left and makes the background a solid color. It changes the normal background color of the button to Dark Green which changes to Green when the mouse is down on it.
 
     (glgui-widget-set! gui b 'align GUI_ALIGNLEFT)
+    (glgui-widget-set! gui b 'solid-color #t)
     (glgui-widget-set! gui b 'button-normal-color DarkGreen)
     (glgui-widget-set! gui b 'button-selected-color Green)
