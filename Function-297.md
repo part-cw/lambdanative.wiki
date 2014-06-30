@@ -22,7 +22,7 @@ Example 1 from [apps/DemoHelloWorld/main.scm](../blob/master/apps/DemoHelloWorld
         (glgui-widget-set! g w 'color (if (= oldcolor White) Red White))
       )
     )
-    (set! examplebutton (glgui-button-string gui bx by bw bh "Me too!!!" ascii_18.fnt button-callback))
+    (set! b (glgui-button-string gui bx by bw bh "Me too!!!" ascii_18.fnt button-callback))
 
 ### Attributes
 
@@ -46,6 +46,6 @@ Besides the parameters set in the above procedure, the widget has the following 
 ### Example
 Example 2: Aligns the "Me Too!!!" text from Example 1 to the left and changes the normal background color of the button to Dark Green which changes to Green when the mouse is down on it.
 
-    (glgui-widget-set! gui examplebutton 'align GUI_ALIGNLEFT)
-    (glgui-widget-set! gui examplebutton 'button-normal-color DarkGreen)
-    (glgui-widget-set! gui examplebutton 'button-selected-color Green)
+    (glgui-widget-set! gui b 'align GUI_ALIGNLEFT)
+    (glgui-widget-set! gui b 'button-normal-color DarkGreen)
+    (glgui-widget-set! gui b 'button-selected-color Green)
