@@ -8,7 +8,7 @@ glgui-button-string creates a button with a string label. It supports the genera
 | y | Lower left corner along the y-axis in pixels |
 | w | Width of the element in pixels |
 | h | Height of the element in pixels |
-| str | String or a list of strings to use as labels of a toggle button. |
+| str | String or a list of strings to use as labels of a toggle button. To update the string(s) later, set parameter 'image. If a non-toggle button, set to a list of 1 item. For example, (list "string"). |
 | fnt | Font to be render the string in |
 | callback | Function to be called if button is pressed |
 | _icon_ | Optional: Image texture to use as an icon to the left of the string label. This can also be a list of icons which will be used with a toggle button. |
