@@ -51,6 +51,8 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(list-normalize lst)](Function-76) | Normalize a list |
 | [(list-min lst)](Function-77) | Smallest element of the list |
 | [(list-max lst)](Function-78) | Largest element of a list |
+| [list-diff lst)](list-diff) | Calculate differences of list elements |
+| [list-dot lst1 lst2)](list-dot) | Calculate dot product/inner product of two lists |
 | [(make-list n elem)](Function-79) | Makes a list of n repeated elements |
 | [(list-head l k)](Function-80) | Return the first n elements of list |
 | [(list-keep lst cnd)](Function-81) | Return list element(s) that meet condition |
