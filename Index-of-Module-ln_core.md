@@ -53,6 +53,7 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(list-max lst)](Function-78) | Largest element of a list |
 | [(list-diff lst)](list-diff) | Calculate differences of list elements |
 | [(list-dot lst1 lst2)](list-dot) | Calculate dot product/inner product of two lists |
+| [(list-fldot flst1 flst2)](list-fldot) | Calculate dot product of two lists of floats |
 | [(make-list n elem)](Function-79) | Makes a list of n repeated elements |
 | [(list-head l k)](Function-80) | Return the first n elements of list |
 | [(list-keep lst cnd)](Function-81) | Return list element(s) that meet condition |
