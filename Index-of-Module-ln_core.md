@@ -78,6 +78,7 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(listlist-cofactor m)](Function-549) | Obtain the cofactor of a matrix (list of lists) |
 | [(listlist-inverse m)](Function-550) | Invert a matrix (list of lists) |
 | [(sort lst cmp)](Function-441) | Sorts a list |
+| [(vector-map fcn vec . vectors)](vector-map) | Map for vectors |
 | [(log-debug  s v . x)](Function-90) | Log information with DEBUG prefix, if verbosity is sufficiently high |
 | [(log-error  s . x)](Function-370) | Log information with ERROR prefix |
 | [(log-status s . x)](Function-371) | Log information with STATUS prefix |
