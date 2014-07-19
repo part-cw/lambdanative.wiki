@@ -79,6 +79,13 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(listlist-inverse m)](Function-550) | Invert a matrix (list of lists) |
 | [(sort lst cmp)](Function-441) | Sorts a list |
 | [(vector-map fcn vec . vectors)](vector-map) | Map for vectors |
+| [(vector-foldr fcn base vec)](vector-foldr) | Fold a vector to the right |
+| [(vector-scale vec k)](vector-scale) | Scales a vector (Multiply each element by k) |
+| [(vector-offset vec k)](vector-offset) | Offsets a vector (Adds k to each element) |
+| [(vector-sum vec)](vector-sum) | Sum of a vector |
+| [(vector-product vec)](vector-product) | Product of a vector |
+| [(vector-mean vec)](vector-mean) | Mean of a vector |
+| [((vector-dot v1 v2)](vector-dot) | Dot product (inner product) of two vectors |
 | [(log-debug  s v . x)](Function-90) | Log information with DEBUG prefix, if verbosity is sufficiently high |
 | [(log-error  s . x)](Function-370) | Log information with ERROR prefix |
 | [(log-status s . x)](Function-371) | Log information with STATUS prefix |
