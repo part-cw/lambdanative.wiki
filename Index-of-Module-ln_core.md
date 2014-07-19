@@ -85,7 +85,7 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(vector-sum vec)](vector-sum) | Sum of a vector |
 | [(vector-product vec)](vector-product) | Product of a vector |
 | [(vector-mean vec)](vector-mean) | Mean of a vector |
-| [((vector-dot v1 v2)](vector-dot) | Dot product (inner product) of two vectors |
+| [(vector-dot v1 v2)](vector-dot) | Dot product (inner product) of two vectors |
 | [(log-debug  s v . x)](Function-90) | Log information with DEBUG prefix, if verbosity is sufficiently high |
 | [(log-error  s . x)](Function-370) | Log information with ERROR prefix |
 | [(log-status s . x)](Function-371) | Log information with STATUS prefix |
