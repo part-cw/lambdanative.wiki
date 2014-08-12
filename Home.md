@@ -1,6 +1,6 @@
 **Welcome to the LambdaNative Wiki**.
 
-If you are new to LambdaNative, please read [[Getting Started|Getting Started]] for information on how to setup the LambdaNative build environment and install the required
+If you are new to [LambdaNative](http://www.lambdanative.org), please read [[Getting Started|Getting Started]] for information on how to setup the LambdaNative build environment and install the required
 supporting tools and SDKs.
 
 ### Introduction
