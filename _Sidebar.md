@@ -23,6 +23,7 @@
 + [[ln_glcore|Index-of-Module-ln_glcore]]
 + [[ln_glgui|Index-of-Module-ln_glgui]]
 + [[ln_store|Index-of-Module-ln_store]]
++ [[localization|Index-of-Module-localization]]
 + [[multitouch|Index-of-Module-multitouch]]
 + [[mqtt|Index-of-Module-mqtt]]
 + [[mqtt-store|Index-of-Module-mqtt-store]]
