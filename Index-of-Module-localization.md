@@ -8,5 +8,5 @@ A simple localization database - this allows the language to be changed at runti
 | Function | Short Description |
 |--------|-------------------|
 | (local-load fname) | Loads the csv file that has the language strings in it. |
-| (local-index-set!) | Sets which language to use, by default this is set to language 1. |
+| (local-index-set! index) | Sets which language to use, by default this is set to language 1. |
 | (local-get-text str) | Gets the text in the current language for a given string key. |
