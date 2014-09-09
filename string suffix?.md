@@ -1,5 +1,5 @@
 # [(string-suffix? pattern str)](../blob/master/modules/ln_core/string.scm)
-string-suffix? returns true if the str ends with the pattern and false otherwise. This is case sensitive.
+string-suffix? returns true if the str ends with the pattern and false otherwise. This is case sensitive. For a case insensitive version, use [string-suffix-ci?](string-suffix-ci%3F).
 
 |Parameter | Description |
 |:--------:|-------------|
