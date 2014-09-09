@@ -1,5 +1,5 @@
 # [(string-prefix? pattern str)](../blob/master/modules/ln_core/string.scm)
-string-prefix? returns true if the str begins with the pattern and false otherwise. This is case sensitive.
+string-prefix? returns true if the str begins with the pattern and false otherwise. This is case sensitive. For a case insensitive version, use [string-prefix-ci](string-prefix-ci%3F).
 
 |Parameter | Description |
 |:--------:|-------------|
