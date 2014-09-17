@@ -57,6 +57,6 @@ Besides the parameters set in the procedure, the widget has the following attrib
 | bgcol2 | (color-shade White 0.25) | bgcol1 and this colour are alternately used to draw a rectangle for each list entry before the drawing procedure for that entry is called to draw on top. |
 
 ### Example
-Example 2: Get the current selected item in list1 (a widget in gui1) and scroll it to the top of the visible list.
+Example 2: Get the current selected item in list1 (a widget in gui1) and scroll it to the top of the visible list. Note that current would only be set if there is a callback procedure (or 'callback is just set to true).
     
     (glgui-widget-set! gui1 list1 'offset (glgui-widget-get gui1 list1 'current))
