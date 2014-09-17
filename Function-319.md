@@ -47,9 +47,9 @@ Besides the parameters set in the procedure, the widget has the following attrib
 
 |Attribute | Default Value | Description |
 |:--------:|:-------:|-------------|
-| current | -1 | Set by the list to the index of the current item when an item is clicked. The draw procedure at this index is called with selected? = true. Set this to change the selection programmatically.  |
+| current | -1 | Set by the list to the index of the current item when an item is clicked. This is only done if one or both of cb or cbb are not false. The draw procedure at this index is called with selected? = true. Set this to change the selection programmatically.  |
 | offset | 0. | Set by the list to the index of the top visible item. If the list is scrolled down then this will be greater than 0. Set this to change the scrolling programmatically. |
-| callbackbeyond | False | If true, then 'current is set and the callback (cb) is still called even if the list index clicked is empty (beyond the end of the list of draw procedures). |
+| callbackbeyond | False | Another callback that is called when the user clicks an empty entry past the end of the current list items. The current parameter is not set to this out of range index. |
 | focus | True | If true and 'key_callback (kcb) is specified then the kcb procedure is called with the current index and the key code each time a EVENT_KEYRELEASE occurs. |
 | hidden | False | If true, the widget is not displayed. |
 | bordercolor | False | If set to a color, this color is used for a 1 pixel border around the list (adding to the dimensions) and for the 1 pixel gaps between each item. If not set, whatever is behind the list widget will be seen between the items. |
