@@ -28,6 +28,7 @@
 + [[mqtt|Index-of-Module-mqtt]]
 + [[mqtt-store|Index-of-Module-mqtt-store]]
 + [[png|Index-of-Module-png]]
++ [[pregexp|Index-of-Module-pregexp]]
 + [[pressure|Index-of-Module-pressure]]
 + [[pushnotification|Index-of-Module-pushnotification]]
 + [[redcap|Index-of-Module-redcap]]
