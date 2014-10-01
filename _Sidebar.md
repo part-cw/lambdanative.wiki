@@ -43,6 +43,7 @@
 + [[uuid|Index-of-Module-uuid]]
 + [[vibrate|Index-of-Module-vibrate]]
 + [[watchdog|Index-of-Module-watchdog]]
++ [[zip|Index-of-Module-zip]]
 
 ### [[Plugins|Source Plugins]] ###
 
