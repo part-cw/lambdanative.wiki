@@ -13,7 +13,7 @@ The `pregexp` module contains Dorai Sitaram's portable library for regular expre
 | [pregexp‑quote](http://www.ccs.neu.edu/home/dorai/pregexp/index-Z-H-2.html#node_sec_2.7) |
 
 ### Examples
-Example froms [modules/sanestring/sanestring.scm](../blob/master/modules/sanestring/sanestring.scm) to check a date following the ISO format
+Example from [modules/sanestring/sanestring.scm](../blob/master/modules/sanestring/sanestring.scm) to check a date following the ISO format
 
     (define (sanestring-dob s)
       (let* ((yyyy "(?x: 19[1-9][0-9] | 20[0-9][0-9] )")
