@@ -1,5 +1,6 @@
 # Module: [zip](../blob/master/zip)
 The zip module provides minimal bindings for the libzip archive library.
+
 **Note** Only reading is implemented at the moment
 
 ### Functions in this module:
@@ -7,15 +8,15 @@ The zip module provides minimal bindings for the libzip archive library.
 | Function | Short Description |
 |--------|-------------------|
 | [(zip-open fname flags)](zip-open) | open zip archive |
-| [(zip-get-num-entries fptr)](zip-get-num-entries) |
-| [(zip-name-locate fptr fname flags)](zip-name-locate) |
-| [(zip-get-name fptr pos flags)](zip-get-name) |
-| [(zip-fopen fname flags)](zip-fopen) |
-| [(zip-fopen-index fname flags idx)](zip-fopen-index) |
-| [(zip-fread fptr u8vec)](zip-fread) |
-| [(zip-fclose fptr)](zip-fclose) |
-| [(zip-close fptr)](zip-close) |
-| [(zip-discard fptr)](zip-discard) |
-| [(zip-dir zipfile)](zip-dir) |
-| [(zipentry->u8vector zipfile filename)](zipentry->u8vector) |
-| [(zipentry->file zipfile zipfilename . dstfile)](zipentry->file) |
+| [(zip-get-num-entries fptr)](zip-get-num-entries) | get number of files in archive |
+| [(zip-name-locate fptr fname flags)](zip-name-locate) | get index of file by name |
+| [(zip-get-name fptr pos flags)](zip-get-name) | get name of file by index |
+| [(zip-fopen fname flags)](zip-fopen) | open file in zip archive for reading | 
+| [(zip-fopen-index fname flags idx)](zip-fopen-index) | open file in zip archive for reading |
+| [(zip-fread fptr u8vec)](zip-fread) | read from file |
+| [(zip-fclose fptr)](zip-fclose) | close file in zip archive | 
+| [(zip-close fptr)](zip-close) | close zip archive |
+| [(zip-discard fptr)](zip-discard) | close zip archive and discard changes |
+| [(zip-dir zipfile)](zip-dir) | Get list of files in zip archive | 
+| [(zipentry->u8vector zipfile filename)](zipentry->u8vector) | Load contents of file in zip archive as u8vector | 
+| [(zipentry->file zipfile zipfilename . dstfile)](zipentry->file) | Extract file from zip archive | 
