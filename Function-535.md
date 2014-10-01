@@ -6,7 +6,7 @@ mqtt-store-setup sets up [ln_store](../blob/master/modules/ln_store) sharing usi
 | store | Store name |
 | _args_ | Optional: MQTT arguments |
 
-*Note*: All arguments natively supported by [(mqtt-setup . args)](./Function-530) are also supported here. Only new arguments are listed below
+*Note*: All arguments natively supported by [(make-mqtt . args)](./Function-536) are also supported here. Only new arguments are listed below
 
 | Attribute | Description |
 |:---------:|-------------|
