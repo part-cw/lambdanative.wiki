@@ -4,6 +4,8 @@ The main publication describing the LambdaNative framework is:
 
 The following is an incomplete list of publications that make use of LambdaNative (or some prior versions) and Gambit Scheme:
 
++ Görges M, Petersen CL, Dumont GA, Ansermino JM (2014). Using machine-to-machine / “Internet of Things” communication to simplify medical device information exchange. Proceedings of the 4th International Conference on the Internet of Things: IoT 2014 (p. 61-66). IEEE 
+
 + Petersen CL, Görges M, Ansermino JM, Dumont GA (2014). A Scheme-Based Closed-Loop Anesthesia System. In Proceedings of ILC 2014 on 8th International Lisp Conference (p. 40-49). ACM.
 
 + Karlen W, Gan H, Chiu M, Dunsmuir D, Zhou G, Dumont GA, Ansermino JM (2014) Improving the Accuracy and Efficiency of Respiratory Rate Measurements in Children Using Mobile Devices. PLoS ONE 9: e99266. (http://www.plosone.org/article/info:doi/10.1371/journal.pone.0099266)
