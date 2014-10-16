@@ -2,6 +2,11 @@
 
 Returns true if a key exists in the constant database being created.
 
+|Parameter | Description |
+|:--------:|-------------|
+| cdbm | Constant database creation handle returned by [make-cdb](make-cdb) |
+| key | arbitrary scheme object to use for query |
+
 ### Example:
 
 ```
