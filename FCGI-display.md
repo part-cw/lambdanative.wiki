@@ -4,6 +4,10 @@ Sends the string to the connected web client. Note that calls that use
 the standard output port will write to the web server log, 
 not the connected client.
 
+|Parameter | Description |
+|:--------:|-------------|
+| string | string to output to connected web client |
+
 ### Example
 
 ```
