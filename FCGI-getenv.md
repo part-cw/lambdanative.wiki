@@ -1,6 +1,6 @@
-# [(FCGI-getenv)](../blob/master/modules/fcgi/fcgi.scm)
+# [(FCGI-getenv string)](../blob/master/modules/fcgi/fcgi.scm)
 
-Return an environment label, or the empty string if not available.
+Return the specified environment label, or the empty string if not available.
 
 ### Example
 
