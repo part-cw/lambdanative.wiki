@@ -1,7 +1,7 @@
-# [(FCGI-display)](../blob/master/modules/fcgi/fcgi.scm)
+# [(FCGI-display string)](../blob/master/modules/fcgi/fcgi.scm)
 
-Send output to the connected web client. Note that calls that use
-the standard output port will go to the web server log, 
+Sends the string to the connected web client. Note that calls that use
+the standard output port will write to the web server log, 
 not the connected client.
 
 ### Example
