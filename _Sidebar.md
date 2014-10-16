@@ -13,6 +13,7 @@
 + [[config|Index-of-Module-config]]
 + [[csv|Index-of-Module-csv]]
 + [[eventloop|Index-of-Module-eventloop]]
++ [[fcgi|Index-of-Module-fcgi]]
 + [[fft|Index-of-Module-fft]]
 + [[gps|Index-of-Module-gps]]
 + [[graph|Index-of-Module-graph]]
