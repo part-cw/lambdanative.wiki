@@ -2,6 +2,10 @@
 
 Initialize the creation of a new database.
 
+|Parameter | Description |
+|:--------:|-------------|
+| filename | Name of cdb database file to create |
+
 ### Example:
 
 ```
