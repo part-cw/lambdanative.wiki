@@ -2,6 +2,10 @@
 
 Return the specified environment label, or the empty string if not available.
 
+|Parameter | Description |
+|:--------:|-------------|
+| string | string containing the environment label name |
+
 ### Example
 
 ```
