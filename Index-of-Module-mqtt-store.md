@@ -5,4 +5,4 @@ Module mqtt-store provides functions for sharing of [ln_store](../blob/master/mo
 
 | Function | Short Description |
 |--------|-------------------|
-| [(mqtt-store-setup store . x)](Function-535) | Setup store sharing using a MQTT broker |
+| [(mqtt-store-setup store . x)](mqtt-store-setup) | Setup store sharing using a MQTT broker |

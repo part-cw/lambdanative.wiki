@@ -1,5 +1,5 @@
 # [(glgui-timepicker g x y w h colorarrows colorhighlight colorvalue colorbg font)](../blob/master/modules/ln_glgui/timepicker.scm)
-glgui-timepicker creates a time entry widget consisting of (24) hours and minutes [verticalvaluepickers](glgui-verticalvaluepicker). Using this widget, a user can enter a time of day. Parameters, attributes and procedures in this widget are very similar to those available in [glgui-timewheels](Function-332).
+glgui-timepicker creates a time entry widget consisting of (24) hours and minutes [verticalvaluepickers](glgui-verticalvaluepicker). Using this widget, a user can enter a time of day. Parameters, attributes and procedures in this widget are very similar to those available in [glgui-timewheels](glgui-timewheels).
 
 |Parameter | Description |
 |:--------:|-------------|

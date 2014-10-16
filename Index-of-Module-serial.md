@@ -7,15 +7,15 @@ Module serial provides cross platform rs232 (serial) bindings. This implementati
 
 | Function | Short Description |
 |--------|-------------------|
-| [(serial-close dev)](Function-442) | Close the RS232 serial port |
-| [(serial-readchar dev)](Function-443) |  Reads character from RS232 device |
-| [(serial-writechar dev char)](Function-444) | Write a character to RS232 device | 
-| [(serial-flush dev)](Function-445) | Flush RS232 device communication port |
-| [(serial-error)](Function-446) | _(For Android)_ Returns if a serial error has occurred |
-| [(serial-timeout)](Function-447) | _(For Android)_ Returns if a serial timeout has occurred |
-| [(serial-try devname baudrate databits parity stopbits testproc)](Function-426) | Attempt to open the serial port with given settings |
-| [(serial-tryfile filepath)](Function-427) | Attempt to open the serial port with a file |
-| [(serial-autodetect devname testproc)](Function-428) | Attempt at auto detecting RS232 device |
-| [(serial-cache-setup dev char1 char2)](Function-429) | RS232 serial cache, which buffers data patterns starting with char1 and ending with char2 |
-| [(serial-cache-clear dev)](Function-430) | Clear RS232 device serial port cache |
-| [(serial-cache-read dev . hook)](Function-431) | Read data from RS232 serial cache |
+| [(serial-close dev)](serial-close) | Close the RS232 serial port |
+| [(serial-readchar dev)](serial-readchar) |  Reads character from RS232 device |
+| [(serial-writechar dev char)](serial-writechar) | Write a character to RS232 device | 
+| [(serial-flush dev)](serial-flush) | Flush RS232 device communication port |
+| [(serial-error)](serial-error) | _(For Android)_ Returns if a serial error has occurred |
+| [(serial-timeout)](serial-timeout) | _(For Android)_ Returns if a serial timeout has occurred |
+| [(serial-try devname baudrate databits parity stopbits testproc)](serial-try) | Attempt to open the serial port with given settings |
+| [(serial-tryfile filepath)](serial-tryfile) | Attempt to open the serial port with a file |
+| [(serial-autodetect devname testproc)](serial-autodetect) | Attempt at auto detecting RS232 device |
+| [(serial-cache-setup dev char1 char2)](serial-cache-setup) | RS232 serial cache, which buffers data patterns starting with char1 and ending with char2 |
+| [(serial-cache-clear dev)](serial-cache-clear) | Clear RS232 device serial port cache |
+| [(serial-cache-read dev . hook)](serial-cache-read) | Read data from RS232 serial cache |

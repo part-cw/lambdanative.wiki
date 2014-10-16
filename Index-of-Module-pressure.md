@@ -5,6 +5,6 @@ This module gets pressure data on some Android devices.
 
 | Function | Short Description |
 |--------|-------------------|
-| [(pressure-mBar)](Function-466) | Get pressure value in millibar |
-| [(pressure-mmHg)](Function-467) | Get pressure value in millimeters of mercury |
-| [(pressure-kPa)](Function-468) | Get pressure value in kilopascal |
+| [(pressure-mBar)](pressure-mBar) | Get pressure value in millibar |
+| [(pressure-mmHg)](pressure-mmHg) | Get pressure value in millimeters of mercury |
+| [(pressure-kPa)](pressure-kPa) | Get pressure value in kilopascal |

@@ -7,6 +7,6 @@ Module sqlite provides functions for the interact with a [SQlite](http://www.sql
 
 | Function | Short Description |
 |--------|-------------------|
-| [(sqlite-open dbname)](Function-537) | Make a connection to an SQlite database file |
-| [(sqlite-close db)](Function-538) | Close the connection to an SQlite database |
-| [(sqlite-query db q)](Function-539) | Query an SQlite database |
+| [(sqlite-open dbname)](sqlite-open) | Make a connection to an SQlite database file |
+| [(sqlite-close db)](sqlite-close) | Close the connection to an SQlite database |
+| [(sqlite-query db q)](sqlite-query) | Query an SQlite database |

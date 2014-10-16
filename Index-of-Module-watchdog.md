@@ -5,4 +5,4 @@ The watchdog module provides a primitive watchdog mechanism
 
 | Function | Short Description |
 |:--------:|-------------------|
-| [(watchdog . thunk)](Function-435) | Place (watchdog) in thread loops to watch |
+| [(watchdog . thunk)](watchdog) | Place (watchdog) in thread loops to watch |

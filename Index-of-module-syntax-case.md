@@ -6,4 +6,4 @@ This module enable syntax-case for compiled and interpreted code, when included 
 
 | Function | Short Description |
 |--------|-------------------|
-| [(define-syntax name expander)](Function-180) | Defines a macro special form |
+| [(define-syntax name expander)](define-syntax) | Defines a macro special form |

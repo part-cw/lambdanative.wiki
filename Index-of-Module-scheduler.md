@@ -5,14 +5,14 @@ The scheduler module provides a task scheduler. It's purpose is to manage and ru
 
 | Function | Short Description |
 |--------|-------------------|
-| [(instance-setvar! store instance name val)](Function-397) | Set variable in an instance plugin |
-| [(instance-refvar store instance name . fback)](Function-398) | Returns a set variable from a plugin |
-| [(make-instance store instance plugin . config)](Function-406) | Make an instance of a loaded plugin |
-| [(instance-delete store instance)](Function-407) | Deletes the specified instance (and runs its end hook). _Won't work while a case is running_ |
-| [(plugin-register name start casestart run caseend end ptype)](Function-413) | Register a plugin so applications can make instances of it |
-| [(scheduler-startcase store name)](Function-420) | Marks the beginning of a patient case |
-| [(scheduler-endcase store)](Function-421) | Marks the end of a patient case |
-| [(scheduler-init . timefunc)](Function-422) | Runtime initialization of all instances |
-| [(scheduler-iterate . guiwaveproc)](Function-423) | Runtime iteration on all instances |
-| [(scheduler-cleanup)](Function-424) | Runtime cleanup on all instances |
-| [(log-rollcase store)](Function-425) | Rolls logfiles at start of cases to get a separate log for each case |
+| [(instance-setvar! store instance name val)](instance-setvar!) | Set variable in an instance plugin |
+| [(instance-refvar store instance name . fback)](instance-refvar) | Returns a set variable from a plugin |
+| [(make-instance store instance plugin . config)](make-instance) | Make an instance of a loaded plugin |
+| [(instance-delete store instance)](instance-delete) | Deletes the specified instance (and runs its end hook). _Won't work while a case is running_ |
+| [(plugin-register name start casestart run caseend end ptype)](plugin-register) | Register a plugin so applications can make instances of it |
+| [(scheduler-startcase store name)](scheduler-startcase) | Marks the beginning of a patient case |
+| [(scheduler-endcase store)](scheduler-endcase) | Marks the end of a patient case |
+| [(scheduler-init . timefunc)](scheduler-init) | Runtime initialization of all instances |
+| [(scheduler-iterate . guiwaveproc)](scheduler-iterate) | Runtime iteration on all instances |
+| [(scheduler-cleanup)](scheduler-cleanup) | Runtime cleanup on all instances |
+| [(log-rollcase store)](log-rollcase) | Rolls logfiles at start of cases to get a separate log for each case |

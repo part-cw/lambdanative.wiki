@@ -3,5 +3,5 @@ The PushNotification module allows sending and receiving of Apple Push Notificat
 
 | Function | Short Description |
 |--------|-------------------|
-| [(pushnotification-gettoken)](Function-527) | Retrieve the device token needed |
-| [(pushnotification-send certfile keyfile password token msg . badgenum)](Function-528) | Send a push notification message |
+| [(pushnotification-gettoken)](pushnotification-gettoken) | Retrieve the device token needed |
+| [(pushnotification-send certfile keyfile password token msg . badgenum)](system-cmdargv) | Send a push notification message |

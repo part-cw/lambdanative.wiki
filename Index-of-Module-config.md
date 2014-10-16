@@ -6,15 +6,15 @@ The config module provides information about the application version, name, dire
 
 | Function | Short Description |
 |--------|-------------------|
-| [(system-pathseparator)](Function-1) | Returns the platform path separator |
-| [(system-directory)](Function-2) | Returns the applications working directory |
-| [(system-appdirectory)](Function-3) | Returns iOS application directory |
-| [(system-platform)](Function-4) | Returns platform OS identifier |
-| [(system-appname)](Function-5) | Returns application name |
-| [(system-appversion)](Function-6) | Returns application version string |
-| [(system-cmdarg)](Function-7) | Returns first command line argument, if available |
-| [(system-cmdargv n)](Function-528) | Returns the nth command line argument, if available |
-| [(system-cmdargc)](Function-529) | Returns the number of command line arguments |
-| [(system-buildhash)](Function-8) | Returns the compile time git hash of all frameworks |
-| [(system-buildepoch)](Function-9) | Returns the compile time unix timestamp |
-| [(system-builddate)](Function-10) | Returns a compile time date string |
+| [(system-pathseparator)](system-pathseparator) | Returns the platform path separator |
+| [(system-directory)](system-directory) | Returns the applications working directory |
+| [(system-appdirectory)](system-appdirectory) | Returns iOS application directory |
+| [(system-platform)](system-platform) | Returns platform OS identifier |
+| [(system-appname)](system-appname) | Returns application name |
+| [(system-appversion)](system-appversion) | Returns application version string |
+| [(system-cmdarg)](system-cmdarg) | Returns first command line argument, if available |
+| [(system-cmdargv n)](system-cmdargv) | Returns the nth command line argument, if available |
+| [(system-cmdargc)](system-cmdargc) | Returns the number of command line arguments |
+| [(system-buildhash)](system-buildhash) | Returns the compile time git hash of all frameworks |
+| [(system-buildepoch)](system-buildepoch) | Returns the compile time unix timestamp |
+| [(system-builddate)](system-builddate) | Returns a compile time date string |

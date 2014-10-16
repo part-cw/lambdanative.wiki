@@ -10,12 +10,12 @@ Simple examples of usage can be found in [modules/graph/examples](../blob/master
 
 | Function | Short Description |
 |--------|-------------------|
-| [(graph? g)](Function-21) | Return `#t` if argument is a graph, `#f` otherwise |
+| [(graph? g)](graph?) | Return `#t` if argument is a graph, `#f` otherwise |
 | [(graph-aorigin g x y)](Function 470) | Sets page origin in inches |
 | [(graph-axisenable g a n)](Function 471) | Toggles rendering of axis and numbers |
 | [(graph-box g x1 y1 x2 y2)](Function 472) | Inserts a box with corners (x1,y1) and (x2,y2)  |
 | [(graph-circle g x y r)](Function 473) | Inserts a circle at (x,y) of radius r |
-| [(graph-clear g)](Function-19) | Clear elements in a graph context |
+| [(graph-clear g)](graph-clear) | Clear elements in a graph context |
 | [(graph-closepathstroke g)](Function 474) | Closes current path and strokes it |
 | [(graph-color g c)](Function 475) | Sets the current pen color |
 | [(graph-dash g t p)](Function 476) | Sets the line type |
@@ -32,9 +32,9 @@ Simple examples of usage can be found in [modules/graph/examples](../blob/master
 | [(graph-marker g x y t s)](Function 487) | Draws a marker |
 | [(graph-mesh g)](Function 488) | Draws a graph mesh |
 | [(graph-moveto g x y)](Function 489) | Moves pen position |
-| [(graph-new w h . s)](Function-20) | Creates a new graph context |
-| [(graph-output g type . filename)](Function-22) | Renders a graph |
-| [(graph-reset g)](Function-18) | Resets a graph context |
+| [(graph-new w h . s)](graph-new) | Creates a new graph context |
+| [(graph-output g type . filename)](graph-output) | Renders a graph |
+| [(graph-reset g)](graph-reset) | Resets a graph context |
 | [(graph-rlineto g x y)](Function 491) | Draws relative to current pen position |
 | [(graph-rmoveto g x y)](Function 492) | Moves relative to current pen position |
 | [(graph-rorigin g x y)](Function 493) | Sets origin relative to current origin |

@@ -7,10 +7,10 @@ The module httpsclient provides minimal code to establish https connectivity as 
 
 | Function | Short Description |
 |--------|-------------------|
-| [(httpsclient-open host . port)](Function-23) | Establish a connection to an https server |
-| [(httpsclient-key-open host certchain key password . port)](Function-24) | Establish a connection to an https server using a certificate for authentication |
-| [(httpsclient-send buf)](Function-25) | Send u8vector data to https server |
-| [(httpsclient-recv buf)](Function-26) | Receive u8vector data from https server |
-| [(httpsclient-recv-reentrant buf)](Function-27) | Continously retries to receive u8vector data from https server if an SSL error is encountered |
-| [(httpsclient-close)](Function-469) | Close the connection to the https server |
-| [(httpsclient-test host src)](Function-28) | Make a simple https GET request and dumps the response  |
+| [(httpsclient-open host . port)](httpsclient-open) | Establish a connection to an https server |
+| [(httpsclient-key-open host certchain key password . port)](httpsclient-key-open) | Establish a connection to an https server using a certificate for authentication |
+| [(httpsclient-send buf)](httpsclient-send) | Send u8vector data to https server |
+| [(httpsclient-recv buf)](httpsclient-recv) | Receive u8vector data from https server |
+| [(httpsclient-recv-reentrant buf)](httpsclient-recv-reentrant) | Continously retries to receive u8vector data from https server if an SSL error is encountered |
+| [(httpsclient-close)](httpsclient-close) | Close the connection to the https server |
+| [(httpsclient-test host src)](httpsclient-test) | Make a simple https GET request and dumps the response  |

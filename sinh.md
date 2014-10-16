@@ -1,0 +1,9 @@
+# [(sinh x)](../blob/master/modules/ln_core/math.scm)
+sinh returns the hyperbolic arcsine of x.
+
+|Parameter | Description |
+|:--------:|-------------|
+| x | Number operated on |
+
+### Example
+Example 1:

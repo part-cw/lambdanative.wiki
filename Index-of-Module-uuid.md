@@ -5,4 +5,4 @@ The uuid module provides a minimal wrapper of the libuuid library for generation
 
 | Function | Short Description |
 |:--------:|-------------------|
-| [(make-uuid)](Function-551) | Return a string with a universally unique identifier |
+| [(make-uuid)](make-uuid) | Return a string with a universally unique identifier |
