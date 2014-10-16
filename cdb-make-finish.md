@@ -1,4 +1,4 @@
-# [(make-make-finish cdbm)](../blob/master/modules/cdb/cdb.scm)
+# [(cdb-make-finish cdbm)](../blob/master/modules/cdb/cdb.scm)
 
 Complete the creation of a constant database.
 
