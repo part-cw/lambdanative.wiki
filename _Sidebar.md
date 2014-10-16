@@ -11,6 +11,7 @@
 + [[accelerometer|Index-of-Module-accelerometer]]
 + [[audio|Index-of-Module-audio]]
 + [[config|Index-of-Module-config]]
++ [[cdb|Index-of-Module-cdb]]
 + [[csv|Index-of-Module-csv]]
 + [[eventloop|Index-of-Module-eventloop]]
 + [[fcgi|Index-of-Module-fcgi]]
