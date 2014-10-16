@@ -2,6 +2,13 @@
 
 Add a key value pair to a constant database.
 
+|Parameter | Description |
+|:--------:|-------------|
+| cdbm | Constant database creation handle returned by [make-cdb](make-cdb) |
+| key | arbitrary scheme object to use as key |
+| val | arbitrary scheme object |
+
+
 ### Example:
 
 ```
