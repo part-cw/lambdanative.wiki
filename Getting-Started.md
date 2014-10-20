@@ -39,6 +39,10 @@ A number of tools are needed to support the framework. Please ensure that these 
 * `tgif` for editing vector artwork (optional)
 * `fruitstrap` for installing iOS apps (optional)
 
+##### Note on using OSX to host builds
+If using MacPorts, xelatex is available under the package texlive-xetex, and LambdaNative requires the tipa tex package, available from MacPorts under the package texlive-fonts-recommended.
+
+
 ### Cross-compilation
 Cross-compilation requires installation of the appropriate environments:
 
