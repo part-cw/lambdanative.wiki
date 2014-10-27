@@ -39,6 +39,7 @@
 + [[scheduler|Index-of-Module-scheduler]]
 + [[serial|Index-of-Module-serial]]
 + [[settings|Index-of-Module-settings]]
++ [[simplexnoise|Index-of-Module-simplexnoise]]
 + [[sqlite|Index-of-Module-sqlite]]
 + [[syntax-case|Index-of-Module-syntax-case]]
 + [[ttf|Index-of-Module-ttf]]
