@@ -1,6 +1,6 @@
 # [(graph-closepathstroke g)](../blob/master/modules/graph/graph.scm)
 
-Closes the current defined path by inserting a line to the last [graph-moveto](Function 489) or [graph-rmoveto](Function 492) position, and strokes the path. 
+Closes the current defined path by inserting a line to the last [graph-moveto](graph-moveto) or [graph-rmoveto](graph-rmoveto) position, and strokes the path. 
 
 |Parameter | Description |
 |:--------:|-------------|
