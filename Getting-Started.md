@@ -34,7 +34,7 @@ A number of tools are needed to support the framework. Please ensure that these 
 * `wget` for pulling library code from the net
 * `netpbm` and `ImageMagick` for miscellaneous pixmap manipulation
 * `ghostscript` and `ps2eps` for converting vector artwork
-* `xelatex` (the unicode version of  `latex`) for generating string textures
+* `xelatex` (the unicode version of  `latex`) for generating string textures (optional, but _recommended_)
 * `cmake` for generating XCode projects (only if developing for iOS)
 * `tgif` for editing vector artwork (optional)
 * `fruitstrap` for installing iOS apps (optional)
