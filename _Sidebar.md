@@ -10,6 +10,7 @@
 
 + [[accelerometer|Index-of-Module-accelerometer]]
 + [[audio|Index-of-Module-audio]]
++ [[camera|Index-of-Module-camera]]
 + [[config|Index-of-Module-config]]
 + [[cdb|Index-of-Module-cdb]]
 + [[csv|Index-of-Module-csv]]
