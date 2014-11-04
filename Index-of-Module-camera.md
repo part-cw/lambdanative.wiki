@@ -5,4 +5,4 @@ Access the camera on Android, iOS and Blackberry devices.
 
 | Function | Short Description |
 |--------|-------------------|
-| [(camera-start)](camera-start) | Launch the camera viewfinder |
+| [(camera-start filename)](camera-start) | Launch the camera viewfinder and save photo to specified file |
