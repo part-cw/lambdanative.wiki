@@ -14,6 +14,7 @@
 + [[config|Index-of-Module-config]]
 + [[cdb|Index-of-Module-cdb]]
 + [[csv|Index-of-Module-csv]]
++ [[dmtx|Index-of-Module-dmtx]]
 + [[eventloop|Index-of-Module-eventloop]]
 + [[fcgi|Index-of-Module-fcgi]]
 + [[fft|Index-of-Module-fft]]
