@@ -2,7 +2,7 @@
 
 ### [[Compilation|Compilation]] 
 + [[Debugging|Debugging]]
-+ [[System installation|System installation]]
++ [[System wide installation|System wide installation]]
 + [[Satellite Frameworks|Satellite Frameworks]]
 
 ### [[Applications|Applications]] 
