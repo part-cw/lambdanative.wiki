@@ -1,6 +1,9 @@
 ### [[Getting Started|Getting Started]]
 
 ### [[Compilation|Compilation]] 
++ [[Debugging|Debugging]]
++ [[System installation|System installation]]
++ [[Satellite Frameworks|Satellite Frameworks]]
 
 ### [[Applications|Applications]] 
 
