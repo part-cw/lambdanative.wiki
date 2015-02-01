@@ -6,7 +6,7 @@ The LambdaNative package, obtained from [LambdaNative Releases](../releases) sho
 ## [lambdanative](../blob/master/scripts/lambdanative) command usage
 The supported syntax is ```lambdanative [ init | reinit | version | create <appname> <apptype>```
 
-`lambdanative init` initialize the lambdanative build structure in the current folder. It creates a `.configure` script and a `Makefile`, allowing the usual [[Compilation|Compilation]] methods to be run from the current folder.
+`lambdanative init` initialize the lambdanative build structure in the current folder. It creates a `.configure` script and a `Makefile`, allowing the usual [[compilation|Compilation]] procedures to be run from the current folder.
 
 `lambdanative reinit` reinitializes the build structure in case of moved directories.
 
