@@ -10,7 +10,7 @@ The supported syntax is ```lambdanative [ init | reinit | version | create <appn
 
 `lambdanative reinit` reinitializes the build structure in case of moved directories.
 
-`lambdanative create <appname> <apptype>` create a new application named <appname> of type `<apptype>`. Here `<appname>` is the name of the program a user would like to create, and `<apptype>` is one of the following three options:
+`lambdanative create <appname> <apptype>` create a new application named `<appname>` of type `<apptype>`. Here `<appname>` is the name of the program a user would like to create, and `<apptype>` is one of the following three options:
 * `console`   This creates an empty standard command line application from a template.
 * `gui`       This creates an empty graphical application from a template.
 * `eventloop` This creates an empty console application with event loop from a template
