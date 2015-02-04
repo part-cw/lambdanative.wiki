@@ -3,6 +3,8 @@
 If you are new to [LambdaNative](http://www.lambdanative.org), please read [[Getting Started|Getting Started]] for information on how to setup the LambdaNative build environment and install the required
 supporting tools and SDKs.
 
+LambdaNative is now on twitter! [Follow Us](https://twitter.com/LambdaNative) to stay connected.
+
 ### Introduction
 
 LambdaNative is an open-source (BSD licensed) cross-platform
