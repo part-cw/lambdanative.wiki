@@ -4,6 +4,8 @@ The main publication describing the LambdaNative framework is:
 
 The following is an incomplete list of publications that make use of LambdaNative (or some prior versions) and Gambit Scheme:
 
++ Görges M, Petersen CL, Ansermino JM. lnHealth – A Rapid Medical Software Development Platform Using “Internet of Things” (IoT) Communication Standards for Medical Device Interoperability. Proceedings of the 2015 Society for Technology in Anesthesia Annual Meeting p. A12.
+
 + Görges M, Petersen CL, Dumont GA, Ansermino JM (2014). Using machine-to-machine / “Internet of Things” communication to simplify medical device information exchange. Proceedings of the 2014 International Conference on the Internet of Things (IOT) (p. 49-54). IEEE 
 
 + Petersen CL, Görges M, Ansermino JM, Dumont GA (2014). A Scheme-Based Closed-Loop Anesthesia System. In Proceedings of ILC 2014 on 8th International Lisp Conference (p. 40-49). ACM.
