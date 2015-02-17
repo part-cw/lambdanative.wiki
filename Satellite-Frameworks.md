@@ -1,5 +1,5 @@
 ### Satellite Frameworks
-**For most cases, please use the method described in [[System wide installation|System wide installation]] instead. **
+*In most cases, please use the method described in [[System wide installation|System wide installation]] instead. *
 
 LambdaNative supports shadowing of code from separate "satellite" 
 framework directories. This can be used to maintain separate 
