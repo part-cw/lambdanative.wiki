@@ -48,6 +48,7 @@
 + [[sqlite|Index-of-Module-sqlite]]
 + [[syntax-case|Index-of-Module-syntax-case]]
 + [[ttf|Index-of-Module-ttf]]
++ [[uiform|Index-of-Module-uiform]]
 + [[uuid|Index-of-Module-uuid]]
 + [[vibrate|Index-of-Module-vibrate]]
 + [[watchdog|Index-of-Module-watchdog]]
