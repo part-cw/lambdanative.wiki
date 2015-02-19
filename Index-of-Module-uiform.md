@@ -4,7 +4,7 @@ The uiform module provides a form-driven universal widget.
 ### Functions in this module:
 
 | Function | Short Description |
-|:--------:|-------------------|
+|--------|-------------------|
 | [(dbclear id)](dbclear) | |
 | [(dbget id . optdef)](dbget) | |
 | [(dbload file key)](dbload) | |
