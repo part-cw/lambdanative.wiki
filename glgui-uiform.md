@@ -1,4 +1,4 @@
-# [(glgui-uiform g x y w h)](../blob/master/modules/uiform/glgui-uiform.scm)
+# [(glgui-uiform g x y w h)](../blob/master/modules/uiform/uiform.scm)
 glgui-uiform adds a uiform widget to a gui
 
 |Parameter | Description |
