@@ -10,7 +10,7 @@ The uiform module provides a form-driven universal widget. Examples for its use 
 | [(dbload file key)](dbload) | |
 | [(dbsave file key db)](dbsave) | |
 | [(dbset id val)](dbset) | |
-| [(glgui-uiform g x y w h)](glgui-uiform) | |
+| [(glgui-uiform g x y w h)](glgui-uiform) | Add a uiform widget to a gui |
 | [(sa-database->file t file)](sa-database->file) | |
 | [(sa-file->database file)](sa-file->database) | | 
 | [(sane id saneproc missingmsg invalidmsg)](sane) | |
