@@ -1,5 +1,5 @@
 # Module: [uiform](../blob/master/modules/uiform)
-The uiform module provides a form-driven universal widget. Examples for its use can be found in the [lnHealth](../../../lnHealth/blob/master/apps/lnHealth/main.scm) application.
+The uiform module provides a form-driven universal widget. Examples for its use can be found in the [LNhealth](../../LNhealth/blob/master/apps/LNhealth/main.scm) application.
 
 ### Functions in this module:
 
