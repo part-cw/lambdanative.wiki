@@ -28,8 +28,9 @@ The uiform module provides a form-driven universal widget. Examples for its use 
 | [(xxset location . args)](xxset) | |
 
 ### GUI elements in this module
-|--------|-------------------|
+
 | Name | Short Description |
+|--------|-------------------|
 | [spacer](uiform:spacer) | |
 | [image](uiform:image) | |
 | [label](uiform:label) | |
