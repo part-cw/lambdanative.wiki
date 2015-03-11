@@ -11,7 +11,7 @@ The [uiform](Index-of-Module-uiform) **radiobox** element creates a radiobox tog
 | right | #f | (list "label" value (action-fcn)) on right selection |
 
 ### Example
-Example 1: A complete page definition with a radiobox and label switching depending on the radiobox state, shortened from [apps/WidgetDemo](../blob/master/apps/WidgetDemo/main.sx)
+Example 1: A complete page definition with a radiobox and label string depending on the radiobox state, shortened from [apps/WidgetDemo](../blob/master/apps/WidgetDemo/main.sx)
 
     (ex_boxes
     "Radio/Check Boxes"
