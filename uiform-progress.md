@@ -3,7 +3,7 @@ The [uiform](Index-of-Module-uiform) **progress** element shows a progress bar.
 
 |Parameter | Default | Description |
 |:--------:|--------|-------------|
-| height | 32 | Progress bar height |
+| height | 32 | Progress bar height in pixel |
 | value | 0. | Progress value (0.-1.) |
 
 ### Example
