@@ -6,7 +6,7 @@ The [uiform](Index-of-Module-uiform) **label** element shows a label string.
 | text | "" | Label string |
 | size | normal | Label size (normal, small, big) |
 | wrap | #t | Wrap text if it exceeds element width |
-| color | White | Font color |
+| color | White | Font color (from [modules/ln_core/color.scm](../blob/master/modules/ln_core/color.scm)) |
 | align | center | Text alignment (center, left, right) |
 
 ### Example
