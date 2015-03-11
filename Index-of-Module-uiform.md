@@ -41,7 +41,7 @@ The uiform module provides a form-driven universal widget. Examples for its use 
 | [(dmencode . args)](uiform-dmencode) | Encode a data matrix |
 | [(dmdecode . args)](uiform-dmdecode) | Decode a picture of a data matrix |
 | [(camera . args)](uiform-camera) | Space to take and display a photo |
-| [(radiobox . args)](uiform-radiobox) | Single radiobox |
+| [(radiobox . args)](uiform-radiobox) | Single radiobox toggle |
 | [(checkbox . args)](uiform-checkbox) | Single checkbox |
 | [(dropdown . args)](uiform-dropdown) | Dropdown menu |
 | [(list . args)](uiform-list) | List of strings |
