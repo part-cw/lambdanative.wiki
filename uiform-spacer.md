@@ -6,10 +6,17 @@ The [uiform](Index-of-Module-uiform) spacer element provides a specified amount 
 | height | 30 | Spacer height |
 
 ### Example
-Example 1: Create a 50px high spacer
+Example 1: Create a spacer of 30px (default) height
 
-    `(spacer height 50)
+    (spacer)
 
-Example 2: Create a spacer of default (30px) height
+Example 2: A complete page definition with two labels separated by a 50px high spacer
 
-    `(spacer)
+    (pagename
+      "Title of a page"
+      #f
+      #f
+      (label text "Text1")
+      (spacer)
+      (label text "Text2")
+    )
