@@ -43,7 +43,7 @@ The uiform module provides a form-driven universal widget. Examples for its use 
 | [(camera . args)](uiform-camera) | Space to take and display a photo |
 | [(radiobox . args)](uiform-radiobox) | Single radiobox |
 | [(checkbox . args)](uiform-checkbox) | Single checkbox |
-| [(dropdown](uiform-dropdown) | Dropdown menu |
+| [(dropdown . args)](uiform-dropdown) | Dropdown menu |
 | [(list . args)](uiform-list) | List of strings |
 | [(checklist . args)](uiform-checklist) | List of checkboxes |
 | [(graph . args)](uiform-graph) | Line trace of data |
