@@ -1,4 +1,4 @@
-# [(label . image)](../blob/master/modules/uiform/uiform.scm)
+# [(image . args)](../blob/master/modules/uiform/uiform.scm)
 The [uiform](Index-of-Module-uiform) **image** element displays an image.
 
 |Parameter | Default | Description |
