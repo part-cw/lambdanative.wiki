@@ -26,3 +26,22 @@ The uiform module provides a form-driven universal widget. Examples for its use 
 | [(xxclear location . args)](xxclear) | |
 | [(xxget location . args)](xxget) | |
 | [(xxset location . args)](xxset) | |
+
+### GUI elements in this module
+| Name | Short Description |
+| [spacer](uiform:spacer) | |
+| [image](uiform:image) | |
+| [label](uiform:label) | |
+| [textentry](uiform:textentry) | |
+| [timeentry](uiform:timeentry) | |
+| [button](uiform:button) | |
+| [progress](uiform:progress) | |
+| [dmencode](uiform:dmencode) | |
+| [dmdecode](uiform:dmdecode) | |
+| [camera](uiform:camera) | |
+| [radiobox](uiform:radiobox) | |
+| [checkbox](uiform:checkbox) | |
+| [dropdown](uiform:dropdown) | |
+| [list](uiform:list) | |
+| [checklist](uiform:checklist) | |
+| [graph](uiform:graph) | |
