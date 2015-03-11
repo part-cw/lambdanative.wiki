@@ -4,7 +4,7 @@ The [uiform](Index-of-Module-uiform) **progress** element shows a progress bar.
 |Parameter | Default | Description |
 |:--------:|--------|-------------|
 | height | 32 | Progress bar height in pixel |
-| value | 0. | Progress value (0.-1.) |
+| value | 0. | Progress value (range 0. to 1.) |
 
 ### Example
 Example 1 A complete page definition with a progress bar from [apps/WidgetDemo](../blob/master/apps/WidgetDemo/main.sx)
