@@ -7,8 +7,8 @@ The [uiform](Index-of-Module-uiform) **radiobox** element creates a radiobox tog
 | location | 'db | Radiobox state storage location |
 | text | #f | Text shown to the left of the radiobox |
 | color | White | Font color |
-| left | #f | (list "label" value (select-action-fcn)) on left selection |
-| right | #f | (list "label" value (select-action-fcn)) on right selection |
+| left | #f | (list "label" value (action-fcn)) on left selection |
+| right | #f | (list "label" value (action-fcn)) on right selection |
 
 ### Example
 Example 1: A complete page definition with a radiobox and label switching depending on the radiobox state, shortened from [apps/WidgetDemo](../blob/master/apps/WidgetDemo/main.sx)
