@@ -31,19 +31,19 @@ The uiform module provides a form-driven universal widget. Examples for its use 
 
 | Name | Short Description |
 |--------|-------------------|
-| [spacer](uiform-spacer) | Empty space |
-| [image](uiform-image) | Image |
-| [label](uiform-label) | Label |
-| [textentry](uiform-textentry) | Text entry box (and keypad) |
-| [timeentry](uiform-timeentry) | Time entry box (and keypad) |
-| [button](uiform-button) | Button |
-| [progress](uiform-progress) | Progress bar |
-| [dmencode](uiform-dmencode) | Encode a data matrix |
-| [dmdecode](uiform-dmdecode) | Decode a picture of a data matrix |
-| [camera](uiform-camera) | Space to take and display a photo |
-| [radiobox](uiform-radiobox) | Single radiobox |
-| [checkbox](uiform-checkbox) | Single checkbox |
-| [dropdown](uiform-dropdown) | Dropdown menu |
-| [list](uiform-list) | List of strings |
-| [checklist](uiform-checklist) | List of checkboxes |
-| [graph](uiform-graph) | Line trace of data |
+| [(spacer . args)](uiform-spacer) | Empty space |
+| [(image . args)](uiform-image) | Image |
+| [(label . args)](uiform-label) | Label |
+| [(textentry . args)](uiform-textentry) | Text entry box (and keypad) |
+| [(timeentry . args)](uiform-timeentry) | Time entry box (and keypad) |
+| [(button . args)](uiform-button) | Button |
+| [(progress . args)](uiform-progress) | Progress bar |
+| [(dmencode . args)](uiform-dmencode) | Encode a data matrix |
+| [(dmdecode . args)](uiform-dmdecode) | Decode a picture of a data matrix |
+| [(camera . args)](uiform-camera) | Space to take and display a photo |
+| [(radiobox . args)](uiform-radiobox) | Single radiobox |
+| [(checkbox . args)](uiform-checkbox) | Single checkbox |
+| [(dropdown](uiform-dropdown) | Dropdown menu |
+| [(list . args)](uiform-list) | List of strings |
+| [(checklist . args)](uiform-checklist) | List of checkboxes |
+| [(graph . args)](uiform-graph) | Line trace of data |
