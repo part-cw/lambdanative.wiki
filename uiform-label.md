@@ -9,7 +9,6 @@ The [uiform](Index-of-Module-uiform) **label** element shows a label string.
 | color | White | Font color |
 | align | center | Text alignment (center, left, right) |
 
-
 ### Example
 Example 1: Create a right-aligned label with text "label"
 
@@ -28,7 +27,7 @@ Example 2: A complete page definition with labels, shortened from [apps/WidgetDe
       (spacer)
       (label text "Right aligned text" align right)
       (spacer)
-      (label align left color ,Black size small wrap #t text "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.")
+      (label align left color ,Black size small wrap #t text "Lorem ipsum dolor ...")
       (spacer)
       (label text "BIG TEXT" size big)
       (spacer)
