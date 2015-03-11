@@ -1,5 +1,5 @@
 # [(spacer . args)](../blob/master/modules/uiform/uiform.scm)
-The [uiform](Index-of-Module-uiform) spacer element provides a specified amount of vertical white space.
+The [uiform](Index-of-Module-uiform) **spacer** element provides a specified amount of vertical white space.
 
 |Parameter | Default | Description |
 |:--------:|--------|-------------|
