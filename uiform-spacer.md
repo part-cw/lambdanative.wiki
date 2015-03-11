@@ -14,8 +14,8 @@ Example 2: A complete page definition with two labels separated by a 50px high s
 
     (pagename
       "Title of a page"
-      #f
-      #f
+      #f ;;no backwards button
+      #f ;;no forwards button
       (label text "Text1")
       (spacer)
       (label text "Text2")
