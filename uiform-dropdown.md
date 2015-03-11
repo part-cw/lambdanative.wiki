@@ -3,8 +3,8 @@ The [uiform](Index-of-Module-uiform) **dropdown** element shows drowdown menu se
 
 |Parameter | Default | Description |
 |:--------:|--------|-------------|
-| id | #f | Variable to store radiobox state in |
-| location | 'db | Radiobox state storage location |
+| id | #f | Variable to store selected string in |
+| location | 'db | Dropdown variable storage location |
 | text | "Choose one" | Label string |
 | size | normal | Label size (normal, small, big) |
 | entries | #f | List of string entries | 
