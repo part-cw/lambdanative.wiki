@@ -7,8 +7,12 @@ The [uiform](Index-of-Module-uiform) **textentry** element creates a textentry f
 | location | 'db | Textentry variable storage location |
 | text | "" | Label string |
 | indent | 0.1 if no label text, or 0.3 with label text | Indent from left edge of screen (in units of uiform width) | 
+| indentright | 0.1 | Indentation from right edge of screen (in units of uiform width) | 
+| align | center | Text alignment (center, left, right) |
 | default | "" | Default value text | 
 | password | #f | Hide entered text with * characters |
+| keypad | default | Keypad to use (default, numfloat, numint, numcolon, numdash) |
+| keycb | #f | Callback on key press | 
 
 ### Example
 Example 1: A complete page definition with different textentry options, from [apps/WidgetDemo](../blob/master/apps/WidgetDemo/main.sx)
