@@ -6,7 +6,7 @@ The [uiform](Index-of-Module-uiform) **checklist** element shows a list of strin
 | id | #f | Variable to store selected strings in |
 | location | 'db | Checklist variable storage location |
 | default | '() | List of string entries |
-| radio | #f | Radiobox (allow only one item to be selected) |
+| radio | #f | Allow only one item to be selected (radiobox) |
 
 ### Example
 Example 1: A complete page definition with checklist, from [apps/WidgetDemo](../blob/master/apps/WidgetDemo/main.sx)
