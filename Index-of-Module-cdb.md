@@ -16,4 +16,5 @@ Note that constant databases cannot be updated once created.
 | [(init-cdb filename)](init-cdb) | Initialize query of a constant database |
 | [(cdb-find handle key)](cdb-find) | Return the value associated with a key |
 | [(cdb-finish handle)](cdb-finish) | Cleanup the query interface |
-
+| [(cdb->table cdbfile . key)](cdb->table) | Load table from (optionally encrypted) cdb file |
+| [(table->cdb t cdbfile . key)](table->cdb) | Store table as (optionally encrypted) cdb file |
