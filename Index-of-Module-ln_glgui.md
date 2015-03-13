@@ -56,6 +56,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-set! g id val)](glgui-set!) | Sets a state variable in a GUI context |
 | [(make-glgui . offset)](make-glgui) | Creates GUI object to add widgets |
 | [(glgui-widget-add g . args)](glgui-widget-add) | Adds a widget to a GUI object |
+| [(glgui-widget-clear! g w id)](glgui-widget-clear!) | Clears a parameter of a widget |
 | [(glgui-widget-delete g w)](glgui-widget-delete) | Deletes a widget, used only temporarily, during application runtime |
 | [(glgui-widget-get g w id)](glgui-widget-get) | Extracts parameters from a widget |
 | [(glgui-widget-get-dyn g w id)](glgui-widget-get-dyn) | Extracts dynamic parameters, such as procedures, from a widget |
