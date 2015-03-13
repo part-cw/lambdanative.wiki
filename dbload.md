@@ -1,5 +1,5 @@
 # [(dbload file key)](../blob/master/modules/uiform/uiform.scm)
-dbload load the content of a [cdb](Index-of-Module-cdb) database from a file.
+dbload load the content of a [cdb](Index-of-Module-cdb) database from a file and return as a table.
 
 |Parameter | Description |
 |:--------:|-------------|
