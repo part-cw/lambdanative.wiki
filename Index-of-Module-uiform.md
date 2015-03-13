@@ -5,12 +5,14 @@ The uiform module provides a form-driven universal widget. Examples for its use 
 
 | Function | Short Description |
 |--------|-------------------|
-| [(dbclear id)](dbclear) | |
-| [(dbget id . optdef)](dbget) | |
+| [(glgui-uiform g x y w h)](glgui-uiform) | Add a uiform widget to a gui |
+| [(uiform-register name draw input)](uiform-register) | Register a new display element |
+| [(uiform-register-legacy name draw input)](uiform-register-legacy) | Register a new display element using legacy syntax |
+| [(dbclear id)](dbclear) | Clear a database table variable |
+| [(dbget id . optdef)](dbget) | Retrieve a variable from the database table |
+| [(dbset id val)](dbset) | Store a variable to the database table |
 | [(dbload file key)](dbload) | Load database table from encrypted cdb file |
 | [(dbsave file key db)](dbsave) | Save database table to encrypted cdb file |
-| [(dbset id val)](dbset) | |
-| [(glgui-uiform g x y w h)](glgui-uiform) | Add a uiform widget to a gui |
 | [(sa-database->file t file)](sa-database->file) | |
 | [(sa-file->database file)](sa-file->database) | | 
 | [(sane id saneproc missingmsg invalidmsg)](sane) | |
@@ -20,8 +22,6 @@ The uiform module provides a form-driven universal widget. Examples for its use 
 | [(stset id val)](stset) | |
 | [(uiform-db-listinsert! id element)](uiform-db-listinsert!) | |
 | [(uiform-db-listremove! id element)](uiform-db-listremove!) | |
-| [(uiform-register name draw input)](uiform-register) | Register a new display element |
-| [(uiform-register-legacy name draw input)](uiform-register-legacy) | Register a new display element using legacy syntax |
 | [(uiclear id)](uiclear) | Clear a dynamic parameter in the uiform widget |
 | [(uiget id . optdef)](uiget) | Gets a dynamic parameter from the uiform widget |
 | [(uiset id val)](uiset) | Sets a dynamic parameter in the uiform widget |
