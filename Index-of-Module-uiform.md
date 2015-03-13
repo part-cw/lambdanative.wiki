@@ -18,11 +18,11 @@ The uiform module provides a form-driven universal widget. Examples for its use 
 | [(stget id . optdef)](stget) | |
 | [(stgetnclear id . optdef)](stgetnclear) | |
 | [(stset id val)](stset) | |
-| [(uiclear id)](uiclear) | |
 | [(uiform-db-listinsert! id element)](uiform-db-listinsert!) | |
 | [(uiform-db-listremove! id element)](uiform-db-listremove!) | |
 | [(uiform-register name draw input)](uiform-register) | Register a new display element |
 | [(uiform-register-legacy name draw input)](uiform-register-legacy) | Register a new display element using legacy syntax |
+| [(uiclear id)](uiclear) | Clear a dynamic parameter in the uiform widget |
 | [(uiget id . optdef)](uiget) | Gets a dynamic parameter from the uiform widget |
 | [(uiset id val)](uiset) | Sets a dynamic parameter in the uiform widget |
 | [(xxclear location . args)](xxclear) | |
