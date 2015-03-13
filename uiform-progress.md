@@ -7,7 +7,7 @@ The [uiform](Index-of-Module-uiform) **progress** element shows a progress bar.
 | value | 0. | Progress value (range 0. to 1.) |
 
 ### Example
-Example 1 A complete page definition with a progress bar from [apps/WidgetDemo](../blob/master/apps/WidgetDemo/main.sx)
+Example 1: A complete page definition with a progress bar from [apps/WidgetDemo](../blob/master/apps/WidgetDemo/main.sx)
 
     (ex_progress
       "ProgressBar"
