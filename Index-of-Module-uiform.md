@@ -7,8 +7,8 @@ The uiform module provides a form-driven universal widget. Examples for its use 
 |--------|-------------------|
 | [(dbclear id)](dbclear) | |
 | [(dbget id . optdef)](dbget) | |
-| [(dbload file key)](dbload) | |
-| [(dbsave file key db)](dbsave) | |
+| [(dbload file key)](dbload) | Load database table from encrypted cdb file |
+| [(dbsave file key db)](dbsave) | Save database table to encrypted cdb file |
 | [(dbset id val)](dbset) | |
 | [(glgui-uiform g x y w h)](glgui-uiform) | Add a uiform widget to a gui |
 | [(sa-database->file t file)](sa-database->file) | |
