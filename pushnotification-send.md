@@ -1,5 +1,5 @@
-# [(pushnotification-send certfile keyfile password token msg . badgenum)](../blob/master/modules/pushnotification/pushnotification.scm)
-pushnotification-send sends a push notification message to a device. 
+# [(pushnotification-apn-send certfile keyfile password token msg . badgenum)](../blob/master/modules/pushnotification/pushnotification.scm)
+pushnotification-apn-send sends an Apple Push Notification message to a device. 
 
 |Parameter | Description |
 |:--------:|-------------|
@@ -19,7 +19,7 @@ Example 1: Send two messages given the key files are located in the applications
 Convert the .cer file into a .pem file: ````openssl x509 -in aps_development.cer -inform der -out AppNameCert.pem````
 Convert the private key (.p12 file) into a .pem file: ````openssl pkcs12 -nocerts -in AppName.p12 -out AppNameKey.pem````
 
-    (define (pushnotification-test)
+    (define pushnotification-apn-test
       (let ((token (u8vector 166 240 26 12 90 100 191 58 48 224 18 178 53 157 103 79 
                              156 174 38 103 112 139 18 47 65 174 182 196 16 207 74 2))
             (message "Hello World! This is a test.")
@@ -27,7 +27,7 @@ Convert the private key (.p12 file) into a .pem file: ````openssl pkcs12 -nocert
             (certfilename "AppNameCert.pem")
             (keyfilename "AppNameKey.pem")
             (password "AppName-pw"))
-        (display (pushnotification-send certfilename keyfilename password token message)) 
+        (display (pushnotification-apn-send certfilename keyfilename password token message)) 
         (thread-sleep! 5)
-        (display (pushnotification-send certfilename keyfilename password token message2 99)) 
+        (display (pushnotification-apn-send certfilename keyfilename password token message2 99)) 
       ))
