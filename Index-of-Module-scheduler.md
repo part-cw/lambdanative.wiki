@@ -13,6 +13,7 @@ The scheduler module provides a task scheduler. It's purpose is to manage and ru
 | [(scheduler-startcase store name)](scheduler-startcase) | Marks the beginning of a patient case |
 | [(scheduler-endcase store)](scheduler-endcase) | Marks the end of a patient case |
 | [(scheduler-init . timefunc)](scheduler-init) | Runtime initialization of all instances |
+| [(scheduler-initialized?)](scheduler-initialized?) | Check if scheduler is already initialized |
 | [(scheduler-iterate . guiwaveproc)](scheduler-iterate) | Runtime iteration on all instances |
 | [(scheduler-cleanup)](scheduler-cleanup) | Runtime cleanup on all instances |
 | [(log-rollcase store)](log-rollcase) | Rolls logfiles at start of cases to get a separate log for each case |
