@@ -2,7 +2,7 @@
 
 The `graph` module is a Scheme-based implementation of the public domain C-Graph vector
 plotting library. It is intended for generation of scientific graphs. The engine is
-designed to support multiple output backends. Currently only PDF is implemented.
+designed to support multiple output backends. Currently only PDF or SVG are implemented.
 
 Simple examples of usage can be found in [modules/graph/examples](../blob/master/modules/graph/examples).
 
@@ -35,6 +35,7 @@ Simple examples of usage can be found in [modules/graph/examples](../blob/master
 | [(graph-new w h . s)](graph-new) | Creates a new graph context |
 | [(graph-output g type . filename)](graph-output) | Renders a graph |
 | [(graph-reset g)](graph-reset) | Resets a graph context |
+| [(graph-rgbcolor g r g b))](graph-rgbcolor) | Sets the current pen color as RGB |
 | [(graph-rlineto g x y)](graph-rlineto) | Draws relative to current pen position |
 | [(graph-rmoveto g x y)](graph-rmoveto) | Moves relative to current pen position |
 | [(graph-rorigin g x y)](graph-rorigin) | Sets origin relative to current origin |
