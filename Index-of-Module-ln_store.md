@@ -25,6 +25,7 @@ The ln_store module provides logical storing of data and instances. It provides 
 | [(store->file store fname params)](store--file) | Save store values to a file |
 | [(file->store store fname)](file--store) | Loads store values from a file |
 | [(store? name)](store?) | Tests if a store exists |
+| [(destroy-store! name)](destroy-store!) | Destroys a data store |
 | [(make-store name)](make-store) | Creates a store |
 | [(store-raw-append store id data)](store-raw-append) | Appends raw binary data to the data store buffer |
 | [(store-raw-clear! store . auxid)](store-raw-clear!) | Clear raw data from store buffer |
