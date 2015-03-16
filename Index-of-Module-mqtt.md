@@ -15,3 +15,4 @@ This implementation adds automated reconnection in the event of a disconnect, an
 | [(mqtt-unsubscribe t topic)](mqtt-unsubscribe) | Unsubscribe from an MQTT topic |
 | [(mqtt-publish t topic msg qos retain)](mqtt-publish) | Publish an MQTT topic |
 | [(mqtt-destroy t)](mqtt-destroy) | Destroy an MQTT instance |
+| [(mqtt-connected? t)](mqtt-connected?) | Check if MQTT instance is connected |
