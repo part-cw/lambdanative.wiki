@@ -1,4 +1,4 @@
-# [(rupi-cmd-nowait rc cmd . args)](../blob/master/modules/rupi/rupi.scm)
+# [(rupi-cmd-nowait rc cmd . args)](../blob/master/modules/rupi/rupicore.scm)
 rupi-cmd-nowait runs a remote UPI command on a rupi server without waiting for a response. It behaves like [(rupi-cmd rc cmd . args)](rupi-cmd) but only waits 1 msec for the server response. It always returns #t and hence is useful only for push messages.
 
 |Parameter | Description |
