@@ -1,5 +1,5 @@
 # [(system-builddatetime)](../blob/master/modules/config/config.scm)
-system-builddatetime returns the compile time date as a string "YYYY-MM-DD hh:mm:ss" format.
+system-builddatetime returns the compile time date as a string with "YYYY-MM-DD hh:mm:ss" format.
 
 ### Example
 
