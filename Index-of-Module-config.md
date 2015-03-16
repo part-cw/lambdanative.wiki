@@ -18,3 +18,4 @@ The config module provides information about the application version, name, dire
 | [(system-buildhash)](system-buildhash) | Returns the compile time git hash of all frameworks |
 | [(system-buildepoch)](system-buildepoch) | Returns the compile time unix timestamp |
 | [(system-builddate)](system-builddate) | Returns a compile time date string |
+| [(system-builddatetime)](system-builddatetime) | Returns a compile time date and time string |
