@@ -24,6 +24,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-orientation-set! o)](glgui-orientation-set!) | Set the default GUI orientation |
 | [(glgui-width-get)](glgui-width-get) | Get GUI width |
 | [(glgui-height-get)](glgui-height-get) | Get GUI height |
+| [(glgui-horizontalvaluepicker g x y w h vmin vmax colorarrows colorhighlight colorvalue colorbg font . steps)](glgui-horizontalvaluepicker) | Creates a horizontally oriented number/text/icon picker widget. |
 | [(glgui-event guis t x0 y0)](glgui-event) | Propagates an input event through all widgets of a given gui or guis |
 | [(glgui-image g x y w h image color . bgcolor)](glgui-image) | Creates an image with given dimensions |
 | [(glgui-keypad g x y w h fnt . keypad)](glgui-keypad) | A simple keypad/keyboard widget |
