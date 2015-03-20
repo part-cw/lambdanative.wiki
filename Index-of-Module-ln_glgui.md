@@ -17,7 +17,9 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-container g x y w h)](glgui-container) | Minimal container widget. Used to move or hide many grouped elements together. |
 | [(glgui-datepicker g x y w h datemin datemax colorarrows colorhighlight colorvalue colorbg numfont monthfont)](glgui-datepicker) | Creates a date entry widget with YYYY MM DD value pickers |
 | [(glgui-datewheels g x y w h datemin datemax colorvalue colorshade numfont1 numfont2 monthfont1 monthfont2)](glgui-datewheels) | Creates a date entry widget with YYYY MM DD wheels |
-| [(glgui-propagate-set! p)](glgui-propagate-set!) | Controls whether events are sent to all widgets, or only the first one keeping it |
+| [(glgui-datewheels-unlimited g wgt)](glgui-datewheels) | Allows month and day wheels to go to every value, temporarily allowing values outside the set min and max (in month and day only) and invalid dates such as 2015 Feb 31. |
+| [(glgui-datewheel-update-limits g wgt)](glgui-datewheels) | Reverses the effect of the above procedure, restricting available dates to be valid and within the set min and max. This will also change the currently selected value if it is no longer allowed. |
+| [(glgui-propagate-set! p)](glgui-propagate-set!) | Controls whether events are sent to all widgets, or only the first one |
 | [(glgui-resume)](glgui-resume) | Resume rendering of GUI elements after previous suspend |
 | [(glgui-suspend)](glgui-suspend) | Suspend rendering of GUI elements, e.g. if moved to background |
 | [(glgui-modal-set! v)](glgui-modal-set!) | Toggles display of modal widgets |
