@@ -41,6 +41,7 @@
 + [[redcap|Index-of-Module-redcap]]
 + [[rtaudio|Module:rtaudio]]
 + [[rupi|Index-of-Module-rupi]]
++ [[sanestring|Index-of-Module-sanestring]]
 + [[scheduler|Index-of-Module-scheduler]]
 + [[serial|Index-of-Module-serial]]
 + [[settings|Index-of-Module-settings]]
