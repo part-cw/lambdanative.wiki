@@ -47,9 +47,9 @@ Example 2: Retrieves the current date value of the datewheels created in Example
 ### Procedures
 Besides glgui-datewheels, there are three other procedures that operate on datewheels.
 
-The following procedure changes the display of months from the default of "Jan", "Feb", etc. This is useful for using a different language. This will affect all data wheels in the app.
+The following procedure changes the display of months from the default of "Jan", "Feb", etc to a list of strings you provide. It should be of length 12. This is useful for using a different language. This will affect all date wheels in the app.
 
-   (glgui-datewheel-update-months strlist)
+    (glgui-datewheel-update-months strlist)
 
 Under normal circumstances the day, month, and year wheels do not allow the user to choose a date outside the datemin - datemax range or a date that does not exist. For example, if the range is from January 1st, 2013 to March 1st, 2013, the month wheel will not include months after March. Also, if the month wheel were set to February then the date wheel would only show values between 1 and 28, since there is no February 29th in 2013. If the wheels are arranged with the day wheel on the left and the user uses this wheel first these restrictions can be confusing. For example, if the date wheels display **15 Feb 2013** and the user wants to enter **30 Jan 2013**, they will find that the 30 is not visible because **Feb** is chosen.
 
