@@ -5,8 +5,7 @@ Checks if a string is a number of hours with or without a decimal point. The str
 |:--------:|-------------|
 | s | The string to check |
 
-### Example
-Example 1: Obtain the sum of squares of 1 to 5.
+### Examples
 
     > (sanestring-small-hours-decimal "5.5")
     ("5.5")
