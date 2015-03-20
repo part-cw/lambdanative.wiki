@@ -16,9 +16,13 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-chat g x y w h dh lst fnt cb)](glgui-chat) |  Adds a chat dialog (list) to the screen |
 | [(glgui-container g x y w h)](glgui-container) | Minimal container widget. Used to move or hide many grouped elements together. |
 | [(glgui-datepicker g x y w h datemin datemax colorarrows colorhighlight colorvalue colorbg numfont monthfont)](glgui-datepicker) | Creates a date entry widget with YYYY MM DD value pickers |
+| [(glgui-datepicker-update-months strlist)](glgui-datepicker) | Updates the strings used for displaying months in all datepickers |
+| [(glgui-datepicker-unlimited g wgt)](glgui-datepicker) | Allows month and day pickers to go to every value, temporarily allowing values outside the set min and max (in month and day only) and invalid dates such as 2015 Feb 31. |
+| [(glgui-datepicker-update-limits g wgt)](glgui-datepicker) | Reverses the effect of the above procedure, restricting available dates to be valid and within the set min and max. This will also change the currently selected value if it is no longer allowed. |
 | [(glgui-datewheels g x y w h datemin datemax colorvalue colorshade numfont1 numfont2 monthfont1 monthfont2)](glgui-datewheels) | Creates a date entry widget with YYYY MM DD wheels |
 | [(glgui-datewheels-unlimited g wgt)](glgui-datewheels) | Allows month and day wheels to go to every value, temporarily allowing values outside the set min and max (in month and day only) and invalid dates such as 2015 Feb 31. |
 | [(glgui-datewheel-update-limits g wgt)](glgui-datewheels) | Reverses the effect of the above procedure, restricting available dates to be valid and within the set min and max. This will also change the currently selected value if it is no longer allowed. |
+| [(glgui-datewheel-update-months strlist)](glgui-datewheels) | Updates the strings used for displaying months in all datepickers |
 | [(glgui-propagate-set! p)](glgui-propagate-set!) | Controls whether events are sent to all widgets, or only the first one |
 | [(glgui-resume)](glgui-resume) | Resume rendering of GUI elements after previous suspend |
 | [(glgui-suspend)](glgui-suspend) | Suspend rendering of GUI elements, e.g. if moved to background |
