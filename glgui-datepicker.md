@@ -44,7 +44,11 @@ Example 2: Retrieves the current date value of the datepicker created in Example
     (glgui-widget-get gui dp 'value)
 
 ### Procedures
-Besides glgui-datepicker, there are two other procedures that operate on a datepicker.
+Besides glgui-datepicker, there are three other procedures that operate on a datepicker.
+
+The following procedure changes the display of months from the default of "Jan", "Feb", etc to a list of strings you provide. It should be of length 12. This is useful for using a different language. This will affect all datepickers in the app.
+
+    (glgui-datepicker-update-months strlist)
 
 Under normal circumstances the day, month, and year value pickers do not allow the user to choose a date outside the datemin - datemax range or a date that does not exist. For example, if the range is from January 1st, 2013 to March 1st, 2013, the month picker will not include months after March. Also, if the month picker were set to February then the date picker would only show values between 1 and 28, since there is no February 29th in 2013. If the value pickers are arranged with the day picker on the left and the user uses this picker first these restrictions can be confusing. For example, if the date picker displays **15 Feb 2013** and the user wants to enter **30 Jan 2013**, they will find that picking 30 is not possible because **Feb** is chosen.
 
