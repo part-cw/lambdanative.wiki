@@ -7,6 +7,8 @@ The [uiform](Index-of-Module-uiform) **button** element creates a button.
 | size | normal | String size (normal, small, big) |
 | color | White | Font color (from [modules/ln_core/color.scm](../blob/master/modules/ln_core/color.scm)) |
 | action | #f | Function to be called if button is pressed | 
+| rounded | #f | If true, the drawn button rectangle will have rounded corners | 
+
 
 ### Example
 Example 1: A complete page definition with a few buttons, shortened from [apps/WidgetDemo](../blob/master/apps/WidgetDemo/main.sx)
