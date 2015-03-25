@@ -10,3 +10,4 @@ A simple localization database - this allows the language to be changed at runti
 | [(local-load fname)](local-load) | Loads the csv file that has the language strings in it. |
 | [(local-index-set! index)](local-index-set!) | Sets which language to use, by default this is set to language 1. |
 | [(local-get-text str)](local-get-text) | Gets the text in the current language for a given string key. |
+| [(local-dynamic-label g lx ly lw lh str fnt color . alignl)](local-dynamic-label) | Creates a label with translated text from the above procedure or STRINGS. |
