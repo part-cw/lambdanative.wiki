@@ -24,3 +24,4 @@ Using the created texture in a [(glgui-pixmap)](glgui-pixmap):
 (set! gui (make-glgui))
 (glgui-pixmap gui 10 10 yes.img White)
 ````
+[[images/khmer_yes.png]]
