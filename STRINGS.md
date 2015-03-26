@@ -12,4 +12,15 @@ cmss.ttf 24 '$/lambda$Native HelloWorld slash_/this' title
 
 This will render the string at a point size of 24 using the Computer Modern Sans Serif font and generate a texture `title.img` that can be used in the application code.
 
-Strings are rendered using unicode `xelatex`. LaTeX commands use forward slashes in order to prevent shell parsing issues, and forward slashes can be escaped with an underscore prefix.
+Strings are rendered using unicode `xelatex`. LaTeX commands use forward slashes in order to prevent shell parsing issues. Two forward slashes will insert a new line, and a forward slash can be escaped with an underscore prefix.
+
+An optional `Script` parameter can be used for rendering combined characters from a given script. Make sure that the font you use contains the necessary characters. For example, the following renders the translation of the word "yes" in Khmer with proper combining of characters, unlike the circles that appear here on the wiki.
+
+````
+Busra-R.ttf 24 'រឹមត្រូវ' yes Script=Khmer
+````
+Using the created texture in a [(glgui-pixmap)](glgui-pixmap):
+````
+(set! gui (make-glgui))
+(glgui-pixmap gui 10 10 yes.img White)
+````
