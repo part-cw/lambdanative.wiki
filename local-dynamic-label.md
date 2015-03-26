@@ -44,3 +44,6 @@ Within the same app with the same STRINGS file and localization file, the below 
     (local-index-set! 3)
     (local-dynamic-label gui 10 12 100 86 "bye" ascii_24.fnt White GUI_ALIGNCENTER GUI_ALIGNBOTTOM)
 
+The above two examples would produce the below graphics.
+
+[[images/dynamic_label.png]]
