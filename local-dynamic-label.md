@@ -1,7 +1,7 @@
 # [(local-dynamic-label str)](../blob/master/modules/localization/localization.scm)
-local-dynamic-label dynamically creates a (glgui-label-wrapped) or (glgui-pixmap) widget and returns the index for it (which is what (glgui-label-wrapped) and (glgui-pixmap) return). This procedure is useful when some translations of text are in languages where characters are combined, and so the use of the FONT file cannot properly render these combined characters. Instead, these full strings must be listed in the STRINGS file.
+local-dynamic-label dynamically creates a [(glgui-label-wrapped)](glgui-label-wrapped) or [(glgui-pixmap)](glgui-pixmap) widget and returns the index for it (which is what (glgui-label-wrapped) and (glgui-pixmap) return). This procedure is useful when some translations of text are in languages where characters are combined, and so the use of the [FONT](FONT) file cannot properly render these combined characters. Instead, these full strings must be listed in the [STRINGS](STRINGS) file.
 
-This procedure uses (local-get-text) to get the translation of the string str. If this translation is provided, then a label is created using it. To use a texture instead, insert "[t]" in the localization csv file.
+This procedure uses [(local-get-text)](local-get-text) to get the translation of the string str. If this translation is provided, then a label is created using it. To use a texture instead, insert "[t]" in the localization csv file.
 
 If (local-get-text) returns "[t]" then a texture will be used instead and a (glgui-pixmap) is created using this texture. The texture symbol is created by appending the language index and ".img" to the str and then converting it to a symbol. See the example below the list of parameters.
 
