@@ -18,11 +18,11 @@ If (local-get-text) returns "[t]" then a texture will be used instead and a (glg
 | _alignl_ | Optional: The horizontal (and optionally vertical) alignment within the width and height. |
 
 ### Example 1
-Example: The app below contains the following STRINGS and localization csv files. When the app is built, a texture is generated from each string in the STRINGS file, such that there will be hello3.img and bye3.img textures. When run, the csv file below is loaded and the index is set and then a dynamic label is created at position 10, 25. Since the localization file contains a "[t]" for the third language's translation of "hello", the app will look for texture hello3.img, and create a (glgui-pixmap) using this texture.
+The app below contains the following STRINGS and localization csv files. Note that the localization file will have to be listed in the app's [EMBED](EMBED) file. When the app is built, a texture is generated from each string in the STRINGS file, such that there will be hello3.img and bye3.img textures. When run, the csv file below is loaded and the index is set and then a dynamic label is created at position 10, 100. Since the localization file contains a "[t]" for the third language's translation of "hello", the app will look for texture hello3.img, and create a (glgui-pixmap) using this texture.
 
     File STRINGS
-    Busra-R.ttf 14 'ជំរាបសួរ' hello3 Script=Khmer
-    Busra-R.ttf 14 'លា' bye3 Script=Khmer
+    Busra-R.ttf 24 'ជំរាបសួរ' hello3 Script=Khmer
+    Busra-R.ttf 24 'លា' bye3 Script=Khmer
 
     File localization.csv
     hello,Hi,Bonjour,[t]
@@ -30,5 +30,17 @@ Example: The app below contains the following STRINGS and localization csv files
 
     (local-load "localization.csv") 
     (local-index-set! 3)
-    (local-dynamic-label gui 10 25 100 30 "hello" fnt Blue)
+    (set! gui (make-glgui))
+    (local-dynamic-label gui 10 100 100 30 "hello" ascii_24.fnt White)
+
+### Example 2
+Within the same app with the same STRINGS file and localization file, the below example adds a box with "bye" written in all three languages, English at the top, French in the middle, and Khmer at the bottom. This uses the optional alignment parameters. Note that the ascii font will have to be defined in the FONTS file for the app. 
+
+    (glgui-box gui 10 10 100 90 Orange) 
+    (local-index-set! 1)
+    (local-dynamic-label gui 10 12 100 86 "bye" ascii_24.fnt White GUI_ALIGNCENTER GUI_ALIGNTOP)
+    (local-index-set! 2)
+    (local-dynamic-label gui 10 12 100 86 "bye" ascii_24.fnt White GUI_ALIGNCENTER GUI_ALIGNCENTER)
+    (local-index-set! 3)
+    (local-dynamic-label gui 10 12 100 86 "bye" ascii_24.fnt White GUI_ALIGNCENTER GUI_ALIGNBOTTOM)
 
