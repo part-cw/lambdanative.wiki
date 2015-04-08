@@ -1,5 +1,5 @@
 # [(glgui-barchart g x y w h v c)](../blob/master/modules/ln_glgui/barchart.scm)
-glgui-barchart adds a barchart to the screen. It supports both simple horizontal barcharts, as well as stacked barcharts.
+glgui-barchart adds a barchart to the screen. It supports both simple horizontal barcharts, as well as stacked barcharts. Coloring of individual bars is supported.
 
 |Parameter | Description |
 |:--------:|-------------|
@@ -9,7 +9,7 @@ glgui-barchart adds a barchart to the screen. It supports both simple horizontal
 | w | Width of the widget in pixels |
 | h | Height of the widget in pixels |
 | v | List of values to be plotted |
-| c | Color the bars are filled with. (can be a list) |
+| c | Color the bars are filled with (Single value or list) |
 
 ### Example
 Example 1: Draw a simple bar charts of values 1-4, colored in Blue.
