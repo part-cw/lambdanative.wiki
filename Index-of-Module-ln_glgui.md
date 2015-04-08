@@ -5,6 +5,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 
 | Function | Short Description |
 |----------|-------------------|
+| [(glgui-barchart g x y w h v c)](glgui-barchart) | Adds a barchart to the screen |
 | [(glgui-battery g x y w h v)](glgui-battery) | Adds a battery icon to the screen |
 | [(glgui-box g x y w h c)](glgui-box) | Plots a filled rectangle in color c |
 | [(glgui-box-dragable g x y w h color cb)](glgui-box-dragable) | A special version of glgui-box that triggers a callback when dragged |
