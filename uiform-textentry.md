@@ -11,8 +11,9 @@ The [uiform](Index-of-Module-uiform) **textentry** element creates a textentry f
 | align | center | Text alignment (center, left, right) |
 | default | "" | Default value text | 
 | password | #f | Hide entered text with * characters |
-| keypad | default | Keypad to use (default, numfloat, numint, numcolon, numdash) |
+| keypad | default | Keypad to use (default, full, numfloat, numint, numcolon, numdash) |
 | keycb | #f | Callback on key press | 
+| name | #f | When set to #t, uses a key press callback which turns on shift automatically to make the first character and any characters after a space be capitalized. |
 
 ### Example
 Example 1: A complete page definition with different textentry options, from [apps/WidgetDemo](../blob/master/apps/WidgetDemo/main.sx)
