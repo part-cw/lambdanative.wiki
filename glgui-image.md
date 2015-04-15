@@ -10,7 +10,7 @@ glgui-image draws an image texture with given dimensions. The image is converted
 | h | Height of the element in pixels |
 | image | The image texture |
 | color | The widget color |
-| _bgcolor_ | Optional: The widget background color 
+| _bgcolor_ | Optional: The widget background color |
 
 ### Example
 Example 1: Create a splash screen widget with x=0, y=0, width=60, height=50, and specified image file
