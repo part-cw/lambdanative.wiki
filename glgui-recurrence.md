@@ -29,18 +29,18 @@ Example 2: Show the recurrance plot for two signals: 7Hz and 7+35 Hz.
     (set! gui:main (make-glgui))
     (define pi (* (atan 1) 4))
     (define data1 (let loop ((i 0) (ret '()))
-      (if (fx= i 100) 
+      (if (fx= i 300) 
         ret (loop (fx+ i 1) 
         (append ret (list (sin (/ (* 2 pi 7 i) 1000))))))
     ))
     (define data2 (let loop ((i 0) (ret '()))
-      (if (fx= i 100) 
+      (if (fx= i 300) 
         ret 
         (loop (fx+ i 1) (append ret (list (+ (list-ref data1 i) 
           (sin (/ (* 2 pi 35 i) 1000)))))))
     ))
     (define data (list data1 data2))
-    (glgui-recurrence gui 100 100 200 200 data Red Blue))
+    (glgui-recurrence gui 0 0 300 300 data Red Blue))
 
 ### Attributes
 Besides the parameters set in the above procedure, the widget has the following attributes that can be set using glgui-widget-set! and retrieved using glgui-widget-get:
