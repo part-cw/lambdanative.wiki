@@ -24,7 +24,7 @@ Example 1: Draw a simple recurrence plot for 200msec of a 8Hz signal.
     ))
     (glgui-recurrence gui 100 100 200 200 data White))
 
-Example 2: Show the recurrance plot for two signals - 7Hz and 7+35 Hz.
+Example 2: Show the recurrance plot for two signals: 7Hz and 7+35 Hz.
 
     (set! gui:main (make-glgui))
     (define pi (* (atan 1) 4))
