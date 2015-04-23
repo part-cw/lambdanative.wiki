@@ -1,4 +1,4 @@
-# [(local-dynamic-button g bx by bw bh str fnt callback)](../blob/master/modules/localization/localization.scm)
+# [(local-dynamic-button g bx by bw bh str fnt callback)](../blob/master/modules/localization/localization_gui.scm)
 local-dynamic-button dynamically creates a [(glgui-button-string)](glgui-button-string) or [(glgui-button)](glgui-button) widget and returns the index for it (which is what (glgui-button-string) and (glgui-button) return). This procedure is useful when some translations of text are in languages where characters are combined, and so the use of the [FONTS](FONTS) file cannot properly render these combined characters. Instead, these full strings must be listed in the [STRINGS](STRINGS) file.
 
 This procedure uses [(local-get-text)](local-get-text) to get the translation of the string str. If this translation is provided, then a button is created using this string. To use a texture instead, insert "[t]" in the localization csv file.
