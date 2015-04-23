@@ -1,5 +1,5 @@
 # Module: [localization_gui](../blob/master/modules/localization_gui)
-Dynamic widget creator using localization module, allowing entries in the csv language file to redirect to use textures in the STRINGS file instead for text that cannot be rendered with FONTS.
+Dynamic widget creator using [[localization module|Index-of-Module-localization]], allowing entries in the csv language file to redirect to use textures in the STRINGS (for text that cannot be rendered with FONTS).
 
 ### Functions in this module:
 
