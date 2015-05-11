@@ -38,6 +38,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-label g x y w h label fnt color . bgcolor)](glgui-label) | Create a label widget from a string |
 | [(glgui-inputlabel g x y w h label fnt color . bgcolor)](glgui-inputlabel) | Create a label widget from a string, which takes focus on being clicked, thus makes it changeable |
 | [(glgui-label-wrapped g x y w h label fnt color . bgcolor)](glgui-label-wrapped) | Create a wrapping label widget from a string |
+| [(glgui-lineplot g x y w h xval yval color . axis)](glgui-lineplot) | Creates a line plot |
 | [(glgui-list g x y w h dh lst cb . kcb)](glgui-list) | Creates a list containing elements composed of other widgets. |
 | [(glgui-list-reset g wgt newlist)](glgui-list-reset) | Clears and resets a list widget for new content |
 | [(make-glgui-lockpane x y w h splash fnt callback)](make-glgui-lockpane) | Creates a lockpane with a splash screen image |
@@ -45,8 +46,10 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-modal g img color)](glgui-modal) | Adds a simple modal widget |
 | [(glgui-numberwheel g x y w h vmin vmax icon coloricon colorvalue colorshade font1 font2 icon2 . steps)](glgui-numberwheel) | Creates a horizontal oriented number/text wheel widget |
 | [(glgui-pixmap g x y img . stretch)](glgui-pixmap) | Creates a pixmap image |
+| [(glgui-plot g x y w h xval yval color lines? . axis)](glgui-plot) | Creates an XY plot |
 | [(glgui-utf8-set! flag)](glgui-utf8-set!) | Changes UTF8 use for string<->glyphs conversion |
 | [(glgui-recurrence g x y w h data color . bgcolor)](glgui-recurrence) | Create a recurrence plot |
+| [(glgui-scatterplot g x y w h xval yval color . axis)](glgui-scatterplot) | Creates a scatterplot |
 | [(string-split-width str w fnt)](string-split-width) | Returns a modified version of a string wrapped to fit into a specified width |
 | [(string-split-width-rtl str w fnt)](string-split-width-rtl) | Returns a modified version of a right-to-left string wrapped to fit into a specified width |
 | [(glgui-screenindicator g x y w h c)](glgui-screenindicator) | Create a screen indicator, mainly to indicate screen that can be navigated to using sliding motions |
