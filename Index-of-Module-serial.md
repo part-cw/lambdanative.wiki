@@ -7,6 +7,7 @@ Module serial provides cross platform rs232 (serial) bindings. This implementati
 
 | Function | Short Description |
 |--------|-------------------|
+| [(detect-usb-serial)](detect-usb-serial) | Return 1st usb-serial converter on unix-like OS |
 | [(serial-close dev)](serial-close) | Close the RS232 serial port |
 | [(serial-readchar dev)](serial-readchar) |  Reads character from RS232 device |
 | [(serial-writechar dev char)](serial-writechar) | Write a character to RS232 device | 
