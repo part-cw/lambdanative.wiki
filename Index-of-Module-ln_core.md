@@ -68,8 +68,8 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(listlist? obj)](listlist?) | Check if an object is a list of lists |
 | [(listlist-map m ll)](listlist-map) | Apply mapping to list of lists |
 | [(listlist-apply f ll)](listlist-apply) | Apply a function to a list of lists |
-| [(transpose lst)](transpose) | Transpose a list of lists |
-| [(flatten lst)](flatten) | Flatten a list of lists |
+| [(listlist-transpose lst)](listlist-transpose) | Transpose a list of lists |
+| [(listlist-flatten lst)](listlist-flatten) | Flatten a list of lists |
 | [(listlist-add m1 m2)](listlist-add) | Add two matrices (list of lists) |
 | [(listlist-subtract m1 m2)](listlist-subtract) | Subtract matrix (list of lists) from matrix |
 | [(listlist-scale m n)](listlist-scale) | Scale a matrix (list of lists) by value |
@@ -77,6 +77,8 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(listlist-determinant m)](listlist-determinant) | Return the determinant of a matrix (list of lists) |
 | [(listlist-cofactor m)](listlist-cofactor) | Obtain the cofactor of a matrix (list of lists) |
 | [(listlist-inverse m)](listlist-inverse) | Invert a matrix (list of lists) |
+| [(listlist-ref m row col)](listlist-ref) | Reference a value in a matrix (list of lists) |
+| [(listlist-set! m row col)](listlist-set!) | Set a value in a matrix (list of lists) |
 | [(sort lst cmp)](sort) | Sorts a list |
 | [(vector-map fcn vec . vectors)](vector-map) | Map for vectors |
 | [(vector-foldr fcn base vec)](vector-foldr) | Fold a vector to the right |
