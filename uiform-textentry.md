@@ -14,6 +14,7 @@ The [uiform](Index-of-Module-uiform) **textentry** element creates a textentry f
 | keypad | default | Keypad to use (default, full, numfloat, numint, numcolon, numdash) |
 | keycb | #f | Callback on key press | 
 | name | #f | When set to #t, uses a key press callback which turns on shift automatically to make the first character and any characters after a space be capitalized. |
+| units | #f | When set to a string, draws the string after the text box if the current text is a non-empty string. |
 
 ### Example
 Example 1: A complete page definition with different textentry options, from [apps/WidgetDemo](../blob/master/apps/WidgetDemo/main.sx)
