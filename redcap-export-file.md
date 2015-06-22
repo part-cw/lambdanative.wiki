@@ -1,7 +1,7 @@
 # [(redcap-export-file host token record field . xargs)](../blob/master/modules/redcap/redcap.scm)
 redcap-export-file exports a file from a REDCap project. 
 
-**Note**: The response is either a string, in case errors are encountered, or a list with the header in the first field and the u8vector data in the second field.
+**Note**: The response is either a string, in case errors are encountered, or a list with the header in the first field and the u8vector data in the second field. The filename can be retrieved from the header using [(redcap-get-filename)](redcap-get-filename).
 
 |Parameter | Description |
 |:--------:|-------------|
