@@ -1,7 +1,7 @@
 # Module: [timestamp](../blob/master/modules/timestamp)
 Provides support for trusted timestamping [(RFC 3161)](https://tools.ietf.org/html/rfc3161). See [https://en.wikipedia.org/wiki/Trusted_timestamping](https://en.wikipedia.org/wiki/Trusted_timestamping) for examples.
 
-_Note:_ The default server declared here is run by the German National Research and Education Network ([DFN](https://www.dfn.de/en/)), which doesn't allow commercial use. See [https://www.pki.dfn.de/zeitstempeldienst/](https://www.pki.dfn.de/zeitstempeldienst/). You can easily switch to a different provider using `(timestamp-host-set! hostname)` and `(timestamp-url-set! url)`
+_Note:_ The default Time Stamp Authority (TSA) server used here is run by the German National Research and Education Network ([DFN](https://www.dfn.de/en/)), which doesn't allow commercial use. See [https://www.pki.dfn.de/zeitstempeldienst/](https://www.pki.dfn.de/zeitstempeldienst/). You can easily switch to a different provider using `(timestamp-host-set! hostname)` and `(timestamp-url-set! url)`
 
 | Primary Functions | Short Description |
 |--------|-------------------|
