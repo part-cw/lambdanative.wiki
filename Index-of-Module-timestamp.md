@@ -5,10 +5,10 @@ _Note:_ The default server declared here is run by the German National Research 
 
 | Primary Functions | Short Description |
 |--------|-------------------|
-| [(timestamp-host-set! hostname)](timestamp-host-set!) | |
-| [(timestamp-url-set! url)](timestamp-url-set!) | |
-| [(timestamp-gettimestamp filename)](timestamp-gettimestamp) | |
-| [(timestamp-verify hash tsr cafile)](timestamp-verify) | |
+| [(timestamp-gettimestamp filename)](timestamp-gettimestamp) | Obtain trusted timestamp for given file |
+| [(timestamp-verify hash tsr cafile)](timestamp-verify) | Verify a trusted timestamp |
+| [(timestamp-host-set! hostname)](timestamp-host-set!) | Change the time stamping authority server name |
+| [(timestamp-url-set! url)](timestamp-url-set!) | Change the time stamping authority URL |
 
 | Additional Functions | Short Description |
 |--------|-------------------|
@@ -34,7 +34,7 @@ _Note:_ The default server declared here is run by the German National Research 
 | [(timestamp-tsr-getordering tsr)](timestamp-tsr-getordering) | |
 | [(timestamp-tsr-getnonce tsr)](timestamp-tsr-getnonce) | |
 | [(timestamp-tsr-gettsa tsr)](timestamp-tsr-gettsa) | |
-| [(sha256sum filename)](sha256sum) | |
-| [(sha512sum filename)](sha512sum) | |
-| [(sha1sum filename)](sha1sum) | |
-| [(shasum filename)](sha1sum) | |
+| [(sha256sum filename)](sha256sum) | Calculate the SHA-256 hash for a file |
+| [(sha512sum filename)](sha512sum) | Calculate the SHA-512 hash for a file |
+| [(sha1sum filename)](sha1sum) | Calculate the SHA-1 hash for a file |
+| [(shasum filename)](sha1sum) | Calculate the SHA-1 hash for a file |
