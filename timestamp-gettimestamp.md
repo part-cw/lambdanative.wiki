@@ -1,5 +1,5 @@
 # [(timestamp-gettimestamp filename)](../blob/master/modules/timestamp/timestamp.scm)
-timestamp-gettimestamp obtain trusted timestamp for a given file.
+timestamp-gettimestamp obtain trusted timestamp for a given file. If successful it automatically saves the timestamp response to a file called `filename.tsr`
 
 |Parameter | Description |
 |:--------:|-------------|
