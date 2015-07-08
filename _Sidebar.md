@@ -49,6 +49,7 @@
 + [[simplexnoise|Index-of-Module-simplexnoise]]
 + [[sqlite|Index-of-Module-sqlite]]
 + [[syntax-case|Index-of-Module-syntax-case]]
++ [[timestamp|Index-of-Module-timestamp]]
 + [[ttf|Index-of-Module-ttf]]
 + [[uiform|Index-of-Module-uiform]]
 + [[uuid|Index-of-Module-uuid]]
