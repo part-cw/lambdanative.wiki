@@ -6,7 +6,7 @@ timestamp-tsr-gettsa returns the timestamp response TSA section
 | tsr | Timestamp response |
 
 ### Example
-Example 1: Obtain a trusted timestamp for a file containing the string "LambdaNative" and display the content of various fields
+Example 1: Obtain a trusted timestamp for a file containing the string "LambdaNative" and the TSA section
 
     > (define filename "LNtest")
     > (u8vector->file (u8vector 76 97 109 98 100 97 78 97 116 105 118 101) filename)
