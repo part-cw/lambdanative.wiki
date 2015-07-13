@@ -1,4 +1,4 @@
-# [(timestamp-tsr-getstatus tsr)](../blob/master/modules/timestamp/response.scm)
+# [(timestamp-tsr-getstatus tsr)](../blob/master/modules/timestamp/reply.scm)
 timestamp-tsr-getstatus gets timestamp response status code (0 or 1 are success). Also see `(timestamp-tsr-getstatus tsr)`
 
 |Parameter | Description |
