@@ -3,7 +3,7 @@ timestamp-tsq-getnonce returns the nonce of timestamp request
 
 |Parameter | Description |
 |:--------:|-------------|
-| tsr | Timestamp query |
+| tsq | Timestamp query |
 
 ### Example
 Example 1, as used in the Timestamp response verification piece of [modules/timestamp/timestamp.scm](../blob/master/modules/timestamp/timestamp.scm)
