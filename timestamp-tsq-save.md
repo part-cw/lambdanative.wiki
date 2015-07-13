@@ -7,17 +7,8 @@ timestamp-tsq-save saves a timestamp request to file.
 | tsq | Timestamp query |
 
 ### Example
-Example 1, as used in the Timestamp response verification piece of [modules/timestamp/timestamp.scm](../blob/master/modules/timestamp/timestamp.scm)
+Example 1: 
 
-    (let* ((tsq (timestamp-tsq-generate filename))
-           (tsr (timestamp-tsr-request tsq)))
-      (if (and tsq tsr (timestamp-tsr-granted? tsr)
-               (fx= (timestamp-tsq-getnonce tsq) (timestamp-tsr-getnonce tsr))
-               (equal? (timestamp-tsq-getmessage tsq) (timestamp-tsr-getmessage tsr)))
-        (if (timestamp-tsr-save filename tsr)
-          tsr
-          #f
-        )
-        #f
-      )
-    )
+    > (define tsq (timestamp-tsq-generate "DemoConsole"))
+    > (timestamp-tsq-save "DemoConsole" tsq)
+    #t
