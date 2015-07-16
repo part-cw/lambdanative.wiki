@@ -9,7 +9,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-battery g x y w h v)](glgui-battery) | Adds a battery icon to the screen |
 | [(glgui-box g x y w h c)](glgui-box) | Plots a filled rectangle in color c |
 | [(glgui-box-dragable g x y w h color cb)](glgui-box-dragable) | A special version of glgui-box that triggers a callback when dragged |
-| [(glgui-dropdown-box g x y w h lst fnt color bgcolor)](glgui-dropdownbox) | Dropdown box widget for choosing from a list of items |
+| [(glgui-dropdownbox g x y w h lst arrowcolor bgcolor bordercolor)](glgui-dropdownbox) | Dropdown box widget for choosing from a list of items |
 | [(glgui-button-arrow g x y w h l img callback)](glgui-button-arrow) | Creates a clickable arrow button |
 | [(glgui-button-arrow-string g x y w h l str fnt callback)](glgui-button-arrow-string) | Creates a clickable arrow button with a string label |
 | [(glgui-button g x y w h img callback)](glgui-button) | Creates a button with an image texture. Supports toggle buttons with a list of images |
