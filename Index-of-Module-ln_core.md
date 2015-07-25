@@ -90,11 +90,11 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(vector-dot v1 v2)](vector-dot) | Dot product (inner product) of two vectors |
 | [(vector-diff vec)](vector-diff) | Calculate differences of vector elements |
 | [(log-debug  s v . x)](log-debug) | Log information with DEBUG prefix, if verbosity is sufficiently high |
-| [(log-error  s . x)](log-status) | Log information with ERROR prefix |
-| [(log-status s . x)](log-system) | Log information with STATUS prefix |
-| [(log-system s . x)](log-warning) | Log information with SYSTEM prefix |
-| [(log-warning  s . x)](log-verbose) | Log information with WARNING prefix |
-| [(log-verbose n)](log-error) | Sets the minimum verbosity level for `log-debug` |
+| [(log-error  s . x)](log-error) | Log information with ERROR prefix |
+| [(log-status s . x)](log-status) | Log information with STATUS prefix |
+| [(log-system s . x)](log-system) | Log information with SYSTEM prefix |
+| [(log-warning  s . x)](log-warning) | Log information with WARNING prefix |
+| [(log-verbose n)](log-verbose) | Sets the minimum verbosity level for `log-debug` |
 | [_(log-folder-cleanup)_](log-folder-cleanup) | _Internal use_: Keeps only last 10 log files. |
 | [(log-trace thread)](log-trace) | _placeholder, please help expand!_ |
 | [(exception->string e)](exception--string) | Convert an exception into readable string |
