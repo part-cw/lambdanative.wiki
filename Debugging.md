@@ -1,6 +1,15 @@
 ## Log file location
 By default [LambdaNative](http://www.lambdanative.org) sets the `current-exception-handler` to [log:exception-handler](../blob/master/modules/ln_core/log.scm). This results in all errors and additional desired logging information to be written to the applications `log/` folder.
 
+### Note for Android Devices 
+
+Debug log files will only be created on Android devices if the log directory exists.  You can either create this directory at <AppName>/log on your device or through some other means or you can place the following code at the beginning of your init method:
+
+    (let ((logdir (string-append (system-directory) "/log")))
+      (if (not (file-exists? logdir)) (create-directory logdir)))
+
+Which will create the directory if it doesn't exist.  _N.B.: however, that you will have to run your program a second time after the creation of the log directory in order for the log to appear there, as the decision as to whether to log or not is made before the init method._ 
+
 ## Advanced debugging
 If the regular logfile doesn't show the error, the following procedure can be attempted: Configure the application in debug mode, using `./configure <appname> debug`. Clean the cache, so that gambit-c is rebuild in with source lines, using `make scrub`. The following `make; make install` will take a while as the entire system is rebuild in *debug* mode. Logfiles will now contain the trace of the error to the line, where it occured.
 
