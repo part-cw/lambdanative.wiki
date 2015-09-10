@@ -76,4 +76,12 @@ built with OpenWrt. The OpenWrt SDK toolchains contain 32bit applications, so
 support for 32bit binaries are required on the host.
 
 #### Windows development environment
-If you are developing on a windows machine (not recommended), install the MSYS development environment.
+If you are developing on a windows machine (not recommended) you have two options:
+MinGW and the MSYS development environment, or the Cygwin development environment.
+
+Cygwin caution: Please note that the `PATH` environment can cause weird behaviour
+of the Cygwin system. This is especially true if a MinGW installation is present on
+the system. The best option to ensure that the environment is sane, is
+to limit `PATH` to cygwin directories only by editing `/etc/profile`.
+
+
