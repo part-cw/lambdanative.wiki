@@ -1,0 +1,150 @@
+(module lmdb
+  "Interface to the LMDB key-value database"
+ 
+  ( (make-lmdb dbname)
+    (dbname "Name of database")
+    "Creates an LMDB database"
+    "Creates an LMDB database with the specified name, and returns handle."
+#<<EOX
+> (make-lmdb "test.db")
+EOX
+  )
+
+  ( (lmdb-open dbname)
+    (dbname "name of database")
+    "Opens or creates LMDB database"
+    "Open an LMDB database, or create a new database. Returns the database handle."
+#<<EOX
+> (define db (lmdb-open "test.db"))
+> (lmdb-ref db 'test)
+#f
+> (lmdb-set! db 'test 123)
+#t
+> (lmdb-ref db 'test)     
+123
+EOX
+  )
+
+  ( (lmdb-delete dbname)
+    (fname "database file to be deleted")
+    "Delete LMDB database"
+    "Deletes the database files/directory."
+#<<EOX
+> (lmdb-delete "test.db")
+EOX
+  )
+
+  ( (lmdb-ref db key)
+    (db "database handle")
+    (key "key to lookup")
+    "Lookup key in database"
+    "Returns value in database key-value pair or #f."
+#<<EOX
+> (define db (lmdb-open "test.db"))
+> (lmdb-ref db 'test)
+#f
+> (lmdb-set! db 'test 123)
+#t
+> (lmdb-ref db 'test)     
+123
+EOX
+  )
+  
+  ( (lmdb-set! db key value)
+    (db "database handle")
+    (key "database key")
+    (value "key value")
+    "Set a database key value pair"
+    "Sets a key value pair in the database."
+#<<EOX
+> (define db (lmdb-open "test.db"))
+> (lmdb-ref db 'test)
+#f
+> (lmdb-set! db 'test 123)
+#t
+> (lmdb-ref db 'test)     
+123
+EOX
+  )
+
+  ( (lmdb-close db)
+    (db "database handle")
+    "Close database handle"
+    "Closes an open LMDB database handle"
+#<<EOX
+> (define db (lmdb-open "test.db"))
+> (lmdb-set! db 'test 123)
+#t
+> (lmdb-set! db 'test2 456)
+#t
+> (lmdb-count db)
+2
+> (lmdb-index db)
+(test test2)
+> (lmdb-close db)
+EOX
+  )
+
+  ( (lmdb-count db)
+    (db "database handle")
+    "Return number of key-value pairs"
+    "Returns number of key-value pairs in open LMDB database handle"
+#<<EOX
+> (define db (lmdb-open "test.db"))
+> (lmdb-set! db 'test 123)
+#t
+> (lmdb-set! db 'test2 456)
+#t
+> (lmdb-count db)
+2
+> (lmdb-index db)
+(test test2)
+> (lmdb-close db)
+EOX
+  )
+
+  ( (lmdb-index db)
+    (db "database handle")
+    "Return a list of database keys"
+    "Return a list of keys in an LMDB database"
+#<<EOX
+> (define db (lmdb-open "test.db"))
+> (lmdb-set! db 'test 123)
+#t
+> (lmdb-set! db 'test2 456)
+#t
+> (lmdb-count db)
+2
+> (lmdb-index db)
+(test test2)
+> (lmdb-close db)
+EOX
+  )
+
+  ( (table->lmdb t dbfile . key)
+    (t "Table to save to database")
+    (dbfile "Name of LMDB database")
+    (key "Optional encryption key")
+    "Save table to database"
+    "Saves table key-values to the specified database"
+#<<EOX
+> (table t "test.db")
+#t
+EOX
+  )
+
+  ( (lmdb->table dbfile . key)
+    (dbfile "Name of database")
+    (key "Optional encryption key")
+    "Load database into table"
+    "Loads the specified database into a table."
+#<<EOX
+> (lmdb->table "test.db")
+#<table #2>
+EOX
+  )
+
+)
+
+;; eof
+
