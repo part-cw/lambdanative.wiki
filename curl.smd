@@ -1,0 +1,55 @@
+(module curl
+     "This modules provides a wrapper for the libcurl library."
+     ( (curl-GET url header)
+       (url "url to GET")
+       (header "header string")
+       "Perform a GET method request"
+       "Performs a GET method on the url, returning 0 on success."
+       #<<EOX
+> (curl-data)
+#f
+> (curl-GET "http://google.com" "")
+0
+> (curl-data)
+"<HTML><HEAD><meta http-equiv=\"content-type\" content=\"text/html;charset=utf-8\">\n<TITLE>302 Moved</TITLE></HEAD><BODY>\n<H1>302 Moved</H1>\nThe document has moved\n<A HREF=\"http://www.google.ca/?gfe_rd=cr&amp;ei=FRzzVcOwEvPs8wfgpJzoCg\">here</A>.\r\n</BODY></HTML>\r\n"
+> (curl-POST "http://127.0.0.1/cgi-bin/cgitest/test?a=1&b=2" "")
+0
+> (curl-data)
+"CGI test\nPATH_INFO=/test\nGET_VARS=()\nPOST_VARS=((a 1) (b 2))\nCOOKIES=()\n\n"
+EOX
+     )
+     ( (curl-POST url header)
+       (url "url to POST")
+       (header "header string")
+       "Perform a POST method request"
+       "Performs a POST method on the url, returning 0 on success."
+       #<<EOX
+> (curl-data)
+#f
+> (curl-GET "http://google.com" "")
+0
+> (curl-data)
+"<HTML><HEAD><meta http-equiv=\"content-type\" content=\"text/html;charset=utf-8\">\n<TITLE>302 Moved</TITLE></HEAD><BODY>\n<H1>302 Moved</H1>\nThe document has moved\n<A HREF=\"http://www.google.ca/?gfe_rd=cr&amp;ei=FRzzVcOwEvPs8wfgpJzoCg\">here</A>.\r\n</BODY></HTML>\r\n"
+> (curl-POST "http://127.0.0.1/cgi-bin/cgitest/test?a=1&b=2" "")
+0
+> (curl-data)
+"CGI test\nPATH_INFO=/test\nGET_VARS=()\nPOST_VARS=((a 1) (b 2))\nCOOKIES=()\n\n"
+EOX
+    )
+    ( (curl-data)
+      "Return curl result"
+      "Returns a string with the latest curl query result"
+       #<<EOX
+> (curl-data)
+#f
+> (curl-GET "http://google.com" "")
+0
+> (curl-data)
+"<HTML><HEAD><meta http-equiv=\"content-type\" content=\"text/html;charset=utf-8\">\n<TITLE>302 Moved</TITLE></HEAD><BODY>\n<H1>302 Moved</H1>\nThe document has moved\n<A HREF=\"http://www.google.ca/?gfe_rd=cr&amp;ei=FRzzVcOwEvPs8wfgpJzoCg\">here</A>.\r\n</BODY></HTML>\r\n"
+> (curl-POST "http://127.0.0.1/cgi-bin/cgitest/test?a=1&b=2" "")
+0
+> (curl-data)
+"CGI test\nPATH_INFO=/test\nGET_VARS=()\nPOST_VARS=((a 1) (b 2))\nCOOKIES=()\n\n"
+EOX
+   ) 
+)
