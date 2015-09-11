@@ -12,6 +12,7 @@
 ### [[Modules|Source Modules]] ###
 
 + [[accelerometer|Index-of-Module-accelerometer]]
++ [[alist|Index-of-Module-alist]]
 + [[audio|Index-of-Module-audio]]
 + [[camera|Index-of-Module-camera]]
 + [[config|Index-of-Module-config]]
