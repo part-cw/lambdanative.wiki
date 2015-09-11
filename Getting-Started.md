@@ -23,7 +23,7 @@ Step 4: Start the build:
 make
 ```
 
-The first build will take a while, as the supporting libraries are downloaded and compiled for the first time. It build may also stop once a while and complain about missing dependencies. If so, just install what is missing and resume. The final executable will be generated in the LambdaNative cache directory, and can be installed to the desktop and launched with ```make install```.
+The first build will take a while, as the supporting libraries are downloaded and compiled for the first time. The build may also stop once a while and complain about missing dependencies. If so, just install what is missing and resume. The final executable will be generated in the LambdaNative cache directory, and can be installed to the desktop and launched with ```make install```.
 
 On a suitably configured platform, you can now do:
 
