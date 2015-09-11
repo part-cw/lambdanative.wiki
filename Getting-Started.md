@@ -2,11 +2,28 @@
 
 The following is a short outline of how to compile one of the examples (see ```apps/```). If you have some experience in building software then this, and a few minutes, should be enough to build and run one of the examples. If you get stuck with something then continue reading this document.
 
-1. Create and edit the files ```SETUP``` and ```PROFILE``` (see the provided *.template files).
-2. Run ```./configure Calculator``` (without further arguments it should detect and configure the build for your host platform).
-3. Run ```make```.
+Step 1: Clone the LambdaNative repository: 
+```
+git clone https://github.com/part-cw/lambdanative.git 
+```
+Step 2: Create (and edit as needed) the files ```SETUP``` and ```PROFILE``` (see the provided *.template files):
+```
+cd lambdanative
+cp SETUP.template SETUP
+cp PROFILE.template PROFILE
+```
+Step 3: Configure an example app:
+```
+./configure Calculator
+==> configured to build Calculator for macosx in normal mode
+ == using source in /somewhere/lambdanative/apps/Calculator
+```
+Step 4: Start the build:
+```
+make
+```
 
-The first build will take a while, as the supporting libraries are downloaded and compiled for the first time. The executable will be zipped in a sibling of your ```lambdanative``` directory called ```../lambdanative-cache/packages/```.
+The first build will take a while, as the supporting libraries are downloaded and compiled for the first time. It build may also stop once a while and complain about missing dependencies. If so, just install what is missing and resume. The final executable will be generated in the LambdaNative cache directory, and can be installed to the desktop and launched with ```make install```.
 
 On a suitably configured platform, you can now do:
 
@@ -83,5 +100,4 @@ Cygwin caution: Please note that the `PATH` environment can cause weird behaviou
 of the Cygwin system. This is especially true if a MinGW installation is present on
 the system. The best option to ensure that the environment is sane, is
 to limit `PATH` to cygwin directories only by editing `/etc/profile`.
-
 
