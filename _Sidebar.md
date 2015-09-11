@@ -37,6 +37,7 @@
 + [[multitouch|Index-of-Module-multitouch]]
 + [[mqtt|Index-of-Module-mqtt]]
 + [[mqtt-store|Index-of-Module-mqtt-store]]
++ [[oauth]|Index-of-Module-oauth]
 + [[png|Index-of-Module-png]]
 + [[pregexp|Index-of-Module-pregexp]]
 + [[pressure|Index-of-Module-pressure]]
