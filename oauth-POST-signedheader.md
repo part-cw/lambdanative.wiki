@@ -5,6 +5,10 @@ Returns a signed header for an authenticated POST request. The string can be use
 | Parameter |  Description |
 |:--------:|-------------|
 |url|URL to authenticate|
+|ckey|Consumer key string|
+|csecret|Consumer secret string|
+|utoken|User token string|
+|usecret|User secret string|
 
 
 ### Example

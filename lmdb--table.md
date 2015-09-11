@@ -5,6 +5,7 @@ Loads the specified database into a table.
 | Parameter |  Description |
 |:--------:|-------------|
 |dbfile|Name of database|
+|key|Optional encryption key|
 
 
 ### Example

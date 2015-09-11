@@ -5,6 +5,8 @@ Sets a key value pair in the database.
 | Parameter |  Description |
 |:--------:|-------------|
 |db|database handle|
+|key|database key|
+|value|key value|
 
 
 ### Example

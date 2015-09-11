@@ -5,6 +5,7 @@ Returns value in database key-value pair or #f.
 | Parameter |  Description |
 |:--------:|-------------|
 |db|database handle|
+|key|key to lookup|
 
 
 ### Example

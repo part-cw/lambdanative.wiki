@@ -5,6 +5,7 @@ Performs a POST method on the url, returning 0 on success.
 | Parameter |  Description |
 |:--------:|-------------|
 |url|url to POST|
+|header|header string|
 
 
 ### Example

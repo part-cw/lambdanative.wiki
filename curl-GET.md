@@ -5,6 +5,7 @@ Performs a GET method on the url, returning 0 on success.
 | Parameter |  Description |
 |:--------:|-------------|
 |url|url to GET|
+|header|header string|
 
 
 ### Example
