@@ -19,6 +19,7 @@
 + [[cdb|Index-of-Module-cdb]]
 + [[csv|Index-of-Module-csv]]
 + [[curl|Index-of-Module-curl]]
++ [[digest|Index-of-Module-digest]]
 + [[dmtx|Index-of-Module-dmtx]]
 + [[eventloop|Index-of-Module-eventloop]]
 + [[fcgi|Index-of-Module-fcgi]]
