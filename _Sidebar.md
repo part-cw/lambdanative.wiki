@@ -30,6 +30,7 @@
 + [[hpdf|Index-of-Module-hpdf]]
 + [[html|Index-of-Module-html]]
 + [[httpsclient|Index-of-Module-httpsclient]]
++ [[json|Index-of-Module-json]]
 + [[ln_core|Index-of-Module-ln_core]]
 + [[ln_glcore|Index-of-Module-ln_glcore]]
 + [[ln_glgui|Index-of-Module-ln_glgui]]
