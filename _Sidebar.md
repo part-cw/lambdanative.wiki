@@ -56,6 +56,7 @@
 + [[timestamp|Index-of-Module-timestamp]]
 + [[ttf|Index-of-Module-ttf]]
 + [[uiform|Index-of-Module-uiform]]
++ [[url|Index-of-Module-url]]
 + [[uuid|Index-of-Module-uuid]]
 + [[vibrate|Index-of-Module-vibrate]]
 + [[watchdog|Index-of-Module-watchdog]]
