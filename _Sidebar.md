@@ -1,9 +1,11 @@
 ### [[Getting Started|Getting Started]]
 
 ### [[Compilation|Compilation]] 
-+ [[Application debugging|Debugging]]
 + [[System wide installation|System wide installation]]
 + [[Satellite Frameworks|Satellite Frameworks]]
+
+### [[Debugging|Debugging]]
++ [[Using Emacs|Using Emacs]]
 
 ### [[Applications|Applications]] 
 
