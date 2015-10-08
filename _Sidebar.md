@@ -19,6 +19,7 @@
 + [[camera|Index-of-Module-camera]]
 + [[config|Index-of-Module-config]]
 + [[cdb|Index-of-Module-cdb]]
++ [[cgi|Index-of-Module-cgi]]
 + [[csv|Index-of-Module-csv]]
 + [[curl|Index-of-Module-curl]]
 + [[digest|Index-of-Module-digest]]
