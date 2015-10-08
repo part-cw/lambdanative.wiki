@@ -51,6 +51,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-recurrence g x y w h data color . bgcolor)](glgui-recurrence) | Create a recurrence plot |
 | [(glgui-scatterplot g x y w h xval yval color . axis)](glgui-scatterplot) | Creates a scatterplot |
 | [(string-split-width str w fnt)](string-split-width) | Returns a modified version of a string wrapped to fit into a specified width |
+| [(string-split-width-break str w fnt)](string-split-width-break) | Returns a modified version of a string wrapped to fit into a specified width, will break in the middle of a word |
 | [(string-split-width-rtl str w fnt)](string-split-width-rtl) | Returns a modified version of a right-to-left string wrapped to fit into a specified width |
 | [(glgui-screenindicator g x y w h c)](glgui-screenindicator) | Create a screen indicator, mainly to indicate screen that can be navigated to using sliding motions |
 | [(glgui-slider g x y w h vmin vmax icon coloricon colorvalue colorhandle bgcolor font1 font2 icon2 coloricon2 . steps)](glgui-slider) | Create a slider widget |
