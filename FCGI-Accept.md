@@ -1,9 +1,10 @@
 # [(FCGI-Accept)](../blob/master/modules/fcgi/fcgi.scm)
 
-Accept a connection from the web server. 
+Accept a connection from the web server.
+
+
 
 ### Example
-
 ```
 (let loop ()
   (if (>= (FCGI-Accept) 0) (begin
@@ -21,3 +22,4 @@ Accept a connection from the web server.
     ) (thread-sleep! 0.001))
   (loop))
 ```
+
