@@ -58,6 +58,7 @@
 + [[settings|Index-of-Module-settings]]
 + [[simplexnoise|Index-of-Module-simplexnoise]]
 + [[sqlite|Index-of-Module-sqlite]]
++ [[ssax|Index-of-Module-ssax]]
 + [[syntax-case|Index-of-Module-syntax-case]]
 + [[timestamp|Index-of-Module-timestamp]]
 + [[ttf|Index-of-Module-ttf]]
