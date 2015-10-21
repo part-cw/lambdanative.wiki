@@ -51,6 +51,7 @@
 + [[prime|Index-of-Module-prime]]
 + [[pushnotification|Index-of-Module-pushnotification]]
 + [[redcap|Index-of-Module-redcap]]
++ [[rsa|Index-of-Module-rsa]]
 + [[rtaudio|Module:rtaudio]]
 + [[rupi|Index-of-Module-rupi]]
 + [[sanestring|Index-of-Module-sanestring]]
