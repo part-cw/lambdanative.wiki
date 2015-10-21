@@ -48,6 +48,7 @@
 + [[png|Index-of-Module-png]]
 + [[pregexp|Index-of-Module-pregexp]]
 + [[pressure|Index-of-Module-pressure]]
++ [[prime|Index-of-Module-prime]]
 + [[pushnotification|Index-of-Module-pushnotification]]
 + [[redcap|Index-of-Module-redcap]]
 + [[rtaudio|Module:rtaudio]]
