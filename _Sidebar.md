@@ -46,6 +46,7 @@
 + [[mqtt|Index-of-Module-mqtt]]
 + [[mqtt-store|Index-of-Module-mqtt-store]]
 + [[oauth|Index-of-Module-oauth]]
++ [[p256ecdsa|Index-of-Module-p256ecdsa]]
 + [[png|Index-of-Module-png]]
 + [[portaudio|Index-of-Module-portaudio]]
 + [[pregexp|Index-of-Module-pregexp]]
