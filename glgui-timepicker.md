@@ -30,6 +30,8 @@ Besides the parameters set in the above procedure, the widget has the following 
 | hidden | False | If true, the widget is not displayed. |
 | topdown | False | By default, later times are reached by pressing the up arrows. By setting this to true, the values are reversed, with the down arrows going to later times. |
 | value | Current Time | The time to show on the time picker (in seconds). This defaults to the current time. |
+| hourmin | 0 | The minimum hour available within the time picker. |
+| hourmax | 23 | The maximum hour available within the time picker. This can be less than the minimum hour to include a range that wraps around midnight. |
 
 ### Example
 Example 2: Retrieves the current time value of the timepicker created in Example 1. This is a Unix timestamp that assumes the date is Jan 1st, 1970 (so it is the number of seconds since midnight).
