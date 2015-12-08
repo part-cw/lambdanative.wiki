@@ -1,9 +1,9 @@
 ## Log file location
 By default [LambdaNative](http://www.lambdanative.org) sets the `current-exception-handler` to [log:exception-handler](../blob/master/modules/ln_core/log.scm). This results in all errors and additional desired logging information to be written to the applications `log/` folder.
 
-### Note for Android Devices 
+### Note for Android and iOS Devices 
 
-Debug log files will only be created on Android devices if the log directory exists.  You can either create this directory at <AppName>/log on your device or through some other means or you can place the following code at the beginning of your init method:
+Debug log files will only be created on Android and iOS devices if the log directory exists.  You can either create this directory at <AppName>/log on your device or through some other means or you can place the following code at the beginning of your init method:
 
     (let ((logdir (string-append (system-directory) "/log")))
       (if (not (file-exists? logdir)) (create-directory logdir)))
