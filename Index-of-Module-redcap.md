@@ -12,3 +12,4 @@ The REDCap module allows data export-/import to an Research Electronic Data Capt
 | [(redcap-export-fieldnames host token)](redcap-export-fieldnames) | Exports all filenames for a REDCap project |
 | [(redcap-import-file host token record field filename . xargs)](redcap-import-file) | Upload a file to a REDCap project |
 | [(redcap-export-file host token record field . xargs)](redcap-export-file) | Exports a file from a REDCap project |
+| [(redcap-delete-file host token record field . xargs)](redcap-delete-file) | Delete a file from a REDCap project |
