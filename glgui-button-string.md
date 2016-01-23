@@ -50,3 +50,8 @@ Example 2: Aligns the "Me Too!!!" text from Example 1 to the left and makes the 
     (glgui-widget-set! gui b 'solid-color #t)
     (glgui-widget-set! gui b 'button-normal-color DarkGreen)
     (glgui-widget-set! gui b 'button-selected-color Green)
+
+### Example
+Example 3: Changes text of a toggle button to "a" and "b"
+
+    (glgui-widget-set! gui w 'image (map list (list ("a" "b"))))
