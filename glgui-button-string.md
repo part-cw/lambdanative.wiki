@@ -43,7 +43,7 @@ Besides the parameters set in the above procedure, the widget has the following 
 | icon-space | 5 | This is only used if icon is not false. This is the space in pixels between the text and the icon (vertically or horizontally depending on the below parameter). |
 | icon-align | GUI_ALIGNLEFT | The side the icon is on compared to the text. Choose from GUI_ALIGNLEFT, GUI_ALIGNRIGHT, GUI_ALIGNTOP and GUI_ALIGNBOTTOM. |
 
-### Example
+### Examples
 Example 2: Aligns the "Me Too!!!" text from Example 1 to the left and makes the background a solid color. It changes the normal background color of the button to Dark Green which changes to Green when the mouse is down on it.
 
     (glgui-widget-set! gui b 'align GUI_ALIGNLEFT)
@@ -51,7 +51,6 @@ Example 2: Aligns the "Me Too!!!" text from Example 1 to the left and makes the 
     (glgui-widget-set! gui b 'button-normal-color DarkGreen)
     (glgui-widget-set! gui b 'button-selected-color Green)
 
-### Example
 Example 3: Changes text of a toggle button to "a" and "b"
 
     (glgui-widget-set! gui w 'image (map list (list ("a" "b"))))
