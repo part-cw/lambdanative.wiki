@@ -21,6 +21,8 @@ Besides the parameters set in the procedure, the widget has the following attrib
 |:--------:|:-------:|-------------|
 | rounded | False | If true, the background rectangle has rounded corners. |
 | aftercharcb | False | If set to a procedure and focus is true, then the procedure is called after each character is typed or deleted. |
+| onfocuscb | False | If set to a procedure and focus is false, then the procedure is called upon first click on the label. |
+
 | hidden | False | If true, the widget is not displayed. |
 | direction | GUI_LEFTTORIGHT | If set to GUI_RIGHTTOLEFT then text is wrapped with the right end of the string on the top line and the left end on the bottom line. |
 | password | False | If true, each character in the label is rendered as an *.
