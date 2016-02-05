@@ -17,8 +17,8 @@ glgui-dropdownbox create a dropdown box widget for choosing from a list of items
 |Attribute | Default Value | Description |
 |:--------:|:-------:|-------------|
 |maxitems | 5 | Max number of items to make visible at once |
-|bidir | False | If true, expands dropdown list both up and down if necessary |
 |current | -1 | Current list item selected, -1 selects no item |
+|bidir | False | If true, expands dropdown list both up and down if necessary |
 
 
 ### Example
