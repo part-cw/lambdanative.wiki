@@ -14,10 +14,11 @@ glgui-dropdownbox create a dropdown box widget for choosing from a list of items
 | bordercolor | Drop down list border color, also goes between items. If procedures for drawing list items have alpha and the bgcolor has alpha (or is false) than the border color will show through |
 
 ### Additional Attributes
-|Parameter | Description |
-|:--------:|-------------|
-|maxitems |default 5     Max number of items to make visible at once |
-|current | default -1  Current list item selected|
+|Attribute | Default Value | Description |
+|:--------:|:-------:|-------------|
+|maxitems | 5 | Max number of items to make visible at once |
+|bidir | False | If true, expands dropdown list both up and down if necessary |
+|current | -1 | Current list item selected, -1 selects no item |
 
 
 ### Example
