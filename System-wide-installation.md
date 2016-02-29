@@ -1,4 +1,4 @@
-If [LambdaNative](http://www.lambdanative.org) is installed system-wide, the [lambdanative](../blob/master/scripts/lambdanative) script should be used to setup a folder the user's home directory for use with the framework.
+If [LambdaNative](http://www.lambdanative.org) is installed system-wide, the [lambdanative](../blob/master/scripts/lambdanative) script should be used to setup a folder in the user's home directory for use with the framework.
 
 ## Setup of [lambdanative](../blob/master/scripts/lambdanative) during installation
 The LambdaNative package, obtained from [LambdaNative Releases](../releases) should be placed in a system-wide location for third-party programs, such as `/usr/local` or `/opt`. Next, the LambdaNative initialization script, located in `scripts/lambdanative` needs to be placed in system path, e.g. `/bin` or `/usr/bin`. Finally, the `LAMBDANATIVE=` variable in this script needs to be overwritten with actual full LambdaNative path. The system is now ready for use.
