@@ -9,7 +9,7 @@ The configure command follows the format:
 
 `<app>` is the name of the application, and must match a directory name in the `./apps` framework subdirectory.
 
-Please note that if you have underscores in your `.apps/<app>` directory name, your compiled app may throw an exception when launched on the _android_ platform.
+Please note that if you have underscores in your `./apps/<app>` directory name, your compiled app may throw an exception when launched on the _android_ platform.
 
 The target platform specifier is optional, if omitted the build will target the local host. Specifying `release` will cause the iOS build to use the distribution certificate instead of the development certificate. Submissions to the Apple store must be built with the `release` option. The `debug` option instructs both the Gambit and C compilers to include debug and source file location information. This is useful for tracking down problems in the code. `verbose` will make the build less quiet, and show the build commands as they execute. 
 
