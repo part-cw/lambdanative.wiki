@@ -19,6 +19,7 @@ The sanestring module contains procedures for testing that strings meet specific
 | (sanestring-naphone s) | Checks if the string is a valid North American phone number |
 | (sanestring-nonempty s) | Checks if the string is not empty |
 | (sanestring-num s) | Checks if the string contains only the digits "0"-"9" |
+| (sanestring-months s) | Checks if the string is a valid month number "0-12" |
 | [(sanestring-small-hours-decimal s)](sanestring-small-hours-decimal) | Checks if the strings is a float between "0.0"-"19.9" |
 | (sanestring-weight-kg s) | Checks if the string is a valid weight in kg (float between "2.0"-"199.9") |
 
