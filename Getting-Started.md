@@ -73,6 +73,7 @@ permissions on the directories to allow your development account full access.
 1. Install the iOS SDK. The iOS SDK is part of the Xcode distribution. For XCode versions newer than 4.5 you also need to install the matching "Command Line Tools". These downloads can be found under "Downloads for Apple Developers" in the iOS Dev Center.
 2. Follow the standard online procedures to create an iOS Development Certificate, and, optionally, an iOS Distribution Certificate, and register your device(s) for development.
 3. Use XCode to create and sync a Provisioning Profile onto your device(s). The XCode build chain will not work properly if you do this step outside of XCode.
+4. Load the "Keychain Access" app on your Mac, search for iPhone, then copy the full text of the title of iPhone Developer: XXX and iPhone Distribution: YYY into the PROFILE file in the appropriate spots.
 
 #### BlackBerry 10 (mac or linux)
 1. Install the BlackBerry Native SDK. 
