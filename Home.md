@@ -25,7 +25,7 @@ Africa, in >10 separate clinical studies:
 
 If you use the LambdaNative framework for your own work, please reference this paper. A list of other publications that use LambdaNative and Gambit is [[here|Publications]].
 
-A slideshow describing the LambdaNative framework is available [here](https://github.com/part-cw/lambdanative/blob/master/docs/LambdaNative.pdf?raw=true), and other screenshots can be found at https://github.com/part-cw/lambdanative/wiki/Applications.
+A slideshow describing the LambdaNative framework is available [here](https://github.com/part-cw/lambdanative/blob/master/docs/LambdaNative.pdf?raw=true), and other screenshots can be found at http://www.lambdanative.org/#apps.
 
 `uSquish`, the simple example game included in the LambdaNative repository,
 is available as a free download on the Apple and Google stores: [uSquish for iOS](https://itunes.apple.com/us/app/usquish/id647308142) and [uSquish for Android](https://play.google.com/store/apps/details?id=ca.bccw.usquish)
