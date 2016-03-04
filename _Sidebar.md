@@ -31,6 +31,7 @@
 + [[gps|Index-of-Module-gps]]
 + [[graph|Index-of-Module-graph]]
 + [[gyro|Index-of-Module-gyro]]
++ [[hidapi|Index-of-Module-hidapi]]
 + [[hpdf|Index-of-Module-hpdf]]
 + [[html|Index-of-Module-html]]
 + [[httpsclient|Index-of-Module-httpsclient]]
