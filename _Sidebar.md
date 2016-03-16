@@ -72,6 +72,7 @@
 + [[url|Index-of-Module-url]]
 + [[uuid|Index-of-Module-uuid]]
 + [[vibrate|Index-of-Module-vibrate]]
++ [[videoplayer|Index-of-Module-videoplayer]]
 + [[watchdog|Index-of-Module-watchdog]]
 + [[xml|Index-of-Module-xml]]
 + [[zip|Index-of-Module-zip]]
