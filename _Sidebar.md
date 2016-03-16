@@ -43,6 +43,7 @@
 + [[localization|Index-of-Module-localization]]
 + [[localization_gui|Index-of-Module-localization_gui]]
 + [[lmdb|Index-of-Module-lmdb]]
++ [[mdns|Index-of-Module-mdns]]
 + [[multitouch|Index-of-Module-multitouch]]
 + [[mqtt|Index-of-Module-mqtt]]
 + [[mqtt-store|Index-of-Module-mqtt-store]]
