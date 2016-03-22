@@ -1,5 +1,5 @@
 # [(glgui-native-keypad g x y w h . keypad)](../blob/master/modules/native-keypad/native-keypad.scm)
-glgui-native-keypad create a spacer to be filled with the operating systems native keyboard widget. It generates fake keyboard events that must be processed in the event loop. The default keypad is a full qwerty layout. If the `orientation` module is included it supports landscape mode.
+glgui-native-keypad create a spacer to be filled with the operating systems native keyboard widget. It generates fake keyboard events that must be processed in the event loop. The default keypad is a full qwerty layout. If the `orientation` module is included it supports landscape mode. **Note:** Requires the `native-keypad` MODULE to be included in the application.
 
 |Parameter | Description |
 |:--------:|-------------|
