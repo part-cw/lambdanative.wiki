@@ -35,7 +35,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-horizontalvaluepicker g x y w h vmin vmax colorarrows colorhighlight colorvalue colorbg font . steps)](glgui-horizontalvaluepicker) | Creates a horizontally oriented number/text/icon picker widget. |
 | [(glgui-event guis t x0 y0)](glgui-event) | Propagates an input event through all widgets of a given gui or guis |
 | [(glgui-image g x y w h image color . bgcolor)](glgui-image) | Creates an image with given dimensions |
-| [(glgui-keypad g x y w h fnt . keypad)](glgui-keypad) | A simple keypad/keyboard widget - requires **native-keypad** MODULE |
+| [(glgui-keypad g x y w h fnt . keypad)](glgui-keypad) | A simple keypad/keyboard widget ** - requires `native-keypad` MODULE |
 | [(glgui-native-keypad g x y w h . keypad)](glgui-native-keypad) | Support for OS native keyboard widget |
 | [(glgui-label g x y w h label fnt color . bgcolor)](glgui-label) | Create a label widget from a string |
 | [(glgui-inputlabel g x y w h label fnt color . bgcolor)](glgui-inputlabel) | Create a label widget from a string, which takes focus on being clicked, thus makes it changeable |
