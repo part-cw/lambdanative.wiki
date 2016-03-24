@@ -62,6 +62,7 @@
 + [[sanestring|Index-of-Module-sanestring]]
 + [[scheduler|Index-of-Module-scheduler]]
 + [[serial|Index-of-Module-serial]]
++ [[sets|Index-of-Module-sets]]
 + [[settings|Index-of-Module-settings]]
 + [[simplexnoise|Index-of-Module-simplexnoise]]
 + [[sqlite|Index-of-Module-sqlite]]
