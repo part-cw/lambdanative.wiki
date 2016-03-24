@@ -1,4 +1,4 @@
-# [(list->set l operator)](../blob/master/modules/sets/sets.scm)
+# [(list->set l o)](../blob/master/modules/sets/sets.scm)
 
 Returns a set with the elements of the list and the appropriate less operator.
 
