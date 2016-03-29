@@ -13,3 +13,4 @@ These are the files that make up an application:
 | [FONTS](FONTS) | List of pre-rendered bitmap fonts |
 | [STRINGS](STRINGS) | List of pre-rendered strings |
 | [EMBED](EMBED) | List of files to embed into the application |
+| global-macros.scm | Macros to be visible to entire project code |
