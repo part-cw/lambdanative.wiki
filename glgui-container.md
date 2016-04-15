@@ -9,6 +9,15 @@ glgui-container provides a minimal container widget. Other widgets need to be ad
 | w | Width of the element in pixels |
 | h | Height of the element in pixels |
 
+### Attributes
+Besides the parameters set in the above procedure, the widget has the following attributes that can be set using glgui-widget-set! and retrieved using glgui-widget-get:
+
+|Attribute | Default Value | Description |
+|:--------:|:-------:|-------------|
+| draggable_x? | #f | Allow container to be dragged horizontally. |
+| draggable_y? | #f | Allow container to be dragged vertically. |
+| drag_keep | 10 | Minimum (in px) of container that must remain on screen when dragged. |
+
 ### Example
 Example1: Make a login container with a numeric keypad and pin entry string. Finally hide the entire container group.
 
