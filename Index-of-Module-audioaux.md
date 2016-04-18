@@ -1,6 +1,6 @@
 # Module: [audioaux](../blob/master/modules/audioaux)
 
-This modules provides audio volume control and headphone detection (iOS and Android only).
+This modules provides audio volume control and headphone detection (iOS, Android and OS X only).
 
 ### Functions in this module:
 
