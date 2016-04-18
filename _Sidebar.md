@@ -16,6 +16,7 @@
 + [[accelerometer|Index-of-Module-accelerometer]]
 + [[alist|Index-of-Module-alist]]
 + [[audio|Index-of-Module-audio]]
++ [[audioaux|Index-of-Module-audioaux]]
 + [[base64|Index-of-Module-base64]]
 + [[camera|Index-of-Module-camera]]
 + [[config|Index-of-Module-config]]
