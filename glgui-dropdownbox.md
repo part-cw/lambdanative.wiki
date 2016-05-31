@@ -1,5 +1,5 @@
 # [(glgui-dropdownbox g x y w h lst arrowcolor bgcolor bordercolor)](../blob/master/modules/ln_glgui/dropdownbox.scm)
-glgui-dropdownbox create a dropdown box widget for choosing from a list of items. If there is not enough space below the box for the list to show it opens above the selected item.
+glgui-dropdownbox create a dropdown box widget for choosing from a list of items. If there is not enough space below the box for the list to show it opens above the selected item. If there is still not enough space a scrollbar will be used within the list that appears.
 
 |Parameter | Description |
 |:--------:|-------------|
@@ -19,6 +19,9 @@ glgui-dropdownbox create a dropdown box widget for choosing from a list of items
 |maxitems | 5 | Max number of items to make visible at once |
 |current | -1 | Current list item selected, -1 selects no item |
 |bidir | False | If true, expands dropdown list both up and down if necessary |
+| scrollcolor | DimGray | The color of the scrollbar. |
+| scrollw | 5. | The width of the scrollbar. |
+| scrollrounded | #f | If set to true, the scrollbar is drawn as a rounded box. |
 
 
 ### Example
