@@ -55,6 +55,9 @@ Besides the parameters set in the procedure, the widget has the following attrib
 | bordercolor | False | If set to a color, this color is used for a 1 pixel border around the list (adding to the dimensions) and for the 1 pixel gaps between each item. If not set, whatever is behind the list widget will be seen between the items. |
 | bgcol1 | (color-shade White 0.2) | This color and bgcol2 are alternately used to draw a rectangle for each list entry before the drawing procedure for that entry is called to draw on top. |
 | bgcol2 | (color-shade White 0.25) | bgcol1 and this colour are alternately used to draw a rectangle for each list entry before the drawing procedure for that entry is called to draw on top. |
+| scrollcolor | DimGray | The color of the scrollbar. |
+| scrollw | 5. | The width of the scrollbar. |
+| scrollrounded | #f | If set to true, the scrollbar is drawn as a rounded box. |
 
 ### Example
 Example 2: Get the current selected item in list1 (a widget in gui1) and scroll it to the top of the visible list. Note that current would only be set if there is a callback procedure (or 'callback is just set to true).
