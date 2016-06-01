@@ -58,7 +58,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-screenindicator g x y w h c)](glgui-screenindicator) | Create a screen indicator, mainly to indicate screen that can be navigated to using sliding motions |
 | [(glgui-slider g x y w h vmin vmax icon coloricon colorvalue colorhandle bgcolor font1 font2 icon2 coloricon2 . steps)](glgui-slider) | Create a slider widget |
 | [(glgui-sprite g . args)](glgui-sprite) | Create a sprite, with optional parameter arguments |
-| [(glgui-timepicker g x y w h colorarrows colorhighlight colorvalue colorbg font . ampmtime)](glgui-timepicker) | Creates a time entry widget with HH and MM vertical value pickers. |
+| [(glgui-timepicker g x y w h colorarrows colorhighlight colorvalue colorbg font)](glgui-timepicker) | Creates a time entry widget with HH and MM vertical value pickers. |
 | [(glgui-timewheels-set-time g w hours minutes)](glgui-timewheels-set-time) | Sets the time displayed on the wheels using two strings |
 | [(glgui-timewheels g x y w h colorvalue colorshade selfont unselfont)](glgui-timewheels) | Creates a time entry widget with HH and MM wheels |
 | [(glgui-trace g x y w h trace color . lim)](glgui-trace) | Creates a widget that traces/draws waveform data |
