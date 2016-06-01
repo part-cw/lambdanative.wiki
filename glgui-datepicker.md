@@ -35,6 +35,7 @@ Besides the parameters set in the above procedure, the widget has the following 
 | defaultvalue | Today's Date | This is initially set the same as the value. This is not used internally by the widget, but can be used to store a default date. |
 | displayorder | GUI_YEAR_MONTH_DAY | The order of the date elements in the date picker. This can also be set to GUI_DAY_MONTH_YEAR or GUI_MONTH_DAY_YEAR. |
 | hidden | False | If true, the widget is not displayed. |
+| scalearrows | False | If true, the size of the arrow buttons will be proportional to the height of the widget. |
 | topdown | False | By default, later dates are reached by pressing the up arrows. By setting this to true, the values are reversed, with the down arrows going to later dates. |
 | value | Today's Date | The current date to show on the date picker (in seconds). This defaults to today's date unless that is out of the range given, and then it uses the datemin or datemax, which ever is closest to today's date. |
 
