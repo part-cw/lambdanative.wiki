@@ -13,6 +13,7 @@ The ln_store module provides logical storing of data and instances. It provides 
 | [(store-setnew! store id val . c)](store-setnew!) | Set a parameter in the store only if the value differs from any previous value. Used if one wants to timeout on stagnant values |
 | [(store-clearcat! store category)](store-clearcat!) | Clear a category field in a data store. **NOT** all the elements from that category |
 | [(store-listcat store category)](store-listcat) | Return a list of all elements in a category |
+| [(store-getcat store)](store-getcat) | Return a list of all category names |
 | [(store-ref store id . fback)](store-ref) | Returns a value from the data store |
 | [(store-timedref store id . fback)](store-timedref) | Returns a value from the data store if it is newer than the default timeout |
 | [(store-timedrefsec store id tout . fback)](store-timedrefsec) | Returns a value from the data store if it is newer than the specified timeout in seconds |
