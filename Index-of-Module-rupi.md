@@ -9,6 +9,7 @@ The Remote User Programmatic Interface (rupi) allows compressed and encrypted co
 |--------|-------------------|
 | [(rupi-client keyidx key addr port)](rupi-client) | Creates a rupi client instance |
 | [(rupi-cmd rc cmd . args)](rupi-cmd) | Runs a remote UPI command on a rupi server |
+| [(rupi-cmd-shortwait rc cmd . args)](rupi-cmd-shortwait) | Runs a remote UPI command on a rupi server but only briefly waits for response|
 | [(rupi-cmd-nowait rc cmd . args)](rupi-cmd-nowait) | Sends a remote UPI command to a rupi server without waiting for a response |
 | [(rupi-valid? rc)](rupi-valid?) | Test if a rupi-client is valid and can communicate to a rupi server |
 | [(rupi-server store keyidx key addr port upiproc)](rupi-server) | Create a rupi server instance |
