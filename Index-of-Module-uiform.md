@@ -37,6 +37,7 @@ The uiform module provides a form-driven universal widget. Examples for its use 
 | [(image . args)](uiform-image) | Image |
 | [(label . args)](uiform-label) | Label |
 | [(textentry . args)](uiform-textentry) | Text entry box (and keypad) |
+| [(dateentry . args)](uiform-dateentry) | Date entry box (and keypad) |
 | [(timeentry . args)](uiform-timeentry) | Time entry box (and keypad) |
 | [(button . args)](uiform-button) | Button |
 | [(progress . args)](uiform-progress) | Progress bar |
