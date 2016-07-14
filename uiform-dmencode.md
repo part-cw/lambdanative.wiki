@@ -6,7 +6,7 @@ The [uiform](Index-of-Module-uiform) **dmencode** element creates a data matrix 
 | text | #f | String to be encoded |
 
 ### Example
-Example 1: A complete page with data matrix encoding and decoding, from [LNhealth](https://github.com/part-cw/LNhealth)'s [apps/WidgetDemo](../../../LNhealth/blob/master/apps/WidgetDemo/sandbox/main.sx)
+Example 1: A complete page with data matrix encoding and decoding, from [LNhealth](https://github.com/part-cw/LNhealth)'s [apps/WidgetDemo](../../LNhealth/blob/master/apps/WidgetDemo/sandbox/main.sx)
 
     (ex_barcodes
       "Barcodes"

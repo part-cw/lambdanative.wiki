@@ -17,7 +17,7 @@ The [uiform](Index-of-Module-uiform) **textentry** element creates a textentry f
 | units | #f | When set to a string, draws the string after the text box if the current text is a non-empty string. |
 
 ### Example
-Example 1: A complete page definition with different textentry options, from [LNhealth](https://github.com/part-cw/LNhealth)'s [apps/WidgetDemo](../../../LNhealth/blob/master/apps/WidgetDemo/sandbox/main.sx)
+Example 1: A complete page definition with different textentry options, from [LNhealth](https://github.com/part-cw/LNhealth)'s [apps/WidgetDemo](../../LNhealth/blob/master/apps/WidgetDemo/sandbox/main.sx)
 
     (ex_textentry
       "Text Entry"
