@@ -7,7 +7,7 @@ The [uiform](Index-of-Module-uiform) **camera** element captures and displays a 
 | default | "Take photo" | Text in blank image space before photo is taken |
 
 ### Example
-Example 1: A complete page definition of a camera page from [LNhealth](https://github.com/part-cw/LNhealth)'s [apps/WidgetDemo](../../../LNhealth/blob/master/apps/WidgetDemo/sandbox/main.sx)
+Example 1: A complete page definition of a camera page from [LNhealth](https://github.com/part-cw/LNhealth)'s [apps/WidgetDemo](../../LNhealth/blob/master/apps/WidgetDemo/sandbox/main.sx)
 
     (ex_camera
       "Camera"
