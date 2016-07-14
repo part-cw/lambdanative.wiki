@@ -14,7 +14,7 @@ Example 1: Create a right-aligned label with text "label"
 
     (label text "label" align right)
 
-Example 2: A complete page definition with labels, shortened from [apps/WidgetDemo](../blob/master/apps/WidgetDemo/main.sx)
+Example 2: A complete page definition with labels, shortened from [LNhealth](https://github.com/part-cw/LNhealth)'s [apps/WidgetDemo](../../../LNhealth/blob/master/apps/WidgetDemo/sandbox/main.sx)
 
     (ex_labels
       "Labels"

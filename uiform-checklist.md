@@ -9,7 +9,7 @@ The [uiform](Index-of-Module-uiform) **checklist** element shows a list of strin
 | radio | #f | Allow only one item to be selected (radiobox) |
 
 ### Example
-Example 1: A complete page definition with checklist, from [apps/WidgetDemo](../blob/master/apps/WidgetDemo/main.sx)
+Example 1: A complete page definition with checklist, from [LNhealth](https://github.com/part-cw/LNhealth)'s [apps/WidgetDemo](../../../LNhealth/blob/master/apps/WidgetDemo/sandbox/main.sx)
 
     (ex_checklists
       "Checklists"

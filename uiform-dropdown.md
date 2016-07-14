@@ -10,7 +10,7 @@ The [uiform](Index-of-Module-uiform) **dropdown** element shows drowdown menu se
 | entries | #f | List of string entries | 
 
 ### Example
-Example 1: A complete page definition with a dropdown menu, shortened from [apps/WidgetDemo](../blob/master/apps/WidgetDemo/main.sx)
+Example 1: A complete page definition with a dropdown menu, shortened from [LNhealth](https://github.com/part-cw/LNhealth)'s [apps/WidgetDemo](../../../LNhealth/blob/master/apps/WidgetDemo/sandbox/main.sx)
 
     (ex_dropdowns
       "Dropdown Lists"

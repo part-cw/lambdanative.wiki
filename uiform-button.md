@@ -11,7 +11,7 @@ The [uiform](Index-of-Module-uiform) **button** element creates a button.
 
 
 ### Example
-Example 1: A complete page definition with a few buttons, shortened from [apps/WidgetDemo](../blob/master/apps/WidgetDemo/main.sx)
+Example 1: A complete page definition with a few buttons, shortened from [LNhealth](https://github.com/part-cw/LNhealth)'s [apps/WidgetDemo](../../../LNhealth/blob/master/apps/WidgetDemo/sandbox/main.sx)
 
     (ex_buttons
       "Buttons"
