@@ -19,6 +19,8 @@ glgui-dropdownbox create a dropdown box widget for choosing from a list of items
 |maxitems | 5 | Max number of items to make visible at once |
 |current | -1 | Current list item selected, -1 selects no item |
 |bidir | False | If true, expands dropdown list both up and down if necessary |
+|miny | 0 | The minimum y value the dropdown list is allowed to extend down to, this and maxy are useful if you want the dropdown box to stay within a certain part of the app. |
+|maxy | [(glgui-height-get)](../blob/master/modules/ln_glgui/glgui.scm) | The maximum y value the dropdown list is allowed to extend up to. |
 | scrollcolor | DimGray | The color of the scrollbar. |
 | scrollw | 5. | The width of the scrollbar. |
 | scrollrounded | #f | If set to true, the scrollbar is drawn as a rounded box. |
