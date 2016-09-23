@@ -40,6 +40,8 @@ Besides the parameters set in the above procedure, the widget has the following 
 | rightleft | False | If true, the right arrow decreases the current value by the step size (or one index in the list) and the left arrow increases it instead of the other way around. |
 | vallist | List of values or False | This is set indirectly in the creation of the widget, to either the list of values given in _steps_ or False if no list used. |
 | value | vmin or 0 | The current selected number value, or if vallist used the index of the currently selected string or icon. |
+| arrowhperc | 0.33 | The height of the arrow icon as a percentage of the widget height. Note that this does not change the height of the clickable area, just the drawn arrow. |
+| arrowwspace | 15 | The space between left and right edges of the widget (buttons) and the arrow that's drawn. If this is decreased, the icon is larger. |
 
 ### Example
 Example 3: Retrieves the current value from a horizontalvaluepicker hvp and hides the widget if the value is over 9000.
