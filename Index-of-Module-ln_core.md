@@ -278,3 +278,5 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(s48->u8vector v)](s48--u8vector) | Convert a 48bit signed integer to a u8vector |
 | [(s64->u8vector v)](s64--u8vector) | Convert a 64bit signed integer to a u8vector |
 | [(s96->u8vector v)](s96--u8vector) | Convert a 96bit signed integer to a u8vector |
+| [(unit-test n . x)](unit-test n . x) | Add / run a unit-test |
+| [(unit-test-all)](unit-test-all) | Run all registered unit tests |
