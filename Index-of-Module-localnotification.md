@@ -8,4 +8,4 @@ The LocalNotification module allows setup and receipt of local notifications on 
 | [(localnotification-cancel id)](localnotification-cancel) | Cancel one local notification |
 | [(localnotification-cancel-batch ids)](localnotification-cancel-batch)| Cancel a list of local notifications |
 | [(localnotification-cancelall)](localnotification-cancelall) | Cancel all scheduled local notifications | 
-| [(localnotification-getalert)](localnotification-getalert) | Retrieve the last local notification that fired |
+| [(localnotification-getalert)](localnotification-getalert) | Retrieve the text of the last local notification that fired |
