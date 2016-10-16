@@ -10,4 +10,5 @@ localnotification-schedule schedule one new local notification, which optionally
 ### Example
 Example 1: Schedule a Tea timer to alert in 5min
 
-    (set! teanotification-id (localnotification-schedule "Your tea is ready." (fl+ ##now 300.)))
+    (set! teanotification-id (localnotification-schedule "Your tea is ready."
+      (fl+ ##now 300.)))
