@@ -4,7 +4,7 @@ localnotification-schedule-batch schedules a list of multiple new local notifica
 |Parameter | Description |
 |:--------:|-------------|
 | nfs0 | List of notifications to schedule |
-These are lists of `(string time . repeatmin)`
+This is a list of `(string time . repeatmin)` lists. The function returns a list of ids, which can be used for cancellations.
 
 ### Example
 Example 1: Schedule three notifications, 5 min apart
