@@ -3,7 +3,7 @@ httpsclient-set-chain enables server verification again certificate chain. This 
 
 |Parameter | Description |
 |:--------:|-------------|
-| certchain | Locations at which CA certificates for verification purposes are located |
+| certchain | File which contains CA certificates for verification purposes |
 
 ### Example
 Example 1: Get front page of www.google.com, but do so securely using Linux SSL cache.
