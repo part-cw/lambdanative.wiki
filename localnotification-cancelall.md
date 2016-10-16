@@ -8,4 +8,5 @@ Example 1: Cancel all notifications, e.g. at application start.
 
 Example 2: Make a cancel all button:
 
-    (glgui-button-string gui x y w h "Cancel" ascii_24.fnt (lambda (g wgt . x) (localnotification-cancelall)))
+    (glgui-button-string gui x y w h "Cancel" ascii_24.fnt 
+      (lambda (g wgt . x) (localnotification-cancelall)))
