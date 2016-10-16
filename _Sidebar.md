@@ -43,6 +43,7 @@
 + [[ln_store|Index-of-Module-ln_store]]
 + [[localization|Index-of-Module-localization]]
 + [[localization_gui|Index-of-Module-localization_gui]]
++ [[localnotification|Index-of-Module-localnotification]]
 + [[lmdb|Index-of-Module-lmdb]]
 + [[mdns|Index-of-Module-mdns]]
 + [[multitouch|Index-of-Module-multitouch]]
