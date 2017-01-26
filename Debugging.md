@@ -48,13 +48,13 @@ DEBUG: android build is in /Users/you/.lambdanative/tmp.MmHdYt
 ...
 ```
 
-You can now get debug information as follows:
+You can now get crash debug information as follows:
 
 ```
 adb logcat | $NDK/ndk-stack -sym /Users/you/.lambdanative/tmp.MmHdYt/obj/local/armeabi
 ```
 
-
+where `$NDK` is the location of the Android NDK.
 
 
 
