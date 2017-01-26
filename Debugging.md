@@ -35,3 +35,26 @@ However, when run with `make install` it will cause a segmentation fault. When f
     [ERROR] 2015-02-01 00:24:08: primordial: (sin #!unbound): (Argument 1) NUMBER expected
     [ERROR] 2015-02-01 00:24:08: trace: /home/mg/documents/Programming/lambdanative/apps/DemoConsole/main.scm line=40 col=1
     [ERROR] 2015-02-01 00:24:08: HALT
+
+### Low-level debugging with C debugger
+
+Sometimes the higher level debugging facilities are inadequate, either because of errors in linked C code, or disabled safety checks due to optimization. In that case it is possible to use the system C debugger (`gdb` or `lldb`) to find the location of a crash. To do so the entire LambdaNative cache must be built with debug enabled. To ensure this is the case, perform a `make scrub` followed by `./configure yourApp debug` and `make`. Once complete, all C code in the application binary will have debug information, and running the app through the system C debugger will reveal the location of low-level crashes.
+
+On Android, it is possible to to analyze stack dumps in the log through a debug symbol database, the location of which will be reported as part of the build output (only when debug is enabled), e.g.
+
+```
+...
+DEBUG: android build is in /Users/you/.lambdanative/tmp.MmHdYt
+...
+```
+
+You can now get debug information as follows:
+
+```
+adb logcat | $NDK/ndk-stack -sym /Users/you/.lambdanative/tmp.MmHdYt/obj/local/armeabi
+```
+
+
+
+
+
