@@ -85,7 +85,7 @@ permissions on the directories to allow your development account full access.
 Install a linux cross-compiler under `/usr/local` to create linux binaries.
 
 #### Windows cross-compiler (mac or linux)
-Install a windows cross-compiler under `/usr/local` to create windows binaries.
+Install a windows cross-compiler under `/usr/local` to create windows binaries. For macOS [CrossGCC](http://crossgcc.rts-software.org/doku.php?id=compiling_for_win32) works quite well.
 
 #### OpenWrt cross-compilers (linux)
 Install the OpenWrt SDK for your target embedded platform and the system tools
@@ -101,4 +101,3 @@ Cygwin caution: Please note that the `PATH` environment can cause weird behaviou
 of the Cygwin system. This is especially true if a MinGW installation is present on
 the system. The best option to ensure that the environment is sane, is
 to limit `PATH` to cygwin directories only by editing `/etc/profile`.
-
