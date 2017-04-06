@@ -5,7 +5,7 @@ redcap-export-records export records from REDCap
 |:--------:|-------------|
 | host | Server hostname |
 | token | Authentication token (project and user specific!) |
-| _xargs_ | Optional: Additional parameters, such as records using 'records (list "2" "3") or  fields using 'fields ("first_name" "last_name") can be used here |
+| _xargs_ | Optional: Additional parameters, such as records using 'records (list "2" "3"), fields using 'fields ("first_name" "last_name"), or a filter using 'filter "[age] < 5" can be used here |
 
 ### Example
 Example 1: Exporting records  with subject_ids "1" and "4" from a project.
@@ -26,4 +26,4 @@ Example 2:
 
     >(redcap-export-records redcap:hostname redcap:token 'format "csv" 'fields 
        (list "study_id" "spo2_site" "spo2_median" "hr_median" "sqi_avg" "spo2_date"))
-    "participant_id,study_id\n\"1\",\"1\"\n\"2\",\"\"\n\"4\",\"\"\n\"4\",\"\"\n"
+    "study_id,spo2_site,spo2_median,hr_median,sqi_avg,spo2_date\n1,1,97,85,99,2017-04-04\n2,3,99,75,87,2017-04-05\n"
