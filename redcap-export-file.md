@@ -9,7 +9,7 @@ redcap-export-file exports a file from a REDCap project.
 | token | Authentication token (project and user specific!) |
 | record | Primary id of record |
 | field | Field variable name for which the file to be downloaded |
-| _xargs_ | Optional: Additional parameters, such as 'event or 'form can be specified here |
+| _xargs_ | Optional: Additional parameters, such as 'event, 'repeat, or 'form can be specified here |
 
 ### Example
 Example 1: Export a file from a project.
