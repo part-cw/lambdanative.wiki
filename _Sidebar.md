@@ -26,6 +26,7 @@
 + [[curl|Index-of-Module-curl]]
 + [[digest|Index-of-Module-digest]]
 + [[dmtx|Index-of-Module-dmtx]]
++ [[download|Index-of-Module-download]]
 + [[eventloop|Index-of-Module-eventloop]]
 + [[fcgi|Index-of-Module-fcgi]]
 + [[fft|Index-of-Module-fft]]
