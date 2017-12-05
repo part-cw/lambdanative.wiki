@@ -1,6 +1,6 @@
 # [(graph-marker g x y t s)](../blob/master/modules/graph/graph.scm)
 
-Places a marker at the designated position. There are 5 different markers, selectable by the type
+Places a marker at the designated position. There are 7 different markers, selectable by the type
 parameter. The size of the marker (in points) is also selectable. These are the marker types:
 + GRAPH_OPENCIRCLE
 + GRAPH_SOLIDCIRCLE
@@ -8,6 +8,7 @@ parameter. The size of the marker (in points) is also selectable. These are the 
 + GRAPH_SOLIDBOX
 + GRAPH_OPENTRIANGLE
 + GRAPH_SOLIDTRIANGLE
++ GRAPH_SOLIDUDTRIANGLE
 
 |Parameter | Description |
 |--------|-------------|
