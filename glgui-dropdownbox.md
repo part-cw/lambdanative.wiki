@@ -16,6 +16,7 @@ glgui-dropdownbox create a dropdown box widget for choosing from a list of items
 ### Additional Attributes
 |Attribute | Default Value | Description |
 |:--------:|:-------:|-------------|
+|cboncancel| #f | If true, when a dropdown box is tapped again to cancel, the callback is called. |
 |maxitems | 5 | Max number of items to make visible at once |
 |current | -1 | Current list item selected, -1 selects no item |
 |bidir | False | If true, expands dropdown list both up and down if necessary |
