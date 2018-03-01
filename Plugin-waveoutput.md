@@ -3,7 +3,7 @@ The wave output plug-in saves saves waveform data to file. Values are stored as 
 
 _Note:_ This plugin, like all other plugins, will not run if (scheduler-init) and (scheduler-startcase) have not been called.
 
-**Requires waveoutput** to be listed in the application's **PLUGINS** file, and **scheduler ln_store** to be listed in the application's **MODULES** file.
+**Requires waveoutput** to be listed in the application's **PLUGINS** file, and **scheduler ln_store csv** to be listed in the application's **MODULES** file.
 
 ### Examples 
 Example 1: Initialize a waveoutput plugin to save the store values of waveform variables "CO2" into the Waveforms file.
