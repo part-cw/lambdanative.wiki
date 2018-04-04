@@ -17,4 +17,4 @@ Example 1: Make a dragable black square, which when dragged displays the amount 
 
     (set! gui:waves (make-glgui))
     (define (wave-canvas-callback g w t x y) (display (glgui-widget-get g w 'offsetx)))
-    (glgui-box-dragable gui:waves 5 (- (glgui-height-get) 295) (- (glgui-width-get) 10) (+ 295 20) Black wave-canvas-callback))
+    (glgui-box-dragable gui:waves 5 (- (glgui-height-get) 295) (- (glgui-width-get) 10) (+ 295 20) Black wave-canvas-callback)
