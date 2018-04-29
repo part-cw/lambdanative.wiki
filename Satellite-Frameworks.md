@@ -34,6 +34,6 @@ Instead of specifying `SYS_PATH` at every configure, a permanent overlay can be 
 ```
 $ tail SETUP -n 3
 ## Set overlay repository
-OVERLAY_PATH=/home/jdoe/satellite_fw
+OVERLAY_PATH=/home/jdoe/satellite_fw:/home/jdoe/satellite2_fw
 # eof
 ```
