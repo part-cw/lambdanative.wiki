@@ -5,7 +5,7 @@ redcap-export-metadata exports the Metadata (i.e. Data Dictionary) for a REDCap 
 |:--------:|-------------|
 | host | Server hostname |
 | token | Authentication token (project and user specific!) |
-| _xargs_ | Optional: Allows setting desired output format (such as csv) to be set, otherwise a list of lists is returned |
+| _xargs_ | Optional: Allows setting desired output format (such as csv) to be set (default is a list of lists) using 'format "csv", getting by form using 'forms "your_form", and getting by field using 'fields "your_field" |
 
 ### Example
 Example 1: Exporting metadata of a project.
