@@ -16,8 +16,8 @@ Optional parameters must come in pairs of `'symbol "string"`.
 | 'form "[form]" | Deletes from the record with the given form. |
 | 'event "[event]" | Deletes from the record with the given event in longitudinal projects. | 
 
-### Example
-Example 1: Delete a file from a field called "file2" in record "1".
+### Examples
+**Example 1**: Delete a file under the field `file2` in study 1.
 
     > ;;Testing Delete File function
     > (define redcap:token "54CC....CC10")
