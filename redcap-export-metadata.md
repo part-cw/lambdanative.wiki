@@ -15,10 +15,9 @@ Optional parameters must come in pairs of `'symbol "string"`.
 | 'forms "[form]" | Retrieves metadata for the given form. |
 | 'fields "[field]" | Retrieves metadata for the given field. |
 
-### Example
-Example 1: Exporting metadata of a project.
+## Examples
+**Example 1**: Exporting metadata of a project.
 
-    > ;;Testing Export Metadata function
     > (define redcap:token "54CC....CC10")
     > (define redcap:hostname "redcap.INSTITUTIONNAME.ca")
     > (redcap-export-metadata redcap:hostname redcap:token)
@@ -38,3 +37,27 @@ Example 1: Exporting metadata of a project.
       ("custom_alignment" . "")
       ("question_number" . ""))
       [...]
+
+**Example 2**: Exporting metadata only for the `email` field.
+
+    > (define redcap:token "54CC....CC10")
+    > (define redcap:hostname "redcap.INSTITUTIONNAME.ca")
+    > (redcap-export-metadata redcap:hostname redcap:token 'fields "email")
+    ((("field_name" . "email")
+      ("form_name" . "form_3")
+      ("section_header" . "")
+      ("field_type" . "text")
+      ("field_label" . "Email")
+      ("select_choices_or_calculations" . "")
+      ("field_note" . "")
+      ("text_validation_type_or_show_slider_number" . "email")
+      ("text_validation_min" . "")
+      ("text_validation_max" . "")
+      ("identifier" . "")
+      ("branching_logic" . "")
+      ("required_field" . "")
+      ("custom_alignment" . "")
+      ("question_number" . "")
+      ("matrix_group_name" . "")
+      ("matrix_ranking" . "")
+      ("field_annotation" . "")))
