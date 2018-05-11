@@ -19,7 +19,6 @@ Optional parameters must come in pairs of `'symbol "string"`.
 ### Examples
 **Example 1**: Delete a file under the field `file2` in study 1.
 
-    > ;;Testing Delete File function
     > (define redcap:token "54CC....CC10")
     > (define redcap:hostname "redcap.INSTITUTIONNAME.ca")
     > (redcap-delete-file redcap:hostname redcap:token "1" "file2")
