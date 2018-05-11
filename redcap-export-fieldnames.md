@@ -6,7 +6,7 @@
 | host | Server hostname |
 | token | Authentication token (project and user specific!) |
 
-### Example
+### Examples
 **Example 1**: Exporting all fieldnames of a project.
 
     > (define redcap:token "54CC....CC10")
