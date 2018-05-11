@@ -1,5 +1,5 @@
 # [(redcap-export-fieldnames host token)](../blob/master/modules/redcap/redcap.scm)
-redcap-export-fieldnames exports fieldnames for a given project from REDCap. This is easier than parsing the metadata export.
+`redcap-export-fieldnames` exports fieldnames for a given project from REDCap. This is easier than parsing the metadata export.
 
 |Parameter | Description |
 |:--------:|-------------|
