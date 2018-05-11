@@ -7,9 +7,8 @@
 | token | Authentication token (project and user specific!) |
 
 ### Example
-Example 1: Exporting all primary ids of a project.
+**Example 1**: Exporting all fieldnames of a project.
 
-    > ;;Testing Export Ids function
     > (define redcap:token "54CC....CC10")
     > (define redcap:hostname "redcap.INSTITUTIONNAME.ca")
     > (redcap-export-fieldnames redcap:hostname redcap:token)             
