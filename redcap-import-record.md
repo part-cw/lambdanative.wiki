@@ -1,13 +1,23 @@
 # [(redcap-import-record host token record data . xargs)](../blob/master/modules/redcap/redcap.scm)
-redcap-import-record imports a record into REDCap
+`redcap-import-record` imports a record into REDCap.
 
-|Parameter | Description |
-|:--------:|-------------|
+| Parameter | Description |
+|:---------:|-------------|
 | host | Server hostname |
 | token | Authentication token (project and user specific!) |
 | record | Record primary id, e.g. study_id or participant_id |
 | data | list of lists with data to be imported |
-| _xargs_ | Optional: Allows events to be set in horizontal studies |
+| _xargs_ | Optional parameters; see below |
+
+Optional parameters must come in pairs of `'symbol "string"`.
+
+| Optional Parameter | Description |
+|:------------------:|-------------|
+| 'event "[event]" | Sets the event for the record in longitudinal projects. |
+| 'instrument "[instr]" | Sets the instrument for the record in projects with repeatable instruments. The instance parameters must also be present. |
+| 'instance "[instn]" | Sets the instrument instance for the record in projects with repeatable instruments. The instrument parameters must also be present. |
+| 'type "[type]" | Declares the format of the `data` parameter. `"[type]"` may be `"eav"` (one data point per row) or `"flat"` (one record per row). Default is `"eav"`. |
+| 'over "[over]" | Declares the overwrite behaviour for blank or empty values. `"[over]"` may be `"normal"` (no overwriting) or `"overwrite"`. Default is `"overwrite"`. |
 
 ### Example
 Example 1: Import Records to a project.
