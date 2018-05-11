@@ -17,7 +17,7 @@ Optional parameters must come in pairs of `'symbol "string"`.
 | 'instrument "[instr]" | Sets the instrument for the record in projects with repeatable instruments. The instance parameters must also be present. |
 | 'instance "[instn]" | Sets the instrument instance for the record in projects with repeatable instruments. The instrument parameters must also be present. |
 | 'type "[type]" | Declares the format of the `data` parameter. `"[type]"` may be `"eav"` (one data point per row) or `"flat"` (one record per row). Default is `"eav"`. |
-| 'over "[over]" | Declares the overwrite behaviour for blank or empty values. `"[over]"` may be `"normal"` (no overwriting) or `"overwrite"`. Default is `"overwrite"`. |
+| 'overwrite "[over]" | Declares the overwrite behaviour for blank or empty values. `"[over]"` may be `"normal"` (no overwriting) or `"overwrite"`. Default is `"overwrite"`. |
 
 ### Example
 Example 1: Import Records to a project.
