@@ -11,7 +11,7 @@ Optional parameters must come in pairs of `'symbol "string"`.
 
 | Optional Parameter | Description |
 |:-------------------:|-------------|
-| 'format "[fmt]" | Sets desired output format. `"[fmt]"` may be one of `"csv"`, `"xml"`, or `"json"`. Default is `"json"`, which will return a list of lists. |
+| 'format "[fmt]" | Sets desired output format. `"[fmt]"` may be one of `"csv"`, `"xml"`, or `"json"` (which will return a list of lists). Default is `"json"`. |
 | 'forms "[form]" | Retrieves metadata for the given form. |
 | 'fields "[field]" | Retrieves metadata for the given field. |
 
