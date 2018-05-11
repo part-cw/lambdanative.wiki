@@ -13,12 +13,19 @@ Optional parameters must come in pairs of `'symbol "string"`.
 |:------------------:|-------------|
 | 'format "[fmt]" | Sets desired output format. `"[fmt]"` may be one of `"csv"`, `"xml"`, or `"json"` (which will return a list of lists). Default is `"json"`. |
 
-### Example
-Example 1: 
+## Examples
+**Example 1**: 
 
     > (define redcap:token "54CC....CC10")
     > (define redcap:hostname "redcap.INSTITUTIONNAME.ca")
-    > (redcap-export-records redcap:hostname redcap:token)
+    > (redcap-export-instrument redcap:hostname redcap:token)
     ((("instrument_name" . "form_1") ("instrument_label" . "Form 1"))
      (("instrument_name" . "form_2") ("instrument_label" . "Form 2"))
      (("instrument_name" . "form_3") ("instrument_label" . "Form 3")))
+
+**Example 2**: Output format set to csv
+
+    > (define redcap:token "54CC....CC10")
+    > (define redcap:hostname "redcap.INSTITUTIONNAME.ca")
+    > (redcap-export-instrument redcap:hostname redcap:token 'format "csv")
+    "instrument_name,instrument_label\nform_1,\"Form 1\"\nform_2,\"Form 2\"\nform_3,\"Form 3\"\n"
