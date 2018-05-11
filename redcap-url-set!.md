@@ -6,7 +6,7 @@
 | url | URL for the REDCap API |
 
 ### Examples
-**Example 1**: Exporting all primary ids of a project.
+**Example 1**: Exporting all primary ids of a project using a testing server installation, which uses a non-standard URL.
 
     > (define redcap:token "54CC....CC10")
     > (define redcap:hostname "redcap.INSTITUTIONTESTSERVER.ca")
