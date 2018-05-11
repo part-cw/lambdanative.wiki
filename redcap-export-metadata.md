@@ -11,7 +11,7 @@ Optional parameters must come in pairs of `'symbol "string"`.
 
 | Optional Parameter | Description |
 |:-------------------:|-------------|
-| 'format "[format]" | Sets desired output format to `"[format]"`, which can be one of `"csv"`, `"xml"`, or `"json"`. Default is `"json"`, which will return a list of lists. |
+| 'format "[format]" | Sets desired output format. May be one of `"csv"`, `"xml"`, or `"json"`. Default is `"json"`, which will return a list of lists. |
 | 'forms "[form]" | Retrieves metadata for the given form. |
 | 'fields "[field]" | Retrieves metadata for the given field. |
 
