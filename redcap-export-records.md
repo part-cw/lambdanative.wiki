@@ -35,6 +35,6 @@ Example 1: Exporting records  with subject_ids "1" and "4" from a project.
 
 Example 2:
 
-    >(redcap-export-records redcap:hostname redcap:token 'format "csv" 'fields 
+    > (redcap-export-records redcap:hostname redcap:token 'format "csv" 'fields 
        (list "study_id" "spo2_site" "spo2_median" "hr_median" "sqi_avg" "spo2_date"))
     "study_id,spo2_site,spo2_median,hr_median,sqi_avg,spo2_date\n1,1,97,85,99,2017-04-04\n2,3,99,75,87,2017-04-05\n"
