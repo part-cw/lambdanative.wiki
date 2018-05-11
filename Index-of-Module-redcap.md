@@ -9,6 +9,7 @@ The REDCap module allows data export-/import to an Research Electronic Data Capt
 | [(redcap-import-record host token record data . xargs)](redcap-import-record) | Import Record into REDCap using lists of data |
 | [(redcap-import-record-csv host token str . xargs)](redcap-import-record-csv) | Import Record into REDCap using csv strings |
 | [(redcap-export-records host token . xargs)](redcap-export-records) | Export Records from REDCap |
+| [(redcap-get-next-instance host token record form)](redcap-get-next-instance) | Get the next instance index guaranteed to be available |
 | [(redcap-export-ids host token . xargs)](redcap-export-ids) | Export all primary ids for a REDCap project |
 | [(redcap-export-fieldnames host token)](redcap-export-fieldnames) | Exports all filenames for a REDCap project |
 | [(redcap-import-file host token record field filename . xargs)](redcap-import-file) | Upload a file to a REDCap project |
