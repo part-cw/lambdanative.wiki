@@ -11,9 +11,9 @@ Optional parameters must come in pairs of `'symbol "string"`.
 
 | Optional Parameter | Description |
 |:-------------------:|-------------|
-| 'format&nbsp;"<your_format>" | Sets desired output format to `"<your_format>"`, which can be one of `"csv"`, `"xml"`, or `"json"`. Default is `"json"`, which will return a list of lists. |
-| 'forms "<your_form>" | Retrieves metadata for the given form. |
-| 'fields "<your_field>" | Retrieves metadata for the given field. |
+| 'format "<format>" | Sets desired output format to `"<your_format>"`, which can be one of `"csv"`, `"xml"`, or `"json"`. Default is `"json"`, which will return a list of lists. |
+| 'forms "<form>" | Retrieves metadata for the given form. |
+| 'fields "<field>" | Retrieves metadata for the given field. |
 
 ### Example
 Example 1: Exporting metadata of a project.
