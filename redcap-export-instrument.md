@@ -14,7 +14,7 @@ Optional parameters must come in pairs of `'symbol "string"`.
 | 'format "[fmt]" | Sets desired output format. `"[fmt]"` may be one of `"csv"`, `"xml"`, or `"json"` (which will return a list of lists). Default is `"json"`. |
 
 ## Examples
-**Example 1**: 
+**Example 1**: Exporting instruments.
 
     > (define redcap:token "54CC....CC10")
     > (define redcap:hostname "redcap.INSTITUTIONNAME.ca")
@@ -23,7 +23,7 @@ Optional parameters must come in pairs of `'symbol "string"`.
      (("instrument_name" . "form_2") ("instrument_label" . "Form 2"))
      (("instrument_name" . "form_3") ("instrument_label" . "Form 3")))
 
-**Example 2**: Output format set to csv
+**Example 2**: Exporting instruments in CSV format.
 
     > (define redcap:token "54CC....CC10")
     > (define redcap:hostname "redcap.INSTITUTIONNAME.ca")
