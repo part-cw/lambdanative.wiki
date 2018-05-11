@@ -5,8 +5,8 @@
 |:---------:|-------------|
 | host | Server hostname |
 | token | Authentication token (project and user specific!) |
-| record | List of record names |
-| form | List of form names |
+| record | Record name (string) or list of record names (list of strings) |
+| form | Record name (string) or list of form names (list of strings) |
 
 ### Example
 Example 1: `redcap-get-next-instance` called on a project with at least two studies and three forms, where there are at least three instances in study 2, form 3
