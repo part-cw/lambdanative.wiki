@@ -12,7 +12,7 @@ Optional parameters must come in pairs of `'symbol "string"` or `'symbol '("list
 | Optional Parameter | Description |
 |:------------------:|-------------|
 | 'type "[type]" | Declares the format of the `data` parameter. `"[type]"` may be `"eav"` (one data point per row) or `"flat"` (one record per row). Default is `"eav"`. |
-| 'records '("[rec1]"&nbsp;...) | Gets records of the given studies. |
+| 'records '("[rec1]"&nbsp;...) | Gets records with the given names. |
 | 'events '("[evt1]"&nbsp;...) | Gets records of the given events for longitudinal projects. |
 | 'forms '("[form1]"&nbsp;...) | Gets records of the given forms. |
 | 'fields '("[field1]"&nbsp;...) | Gets the given fields for the record. If the study number field is included, it will also pull the event field (for longitudinal projects) and the instrument and instance fields (for projects with repeatable instruments or events). |
