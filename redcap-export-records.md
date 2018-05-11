@@ -18,8 +18,8 @@ Optional parameters must come in pairs of `'symbol "string"` or `'symbol '("list
 | 'fields '("[field1]"&nbsp;...) | Gets the given fields for the record. If the study number field is included, it will also pull the event field (for longitudinal projects) and the instrument and instance fields (for projects with repeatable instruments or events). |
 | 'filter "[filter]" | Filters the records by the given query. For instance, `"[age] > 50"` will filter for entries with age greater than 50, and `"[name] = red"` will filter for entries with the name "red". |
 
-### Example
-Example 1: Exporting records  with subject_ids "1" and "4" from a project.
+### Examples
+**Example 1**: Exporting records with `subject_ids` "1" and "4" from a project.
 
     > (define redcap:token "54CC....CC10")
     > (define redcap:hostname "redcap.INSTITUTIONNAME.ca")
@@ -33,7 +33,7 @@ Example 1: Exporting records  with subject_ids "1" and "4" from a project.
       ("test1" . "helloWorld")
       [...]
 
-Example 2:
+**Example 2**: Exporting only the `study_id`, `spo2_site`, `spo2_median`, `hr_median`, `sqi_avg`, and `spo2_date` fields of all records of a non-longitudinal project with no repeated events or instances, with the output formatted in CSV.
 
     > (redcap-export-records redcap:hostname redcap:token 'format "csv" 'fields 
        (list "study_id" "spo2_site" "spo2_median" "hr_median" "sqi_avg" "spo2_date"))
