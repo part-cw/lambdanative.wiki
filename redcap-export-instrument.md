@@ -13,7 +13,7 @@ Optional parameters must come in pairs of `'symbol "string"`.
 |:------------------:|-------------|
 | 'format "[fmt]" | Sets desired output format. `"[fmt]"` may be one of `"csv"`, `"xml"`, or `"json"` (which will return a list of lists). Default is `"json"`. |
 
-## Examples
+### Examples
 **Example 1**: Exporting instruments.
 
     > (define redcap:token "54CC....CC10")
