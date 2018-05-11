@@ -9,7 +9,7 @@
 | form | Record name (string) or list of form names (list of strings) |
 
 ### Example
-Example 1: `redcap-get-next-instance` called on a project with at least two studies and three forms, where there are at least three instances in study 2, form 3
+**Example 1**: `redcap-get-next-instance` called on a project with at least two studies and three forms, where there are at least three instances in study 2, form 3.
 
     > (define redcap:token "54CC....CC10")
     > (define redcap:hostname "redcap.INSTITUTIONNAME.ca")
