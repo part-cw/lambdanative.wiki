@@ -1,5 +1,5 @@
 # [(redcap-url-set! url)](../blob/master/modules/redcap/redcap.scm)
-redcap-url-set! specifies a non-standard REDCap API location URL. The default is **/redcap/api/**.
+`redcap-url-set!` specifies a non-standard REDCap API location URL. The default is **/redcap/api/**.
 
 |Parameter | Description |
 |:--------:|-------------|
