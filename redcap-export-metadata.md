@@ -1,11 +1,19 @@
 # [(redcap-export-metadata host token . xargs)](../blob/master/modules/redcap/redcap.scm)
-redcap-export-metadata exports the Metadata (i.e. Data Dictionary) for a REDCap project.
+`redcap-export-metadata` exports the Metadata (i.e. Data Dictionary) for a REDCap project.
 
-|Parameter | Description |
-|:--------:|-------------|
+| Parameter | Description |
+|:---------:|-------------|
 | host | Server hostname |
 | token | Authentication token (project and user specific!) |
-| _xargs_ | Optional: Allows setting desired output format (such as csv) to be set (default is a list of lists) using 'format "csv", getting by form using 'forms "your_form", and getting by field using 'fields "your_field" |
+| _xargs_ | Optional parameters; see below |
+
+Optional parameters must come in pairs of `'symbol "string"`.
+
+| Optional Parameters | Description |
+|:-------------------:|-------------|
+| 'format "<your_format>" | Sets desired output format to `"<your_format>"`, which can be one of `"csv"`, `"xml"`, or `"json"`. Default is `"json"`, which will return a list of lists. |
+| 'forms "<your_form>" | Retrieves metadata for the given form. |
+| 'fields "<your_field>" | Retrieves metadata for the given field. |
 
 ### Example
 Example 1: Exporting metadata of a project.
