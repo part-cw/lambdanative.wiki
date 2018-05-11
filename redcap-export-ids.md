@@ -1,11 +1,17 @@
 # [(redcap-export-ids host token . xargs)](../blob/master/modules/redcap/redcap.scm)
-redcap-export-ids exports all primary ids for a given project from REDCap.
+`redcap-export-ids` exports all primary ids for a given project from REDCap.
 
-|Parameter | Description |
-|:--------:|-------------|
+| Parameter | Description |
+|:---------:|-------------|
 | host | Server hostname |
 | token | Authentication token (project and user specific!) |
-| _xargs_ | Optional: Allows additional parameters to be specified, e.g. events with 'event "demographics_arm_1"  |
+| _xargs_ | Optional parameters; see below |
+
+Optional parameters must come in pairs of `'symbol "string"`.
+
+| Optional Parameter | Description |
+|:------------------:|-------------|
+| 'event "[event]" | Gets primary ids of given event in longitudinal projects. |
 
 ### Example
 Example 1: Exporting all primary ids of a project.
