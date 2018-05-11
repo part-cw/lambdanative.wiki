@@ -1,15 +1,23 @@
 # [(redcap-export-file host token record field . xargs)](../blob/master/modules/redcap/redcap.scm)
-redcap-export-file exports a file from a REDCap project. 
+`redcap-export-file` exports a file from a REDCap project. 
 
 **Note**: The response is either a string, in case errors are encountered, or a list with the header in the first field and the u8vector data in the second field. The filename can be retrieved from the header using [(redcap-get-filename)](redcap-get-filename).
 
-|Parameter | Description |
-|:--------:|-------------|
+| Parameter | Description |
+|:---------:|-------------|
 | host | Server hostname |
 | token | Authentication token (project and user specific!) |
 | record | Primary id of record |
 | field | Field variable name for which the file to be downloaded |
-| _xargs_ | Optional: Additional parameters, such as 'event, 'repeat, or 'form can be specified here |
+| _xargs_ | Optional parameters; see below |
+
+Optional parameters must come in pairs of `'symbol "string"`.
+
+| Optional Parameter | Description |
+|:------------------:|-------------|
+| 'form "[form]" | Downloads the record with the given form. |
+| 'event "[event]" | Downloads the record with the given event in longitudinal projects. | 
+| 'repeat "[repeat]" | Downloads the record with the given instance number in projects with repeatable events. |
 
 ### Example
 Example 1: Export a file from a project.
