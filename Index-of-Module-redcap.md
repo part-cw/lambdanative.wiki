@@ -1,5 +1,5 @@
 # Module: [redcap](../blob/master/modules/redcap)
-The REDCap module allows data export-/import to an Research Electronic Data Capture server. The project's website is [http://www.project-redcap.org/](http://www.project-redcap.org/).
+The REDCap module allows data import and export to a Research Electronic Data Capture server. The project's website is [http://www.project-redcap.org/](http://www.project-redcap.org/).
 
 | Function | Short Description |
 |--------|-------------------|
