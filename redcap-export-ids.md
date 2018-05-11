@@ -13,7 +13,7 @@ Optional parameters must come in pairs of `'symbol "string"`.
 |:------------------:|-------------|
 | 'event "[event]" | Gets primary ids of studies for which there exists a record for the given event in longitudinal projects. |
 
-### Example
+### Examples
 **Example 1**: Exporting all primary ids of a project.
 
     > (define redcap:token "54CC....CC10")
