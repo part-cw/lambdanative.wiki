@@ -20,9 +20,9 @@ Optional parameters must come in pairs of `'symbol "string"`.
 | 'overwrite "[over]" | Declares the overwrite behaviour for blank or empty values. `"[over]"` may be `"normal"` (no overwriting) or `"overwrite"`. Default is `"overwrite"`. |
 
 ### Example
-Example 1: Import Records to a project.
+**Example 1**: Importing records to a project, where the first study is longitudinal and has an `event_1_arm_1` event.
 
-    ;;Testing Import Record function
+
     > (define redcap:token "54CC....CC10")
     > (define redcap:hostname "redcap.INSTITUTIONNAME.ca")
     > (redcap-import-record redcap:hostname redcap:token 
