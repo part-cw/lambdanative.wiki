@@ -17,8 +17,8 @@ Optional parameters must come in pairs of `'symbol "string"`.
 | 'event "[event]" | Deletes from the record with the given event in longitudinal projects. | 
 
 ### Examples
-**Example 1**: Delete a file under the field `file2` in study 1.
+**Example 1**: Delete a file under the field `file2` in the `event_a_arm_1` event in study 1 in a longitudinal project.
 
     > (define redcap:token "54CC....CC10")
     > (define redcap:hostname "redcap.INSTITUTIONNAME.ca")
-    > (redcap-delete-file redcap:hostname redcap:token "1" "file2")
+    > (redcap-delete-file redcap:hostname redcap:token "1" "file2" 'event "event_a_arm_1")
