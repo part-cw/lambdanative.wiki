@@ -15,9 +15,9 @@ Optional parameters must come in pairs of `'symbol "string"`.
 
 | Optional Parameter | Description |
 |:------------------:|-------------|
-| 'form "[form]" | Downloads the record with the given form. |
-| 'event "[event]" | Downloads the record with the given event in longitudinal projects. | 
-| 'repeat "[repeat]" | Downloads the record with the given instance number in projects with repeatable events. |
+| 'form "[form]" | Downloads from the record with the given form. |
+| 'event "[event]" | Downloads from the record with the given event in longitudinal projects. | 
+| 'repeat "[repeat]" | Downloads from the record with the given instance number in projects with repeatable events. |
 
 ### Example
 Example 1: Export a file from a project.
