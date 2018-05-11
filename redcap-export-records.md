@@ -1,11 +1,22 @@
 # [(redcap-export-records host token . xargs)](../blob/master/modules/redcap/redcap.scm)
-redcap-export-records export records from REDCap
+`redcap-export-records` exports records from REDCap.
 
-|Parameter | Description |
-|:--------:|-------------|
+| Parameter | Description |
+|:---------:|-------------|
 | host | Server hostname |
 | token | Authentication token (project and user specific!) |
-| _xargs_ | Optional: Additional parameters, such as records using 'records (list "2" "3"), events using 'events (list "event1" "event2"), fields using 'fields ("first_name" "last_name"), forms using 'forms (list "form1" "form2"), or a filter using 'filter "[age] < 5" can be used here |
+| _xargs_ | Optional parameters; see below |
+
+Optional parameters must come in pairs of `'symbol "string"` or `'symbol '("list" "of" "strings")`.
+
+| Optional Parameter | Description |
+|:------------------:|-------------|
+| 'type "[type]" | Declares the format of the `data` parameter. `"[type]"` may be `"eav"` (one data point per row) or `"flat"` (one record per row). Default is `"eav"`. |
+| 'records '("[rec1]"&nbsp;...) | Gets records of the given studies. |
+| 'events '("[evt1]"&nbsp;...) | Gets records of the given events for longitudinal projects. |
+| 'forms '("[form1]"&nbsp;...) | Gets records of the given forms. |
+| 'fields '("[field1]"&nbsp;...) | Gets the given fields for the record. If the study number field is included, it will also pull the event field (for longitudinal projects) and the instrument and instance fields (for projects with repeatable instruments or events). |
+| 'filter "[filter]" | Filters the records by the given query. For instance, `"[age] > 50"` will filter for entries with age greater than 50, and `"[name] = red"` will filter for entries with the name "red". |
 
 ### Example
 Example 1: Exporting records  with subject_ids "1" and "4" from a project.
