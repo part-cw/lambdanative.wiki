@@ -19,10 +19,9 @@ Optional parameters must come in pairs of `'symbol "string"`.
 | 'event "[event]" | Downloads from the record with the given event in longitudinal projects. | 
 | 'repeat "[repeat]" | Downloads from the record with the given instance number in projects with repeatable events. |
 
-### Example
-Example 1: Export a file from a project.
+### Examples
+**Example 1**: Export a file from a project, filed under the field `file2`, which exists in study 1 but not study 4.
 
-    > ;;Testing Export File function
     > (define redcap:token "54CC....CC10")
     > (define redcap:hostname "redcap.INSTITUTIONNAME.ca")
     > (let ((fileout (redcap-export-file redcap:hostname redcap:token "4" "file2")))
