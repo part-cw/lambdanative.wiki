@@ -1,4 +1,5 @@
 **Welcome to the LambdaNative Wiki**.
+
 If you are new to [LambdaNative](http://www.lambdanative.org), please read [[Getting Started|Getting Started]] for information on how to setup the LambdaNative build environment and install the required supporting tools and SDKs.
 
 LambdaNative is now on twitter! [Follow Us](https://twitter.com/LambdaNative) to stay connected.
@@ -20,6 +21,7 @@ A slideshow describing the LambdaNative framework is available [here](https://gi
 `uSquish`, the simple example game included in the LambdaNative repository, is available as a free download on the Apple and Google stores: [uSquish for iOS](https://itunes.apple.com/us/app/usquish/id647308142) and [uSquish for Android](https://play.google.com/store/apps/details?id=ca.bccw.usquish)
 
 ### Feedback and Contributions
+
 Please help contribute bug reports, code fixes, corrections and missing information about API calls. It is much appreciated!
 
 For LambdaNative specific issues and questions please use the repository [issue tracker](https://github.com/part-cw/lambdanative/issues?direction=desc&page=1&sort=created&state=open) interface, or submit pull requests. For more general discussion and Gambit Scheme related questions, please use the  [Gambit mailing list](https://webmail.iro.umontreal.ca/mailman/listinfo/gambit-list).
