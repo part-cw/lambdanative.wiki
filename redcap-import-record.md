@@ -15,7 +15,7 @@ Optional parameters must come in pairs of `'symbol "string"`.
 |:------------------:|-------------|
 | 'event "[event]" | Sets the event for the record in longitudinal projects. |
 | 'instrument "[instr]" | Sets the instrument for the record in projects with repeatable instruments. The instance parameters must also be present. |
-| 'instance "[instn]" | Sets the instrument instance for the record in projects with repeatable instruments. The instrument parameters must also be present. |
+| 'instance "[instn]" | Sets the instance for the record in projects with repeatable instruments or events. |
 | 'type "[type]" | Declares the format of the `data` parameter. `"[type]"` may be `"eav"` (one data point per row) or `"flat"` (one record per row). Default is `"eav"`. |
 | 'overwrite "[over]" | Declares the overwrite behaviour for blank or empty values. `"[over]"` may be `"normal"` (no overwriting) or `"overwrite"`. Default is `"overwrite"`. |
 
