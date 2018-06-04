@@ -1,3 +1,5 @@
+# [(glgui-framed-container g x y frame-w frame-h content-w content-h)](../blob/master/modules/ln_glgui/framed-container.scm)
+
 Similar to [`glgui-container`](https://github.com/part-cw/lambdanative/wiki/glgui-container) with `draggable_x?` and `draggable_y?` enabled, this container is framed so that widgets surpassing the given bounds will not be visible but can be brought into view by dragging, like a scrollbox. The `frame` refers to the dimensions of the container which will be visible, while `content` refers to the dimensions of the draggable container corresponding to the total dimensions of the widgets. Naturally, `content` should be larger than `frame` in at least one dimension for dragging to be enabled, and the total dimensions of the widgets should be no larger than `content` in order for all widgets to be visible on dragging. This function returns the container that widgets should be put in. The `frame` and `content` containers begin aligned at their upper-left hand corners.
 
 | Parameter | Description |
