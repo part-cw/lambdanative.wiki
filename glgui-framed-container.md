@@ -29,6 +29,7 @@ There are a few other functions taking in the same `g` and the returned containe
 | (glgui-framed-container-content-ofs-set! g c new-ofs ofs) | Sets the x-position (if `ofs` == `'xofs`) or y-position (if `ofs` == `'yofs`) of the `content` container to `new-ofs`, relative to `g`. |
 | (glgui-framed-container-content-ofs-reset! g frame) | Sets the x- and y-positions of the `content` container to its default, i.e. aligns its upper-left corner with `frame`. |
 | (glgui-framed-container-content-position-valid? g c) | Returns `#t` or `#f` depending on whether `content` has a valid position relative to `frame`, i.e. if the bottom of `content` is not above the bottom of `frame`, the top of `content` is not below the top of `frame`, and likewise for the left and right sides. This is useful if `content` has been shifted using `glgui-framed-container-content-ofs-set!` beyond valid positions and has become undraggable. |
+| (glgui-framed-container-content-grow g c delta dim) | Grows (or shrinks, if `delta` is negative) the width (if `dim` == `'w`) or height (if `dim` == `'h`) of `content` by `delta`, and adjusts scrollbars accordingly. |
 
 ### Example
 **Example 1**: Create a framed container scrollable in the y direction and add two boxes two it. The second box will be visible by dragging upwards.
