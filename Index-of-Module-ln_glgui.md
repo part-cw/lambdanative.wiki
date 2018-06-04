@@ -17,6 +17,7 @@ The module ln_glgui provides a primitive GUI management system and all the regul
 | [(glgui-button-string g x y w h str fnt callback . icon)](glgui-button-string) | Creates a button with a string label. Supports toggle buttons using a list of strings. |
 | [(glgui-chat g x y w h dh lst fnt cb)](glgui-chat) |  Adds a chat dialog (list) to the screen |
 | [(glgui-container g x y w h)](glgui-container) | Minimal container widget. Used to move or hide many grouped elements together. |
+| [(glgui-framed-container g x y frame-w frame-h content-w content-h)](glgui-framed-container) | Container widget with a draggable interior. |
 | [(glgui-datepicker g x y w h datemin datemax colorarrows colorhighlight colorvalue colorbg numfont monthfont)](glgui-datepicker) | Creates a date entry widget with YYYY MM DD value pickers |
 | [(glgui-datepicker-unlimited g wgt)](glgui-datepicker) | Allows month and day pickers to go to every value, temporarily allowing values outside the set min and max (in month and day only) and invalid dates such as 2015 Feb 31. |
 | [(glgui-datepicker-update-limits g wgt)](glgui-datepicker) | Reverses the effect of the above procedure, restricting available dates to be valid and within the set min and max. This will also change the currently selected value if it is no longer allowed. |
