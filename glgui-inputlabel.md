@@ -1,5 +1,5 @@
 # [(glgui-inputlabel g x y w h label fnt color . bgcolor)](../blob/master/modules/ln_glgui/label.scm)
-glgui-inputlabel create a label widget from a string, which takes focus on being clicked, thus makes it changeable. It behaves just like glgui-label and takes the same parameters. The only difference is that this function gets assigned focus when clicked, which allows keyboard manipulation of its string.
+glgui-inputlabel create a label widget from a string, which takes focus on being clicked, thus makes it changeable. It behaves just like glgui-label and takes the same parameters. The only difference is that this function gets assigned focus when clicked, which allows keyboard manipulation of its string. By default, the label is copyable and pastable; set the attributes `'copyable?`, `'pastable?` to `#f` to disable this behaviour.
 
 |Parameter | Description |
 |:--------:|-------------|
