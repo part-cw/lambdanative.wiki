@@ -161,6 +161,7 @@ The ln_core module provides basic functionality used by all applications. E.g. m
 | [(string-replace-char str oldchr newchr)](string-replace-char) | Replaces oldchr with newchr throughout a string |
 | [(string-replace-substring str searchstr replacestr)](string-replace-substring) | Replaces searchstr with replacestr throughout a string |
 | [(string-split-into-two str)](string-split-into-two) | Determines the best way to wrap a string between two lines. Minimizes the number of characters on each line. |
+| [(string-insert-at str s i)](string-insert-at) | Inserts the string `s` after `i` characters in `str` (so the index of `s` in `str` will be `i`). |
 | [(string-prefix? pattern str)](string-prefix%3F) | Checks if str begins with pattern. |
 | [(string-prefix-ci? pattern str)](string-prefix-ci%3F) | Checks if str begins with pattern case-insensitive. |
 | [(string-suffix? pattern str)](string-suffix%3F) | Checks if str ends with pattern. |
