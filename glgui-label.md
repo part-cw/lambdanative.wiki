@@ -30,6 +30,11 @@ Besides the parameters set in the procedure, the widget has the following attrib
 | clearoninput | False | If true and focus is true, the next character entered while will replace the entire contents of the label and clearoninput will be set to false. |
 | showstart | False | This controls which end of a label's text is visible if the content is too long for the dimensions. If true and align is GUI_ALIGNCENTER the label will show the start of the text instead of the end. If true, align is GUI_ALIGNLEFT, and focus is true, the label will show the start of the text instead of the end. |
 | align | GUI_ALIGNLEFT | This controls the alignment of the text within the horizontal dimensions of the label. If set to GUI_ALIGNCENTER, the text is centered and if set to GUI_ALIGNRIGHT the text is aligned to the right. |
+| longpress-range | 10 | The farthest you can move in pixels from where you pressed down before a longpress event is cancelled. |
+| longpress-duration | 0.5 | The duration you have to hold for in seconds to trigger a longpress event. |
+| longpress-callback | glgui:label-copypaste-overlay | Callback for longpress events. By default, it brings up the copy/paste menu when `copyable?` or `pastable?` is enabled.
+| copyable? | False | If true, longpressing on a label will bring up a menu with a copy button that allows you to copy the text in the label to the system clipboard. |
+| pastable? | False | If true, longpressing on a label will bring up a menu with a paste button that allows you to paste  text currently in the system clipboard (if any) into the label at position `focuspos`. | 
 
 
 ### Example
