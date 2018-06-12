@@ -32,7 +32,7 @@ There are a few other functions taking in the same `g` and the returned containe
 | (glgui-framed-container-content-grow g c delta dim) | Grows (or shrinks, if `delta` is negative) the width (if `dim` == `'w`) or height (if `dim` == `'h`) of `content` by `delta`, and adjusts scrollbars accordingly. |
 
 ### Example
-**Example 1**: Create a framed container scrollable in the y direction and add two boxes two it. The second box will be visible by dragging upwards.
+**Example 1**: Create a framed container scrollable in the y direction and add two boxes to it. The second box will be visible by dragging upwards.
 
 ```
 (set! fcontainer (glgui-framed-container gui 0 0 100 100 100 200))
