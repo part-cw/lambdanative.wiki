@@ -42,6 +42,8 @@ Besides the parameters set in the above procedure, the widget has the following 
 | direction | GUI_LEFTTORIGHT | This is only used if multiline is true and specifies which way to wrap to the next line of text. If set to GUI_RIGHTTOLEFT then text is wrapped with the right end of the string on the top line and the left end on the bottom line, useful for right-to-left languages. |
 | icon-space | 5 | This is only used if icon is not false. This is the space in pixels between the text and the icon (vertically or horizontally depending on the below parameter). |
 | icon-align | GUI_ALIGNLEFT | The side the icon is on compared to the text. Choose from GUI_ALIGNLEFT, GUI_ALIGNRIGHT, GUI_ALIGNTOP and GUI_ALIGNBOTTOM. |
+| copyable? | False | If true, the label's text can be copied by longpressing on the label and tapping on "COPY". |
+| pastable? | False | If true, the label's text can be pasted to by longpressing on the label and tapping on "PASTE". The text in the clipboard (if any) will be pasted to the position given by `'focuspos`. |
 
 ### Examples
 Example 2: Aligns the "Me Too!!!" text from Example 1 to the left and makes the background a solid color. It changes the normal background color of the button to Dark Green which changes to Green when the mouse is down on it.
