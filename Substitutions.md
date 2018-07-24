@@ -20,9 +20,9 @@ On certain platforms with existing frameworks, files with special filenames at t
 * ANDROID_activity_attributes
 
 ### [iOS](iOS-Substitutions)
+* IOS_objc_defines
 * IOS_objc_additions
 * IOS_objcpp_additions
-* IOS_objc_defines
 * IOS_framework_additions
 * IOS_framework_searchpath
 * IOS_launcherappdelegate_additions
