@@ -1,5 +1,5 @@
 # File substitution contents
-Naming your file at the app or module directory level any of the below will substitute its contents into the described areas upon compilation for Android.
+Files at the app or module directory named as any of the below will substitute its contents into the described areas upon compilation for Android.
 
 ## `ANDROID_c_defines`
 C `#define` macros.
