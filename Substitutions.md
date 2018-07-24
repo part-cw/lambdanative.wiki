@@ -1,6 +1,6 @@
 On certain platforms with existing frameworks, files with special filenames at the app or module level can be used to directly insert code into the framework. For instance, code in an `ANDROID_java_activityadditions` file created in the `DemoHelloWorld` app directory will be inserted into the app's main Activity class when compiling for Android. Below is a list of platforms that support file substitutions and the files that will be substituted.
 
-### [Android](Android-Substitutions)
+## [Android](Android-Substitutions)
 * ANDROID_c_defines
 * ANDROID_c_additions
 * ANDROID_java_imports
@@ -19,7 +19,7 @@ On certain platforms with existing frameworks, files with special filenames at t
 * ANDROID_xml_services
 * ANDROID_activity_attributes
 
-### [iOS](iOS-Substitutions)
+## [iOS](iOS-Substitutions)
 * IOS_objc_defines
 * IOS_objc_additions
 * IOS_objcpp_additions
@@ -31,6 +31,11 @@ On certain platforms with existing frameworks, files with special filenames at t
 * IOS_xml_requireddevicecap
 * IOS_xml_additions
 
-### [macOS](macOS-Substitutions)
+## [macOS](macOS-Substitutions)
 * MACOSX_objc_additions
 * MACOSX_objc_defines
+
+## BlackBerry 10
+* BB10_c_defines
+* BB10_xml_permissions
+* BB10_xml_assets
