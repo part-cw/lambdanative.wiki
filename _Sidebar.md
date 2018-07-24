@@ -90,3 +90,8 @@
 + [[rawoutput|Plugin-rawoutput]]
 + [[trendoutput|Plugin-trendoutput]]
 + [[waveoutput|Plugin-waveoutput]]
+
+### [[Substitutions|Substitutions]]
++ [[android|Android Substitutions]]
++ [[ios|iOS Substitutions]]
++ [[macos|macOS Substitutions]]
