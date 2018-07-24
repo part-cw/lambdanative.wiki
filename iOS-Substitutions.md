@@ -1,14 +1,14 @@
 # File substitution contents
 Naming your file at the app or module directory level any of the below will substitute its contents into the described areas upon compilation for iOS.
 
+## `IOS_objc_defines`
+C `#define` macros.
+
 ## `IOS_objc_additions`
 Additional Objective-C code.
 
 ## `IOS_objcpp_additions`
 Additional Objective-C++ code.
-
-## `IOS_objc_defines`
-C `#define` macros.
 
 ## `IOS_framework_additions`
 A list of frameworks to include when compiling, in the format `-framework <your-framework>`.
