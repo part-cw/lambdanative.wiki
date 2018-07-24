@@ -17,7 +17,7 @@ Comma-separated list of Java classes that the main Activity class implements. Th
 Java variable declarations. Include all keywords and initializations when applicable, and the final semicolon (e.g. `private static final int answer = 42;`). These will be inserted inside the main Activity class at the top.
 
 ## `ANDROID_java_oncreate`
-Java code to be executed in the main Activity's override of `onCreate`. This will be inserted at the end of `onCreate`, but before the main event loop is called. 
+Java code to be executed in the main Activity's override of `onCreate`. This will be inserted at the end of `onCreate`, but before the main event loop is called. Its `Bundle` argument is named `savedInstanceState`.
 
 By default, the following settings and flags have been set in `onCreate` before the substitutions:
 * Orientation `ActivityInfo.SCREEN_ORIENTATION_PORTRAIT`;
