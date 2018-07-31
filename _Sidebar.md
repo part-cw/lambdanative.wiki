@@ -8,7 +8,12 @@
 ### [[Debugging|Debugging]]
 + [[Using Emacs|Using Emacs]]
 
-### [[Applications|Applications]] 
+### [[Application Structure|Application Structure]]
+  + #### [[Substitutions|Substitutions]] ####
+    + [[android|Android Substitutions]]
+    + [[ios|iOS Substitutions]]
+    + [[macos|macOS Substitutions]]
+    + bb10
 
 ### [[Framework Structure|Framework Structure]]
   + #### [[Modules|Source Modules]] ###
@@ -88,9 +93,3 @@
     + [[rawoutput|Plugin-rawoutput]]
     + [[trendoutput|Plugin-trendoutput]]
     + [[waveoutput|Plugin-waveoutput]]
-    
-  + #### [[Substitutions|Substitutions]] ####
-    + [[android|Android Substitutions]]
-    + [[ios|iOS Substitutions]]
-    + [[macos|macOS Substitutions]]
-    + bb10
