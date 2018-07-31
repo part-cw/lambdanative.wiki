@@ -1,7 +1,7 @@
 ### [[Getting Started|Getting Started]]
 
 ### [[Compilation|Compilation]] 
-+ [[System wide installation|System wide installation]]
++ [[System Wide Installation|System Wide Installation]]
 + [[Satellite Frameworks|Satellite Frameworks]]
 + [[Preparing for Release|Preparing for Release]]
 
