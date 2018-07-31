@@ -3,6 +3,7 @@
 ### [[Compilation|Compilation]] 
 + [[System wide installation|System wide installation]]
 + [[Satellite Frameworks|Satellite Frameworks]]
++ [[Preparing for Release|Preparing for Release]]
 
 ### [[Debugging|Debugging]]
 + [[Using Emacs|Using Emacs]]
