@@ -10,7 +10,7 @@
 
 ### [[Applications|Applications]] 
 
-### [[Structure|Structure]]
+### [[Framework Structure|Structure]]
   + #### [[Modules|Source Modules]] ###
     + [[accelerometer|Index-of-Module-accelerometer]]
     + [[alist|Index-of-Module-alist]]
