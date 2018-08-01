@@ -1,5 +1,5 @@
 # [(string-index str a-char . comp)](../blob/master/modules/ln_core/string.scm)
-string-index return the index of the first occurrence of char in str.
+string-index return the index of the first occurrence of char in str. Returns #f if char is not present.
 
 |Parameter | Description |
 |:--------:|-------------|
