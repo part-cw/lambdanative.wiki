@@ -1,4 +1,4 @@
-Throughout an app, references to variables enclosed like `@THIS@` will be replaced by its environment variable (`$THIS`) during compile time. The following is a list of some of the valid variables and their uses. For a complete list, see the [`make.sh`](../blob/master/make.sh).
+Throughout an app, references to variables enclosed like `@THIS@` will be replaced by its environment variable (`$THIS`) during compile time. The following is a list of some of the valid variables and their uses. For a complete list, see the [`make.sh`](../blob/master/make.sh) file.
 
 | Variable | Description | Example |
 |----------|-------------|---------|
