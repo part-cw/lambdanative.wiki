@@ -9,12 +9,12 @@
 + [[Using Emacs|Using Emacs]]
 
 ### [[Application Structure|Application Structure]]
+  + #### [[Variable Substitutions|Variable Substitutions]] ####
   + #### [[File Substitutions|File Substitutions]] ####
     + [[android|Android Substitutions]]
     + [[ios|iOS Substitutions]]
     + [[macos|macOS Substitutions]]
     + bb10
-  + #### [[Variable Substitutions|Variable Substitutions]] ####
 
 ### [[Framework Structure|Framework Structure]]
   + #### [[Modules|Source Modules]] ###
