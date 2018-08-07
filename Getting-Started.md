@@ -64,6 +64,7 @@ If using MacPorts, xelatex is available under the package texlive-xetex, and Lam
 Cross-compilation requires installation of the appropriate environments:
 
 #### Android (macOS or Linux)
+1. Install Java (7 or 8).
 1. Download Android SDK Tools revision 25.2.5 from http://dl-ssl.google.com/android/repository/tools_r25.2.5-xxx.zip, where `xxx` is either `macosx` or `linux`.
 1. Download Android NDK revision 13b from [here](https://developer.android.com/ndk/downloads/older_releases).
 1. Install the Android SDK and NDK under `/usr/local` and the API that you want to develop for.  You will need the "SDK Tools", not the "ADT Bundle".  Once SDK and NDK are installed, you should have an `android-sdk-*` and `android-ndk-*` directory.  Make sure to set proper permissions on the directories to allow your development account full access.
