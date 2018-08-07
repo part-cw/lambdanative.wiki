@@ -8,6 +8,8 @@
 ### [[Debugging|Debugging]]
 + [[Using Emacs|Using Emacs]]
 
+## [[Style Guide|Style Guide]]
+
 ### [[Application Structure|Application Structure]]
   + #### [[Variable Substitutions|Variable Substitutions]] ####
   + #### [[File Substitutions|File Substitutions]] ####
