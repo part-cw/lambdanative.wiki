@@ -63,31 +63,34 @@ If using MacPorts, xelatex is available under the package texlive-xetex, and Lam
 ### Cross-compilation
 Cross-compilation requires installation of the appropriate environments:
 
-#### Android (mac or linux)
-1. Install the android SDK and NDK under `/usr/local` and the API that you want to develop for.  You will need the "SDK Tools", not the "ADT Bundle".  Once SDK and NDK are installed, you should have an `android-sdk-*` and `android-ndk-*` directory.  Make sure to set proper
-permissions on the directories to allow your development account full access.
-2. Run `android` to install the APIs (minimum supported API is 8 (Android 2.2) without real-time audio, and API 10 (Android 2.3.3) with real-time audio).
+#### Android (macOS or Linux)
+1. Download Android SDK Tools revision 25.2.3 from http://dl-ssl.google.com/android/repository/tools_r25.2.3-xxx.zip, where `xxx` is either `macosx` or `linux`.
+1. Download Android NDK revision 13b from [here](https://developer.android.com/ndk/downloads/older_releases).
+1. Install the Android SDK and NDK under `/usr/local` and the API that you want to develop for.  You will need the "SDK Tools", not the "ADT Bundle".  Once SDK and NDK are installed, you should have an `android-sdk-*` and `android-ndk-*` directory.  Make sure to set proper permissions on the directories to allow your development account full access.
+2. Run `android` to install the APIs (minimum supported API is 8 (Android 2.2) without real-time audio, and API 10 (Android 2.3.3) with real-time audio) and the SDK Build Tools (revision 23.0.3).
 3. Run `android avd` to setup an android virtual device with your desired API.
+4. In the SETUP file, set `ANDROIDAPI` to the lowest API version you have installed or higher.
 
-#### iOS (mac)
+#### iOS (macOS)
 1. Install the iOS SDK. The iOS SDK is part of the Xcode distribution. For XCode versions newer than 4.5 you also need to install the matching "Command Line Tools". These downloads can be found under "Downloads for Apple Developers" in the iOS Dev Center.
 2. Follow the standard online procedures to create an iOS Development Certificate, and, optionally, an iOS Distribution Certificate, and register your device(s) for development.
 3. Use XCode to create and sync a Provisioning Profile onto your device(s). The XCode build chain will not work properly if you do this step outside of XCode.
 4. Load the "Keychain Access" app on your Mac, search for iPhone, then copy the full text of the title of iPhone Developer: XXX and iPhone Distribution: YYY into the PROFILE file in the appropriate spots.
+5. In the SETUP file, set `IOSVERSION` to 6.0 or higher.
 
-#### BlackBerry 10 (mac or linux)
+#### BlackBerry 10 (macOS or Linux)
 1. Install the BlackBerry Native SDK. 
 2. Register as a BlackBerry developer and generate a BlackBerry ID token.
 3. Use the SDK Wizard to generate certificates and setup a device for development; generating a debug token and installing it on the device.
 4. Update SETUP and PROFILE with the relevant passwords and paths.
 
-#### Linux cross-compilation (mac)
+#### Linux cross-compilation (macOS)
 Install a linux cross-compiler under `/usr/local` to create linux binaries.
 
-#### Windows cross-compiler (mac or linux)
+#### Windows cross-compiler (macOS or Linux)
 Install a windows cross-compiler under `/usr/local` to create windows binaries. For macOS [CrossGCC](http://crossgcc.rts-software.org/doku.php?id=compiling_for_win32) works quite well.
 
-#### OpenWrt cross-compilers (linux)
+#### OpenWrt cross-compilers (Linux)
 Install the OpenWrt SDK for your target embedded platform and the system tools
 needed by the SDK. Note that only stand-alone (non-gui) applications can be 
 built with OpenWrt. The OpenWrt SDK toolchains contain 32bit applications, so
