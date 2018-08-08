@@ -1,5 +1,5 @@
 # [(list-pos lst element)](../blob/master/modules/ln_core/list.scm)
-list-pos determines the position of an element in a list
+list-pos determines the position of the first instance of an element in a list
 
 |Parameter | Description |
 |:--------:|-------------|
