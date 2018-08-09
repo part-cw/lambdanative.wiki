@@ -56,13 +56,13 @@ A number of tools are needed to support the framework. Please ensure that these 
 * `tgif` for editing vector artwork (optional)
 * `fruitstrap` for installing iOS apps (optional)
 
+The following command will install all necessary packages on a clean Ubuntu install: 
+```bash 
+sudo apt install git autoconf build-essential libgl1-mesa-dev libfreetype6-dev libasound2-dev netpbm imagemagick ghostscript ps2eps texlive-xetex
+```
+
 ##### Note on using OSX to host builds
 If using MacPorts, xelatex is available under the package texlive-xetex, and LambdaNative requires the tipa tex package, available from MacPorts under the package texlive-fonts-recommended.
-
-The following will install all necessary packages on a clean Ubuntu install: 
-```bash 
-sudo apt install vim git autoconf build-essential libgl1-mesa-dev libfreetype6-dev libasound2-dev netpbm imagemagick ghostscript ps2eps texlive-xetex
-```
 
 ### Cross-compilation
 Cross-compilation requires installation of the appropriate environments:
