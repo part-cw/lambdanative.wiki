@@ -51,3 +51,4 @@ The uiform module provides a form-driven universal widget. Examples for its use 
 | [(list . args)](uiform-list) | List of strings |
 | [(checklist . args)](uiform-checklist) | List of checkboxes |
 | [(graph . args)](uiform-graph) | Line trace of data |
+| [(slider . args)](uiform-slider) | Slider to choose a numerical value from a range |
