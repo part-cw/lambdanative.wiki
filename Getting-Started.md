@@ -75,6 +75,14 @@ Cross-compilation requires installation of the appropriate environments:
 2. Run `android` to install the APIs (minimum supported API is 8 (Android 2.2) without real-time audio, and API 10 (Android 2.3.3) with real-time audio) and the SDK Build Tools (revision 23.0.3).
 3. Run `android avd` to setup an android virtual device with your desired API.
 4. In the SETUP file, set `ANDROIDAPI` to the lowest API version you have installed or higher.
+5. Edit PROFILE and pay attention to SYS_PROFILE, SYS_ORGTLD, SYS_ORGSLD, and SYS_ANDROIDPW
+6. Either use preexisting android.keystore mathcing the values set in step 5 or generate one as
+
+```
+( . PROFILE
+   keytool -genkey -v -keystore android.keystore -alias "$SYS_ORGTLD.$SYS_ORGSLD" -dname "cn=Your Name, ou=YourOrgUnit, o=YourOrg, c=US"  -keypass "$SYS_ANDROIDPW" -storepass "$SYS_ANDROIDPW" -keyalg RSA -keysize 4096 -validity 1000000
+)
+```
 
 #### iOS (macOS)
 1. Install the iOS SDK. The iOS SDK is part of the Xcode distribution. For XCode versions newer than 4.5 you also need to install the matching "Command Line Tools". These downloads can be found under "Downloads for Apple Developers" in the iOS Dev Center.
