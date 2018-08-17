@@ -14,7 +14,6 @@ Optional parameters must come in pairs of `'symbol "string"`.
 
 | Optional Parameter | Description |
 |:------------------:|-------------|
-| 'form "[form]" | Uploads to the record with the given form. |
 | 'event "[event]" | Uploads to the record with the given event in longitudinal projects. | 
 | 'repeat "[repeat]" | Uploads to the record with the given instance number in projects with repeatable events. |
 
