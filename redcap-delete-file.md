@@ -13,7 +13,6 @@ Optional parameters must come in pairs of `'symbol "string"`.
 
 | Optional Parameter | Description |
 |:------------------:|-------------|
-| 'form "[form]" | Deletes from the record with the given form. |
 | 'event "[event]" | Deletes from the record with the given event in longitudinal projects. | 
 
 ### Examples
