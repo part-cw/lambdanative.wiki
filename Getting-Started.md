@@ -96,11 +96,11 @@ $ keytool -genkey -v -keystore android.keystore -alias "$SYS_ORGTLD.$SYS_ORGSLD"
 ```
 
 #### iOS (macOS)
-1. Install the iOS SDK. The iOS SDK is part of the Xcode distribution. For XCode versions newer than 4.5 you also need to install the matching "Command Line Tools". These downloads can be found under "Downloads for Apple Developers" in the iOS Dev Center.
+1. Install Xcode 9 or higher and the corresponding command line tools, found under [More Downloads for Apple Developers](https://developer.apple.com/download/more/).
 2. Follow the standard online procedures to create an iOS Development Certificate, and, optionally, an iOS Distribution Certificate, and register your device(s) for development.
-3. Use XCode to create and sync a Provisioning Profile onto your device(s). The XCode build chain will not work properly if you do this step outside of XCode.
-4. Load the "Keychain Access" app on your Mac, search for iPhone, then copy the full text of the title of iPhone Developer: XXX and iPhone Distribution: YYY into the PROFILE file in the appropriate spots.
-5. In the SETUP file, set `IOSVERSION` to 6.0 or higher.
+3. Use Xcode to create and sync a Provisioning Profile onto your device(s). The Xcode build chain will not work properly if you do this step outside of Xcode.
+4. Load the Keychain Access app on your Mac, search for "iPhone", then copy the full text of the title of `iPhone Developer: XXX` and `iPhone Distribution: YYY` into the `PROFILE` file in the appropriate spots.
+5. In the `SETUP` file, set `IOSVERSION` to 6.0 or higher.
 
 #### BlackBerry 10 (macOS or Linux)
 1. Install the BlackBerry Native SDK. 
