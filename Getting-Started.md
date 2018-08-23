@@ -69,19 +69,30 @@ Cross-compilation requires installation of the appropriate environments:
 
 #### Android (macOS or Linux)
 1. Install Java (7 or 8).
-1. Download Android SDK Tools revision 25.2.5 from http://dl-ssl.google.com/android/repository/tools_r25.2.5-xxx.zip, where `xxx` is either `macosx` or `linux`.
-1. Download Android NDK revision 13b from [here](https://developer.android.com/ndk/downloads/older_releases).
-1. Install the Android SDK and NDK under `/usr/local` and the API that you want to develop for.  You will need the "SDK Tools", not the "ADT Bundle".  Once SDK and NDK are installed, you should have an `android-sdk-*` and `android-ndk-*` directory.  Make sure to set proper permissions on the directories to allow your development account full access.
-2. Run `android` to install the APIs (minimum supported API is 8 (Android 2.2) without real-time audio, and API 10 (Android 2.3.3) with real-time audio) and the SDK Build Tools (revision 23.0.3).
-3. Run `android avd` to setup an android virtual device with your desired API.
-4. In the SETUP file, set `ANDROIDAPI` to the lowest API version you have installed or higher.
-5. Edit PROFILE and pay attention to SYS_PROFILE, SYS_ORGTLD, SYS_ORGSLD, and SYS_ANDROIDPW
-6. Either use preexisting android.keystore mathcing the values set in step 5 or generate one as
-
+2. Download Android SDK Tools revision 25.2.5 for [macOS](http://dl-ssl.google.com/android/repository/tools_r25.2.5-macosx.zip) or [linux](http://dl-ssl.google.com/android/repository/tools_r25.2.5-linux.zip).
+3. Download Android NDK revision 13b for [macOS](https://dl.google.com/android/repository/android-ndk-r13b-darwin-x86_64.zip) or [linux](https://dl.google.com/android/repository/android-ndk-r13b-linux-x86_64.zip). (Other platforms and revisions are available [here](https://developer.android.com/ndk/downloads/older_releases).)
+4. Extract the contents of the SDK Tools archive to a new directory `/usr/local/android-sdk-r25.2.5/` (so that in it should be a `tools/` directory), and extract the contents of the NDK to `/usr/local/` (so that in it should be a `android-ndk-r13b/` directory). Then run the following to change the ownership of these directories to your current account `<username>`.
+```bash
+$ cd /usr/local
+$ sudo chown -R <username> android-sdk-r25.2.5
+$ sudo chown -R <username> android-ndk-r13b
 ```
-( . PROFILE
-   keytool -genkey -v -keystore android.keystore -alias "$SYS_ORGTLD.$SYS_ORGSLD" -dname "cn=Your Name, ou=YourOrgUnit, o=YourOrg, c=US"  -keypass "$SYS_ANDROIDPW" -storepass "$SYS_ANDROIDPW" -keyalg RSA -keysize 4096 -validity 1000000
-)
+5. Add the Android `tools/` directory to your path by adding the following to your `~/.bash_profile` file:
+```bash
+export PATH="$PATH:/usr/local/android-sdk-r25.2.5/tools"
+```
+6. Run `android` and install the following packages:
+* Tools > Android SDK Platform-tools
+* Tools > Android SDK Build-tools (Rev. 28.0.2 is known to work)
+* Extras > Android Support Library
+* The API for which you wish to develop (minimum supported API is 8 (Android 2.2) without real-time audio, and API 10 (Android 2.3.3) with real-time audio, while API 19 (Android 4.4.2) is the LambdaNative default in the `SETUP` file)
+7. Optionally, if you do not have a physical Android device, run `android avd` to setup an Android virtual device with your desired API.
+8. In the `SETUP` file, set `ANDROIDAPI` to the API version you have installed.
+9. Edit `PROFILE` and in particular the fields `SYS_PROFILE`, `SYS_ORGTLD`, `SYS_ORGSLD`, and `SYS_ANDROIDPW`.
+10. If you have an existing `android.keystore` file matching the values above, copy it into the same directory as `PROFILE`. You can also generate one using the following:
+```bash
+$ . PROFILE
+$ keytool -genkey -v -keystore android.keystore -alias "$SYS_ORGTLD.$SYS_ORGSLD" -dname "cn=Your Name, ou=YourOrgUnit, o=YourOrg, c=US"  -keypass "$SYS_ANDROIDPW" -storepass "$SYS_ANDROIDPW" -keyalg RSA -keysize 4096 -validity 1000000
 ```
 
 #### iOS (macOS)
