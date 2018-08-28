@@ -83,9 +83,8 @@ Due to the long and varied history of LambdaNative and the lack of automated sty
 * Closing parentheses are usually stacked, but sometimes when the body of the current expression is vertically long, the parentheses may be hanging to more clearly delineate the extent of an expression. Follow the patterns currently used in the file wherever possible.
 
 ## Naming Conventions
-* Use kebab case (i.e. separate multiple words with hyphens) prefixed with the module name, e.g. `module1-my-new-function`, `module2-my-new-variable`.
-* Functions and variables intended to be private to a file should be prefixed with the module name but postpended with a colon instead of a hyphen, e.g. `module1:my-private-function`.
-* Getters and setters are often named `module-variable-get` and `module-variable-set!`.
+* Use kebab case for functions and snake case for variables, prefixed with the module name, separated by a colon rather than a dash or an underscore if it is intended to be private to a file, e.g. `module-my-public-function`, `module:my-private-function`, and `module:my_private_variable`.
+* Variables should be private to a file and accessed using getters and setters, often named `module-variable-get` and `module-variable-set!`.
 * Functions whose main purpose is to return a boolean (e.g. to check for certain properties) are sometimes postpended with a question mark, e.g. `(define (contains-numbers? str) ...)`.
 * Prefer longer, more descriptive names over shorter, tenser names, unless the short name is conventionally used, e.g. `x`, `y` for coordinates, `w`, `h` for dimensions, `g`, `wgt` for the main gui and a widget.
 * Named `let`s are usually named `loop` when their main purpose is to recursively loop.
