@@ -61,24 +61,25 @@ Due to the long and varied history of LambdaNative and the lack of automated sty
 * In `lambda`, `define`, or `begin` expressions, the body is typically on separate lines with one level of indentation, but short bodies may be on the same line as the keyword.
 
 ```scheme
-(lambda (arg1 arg2 . args)
-  ...
-  ...)
-
-(lambda args ...)
-
-(define var1 #f)
-
-(define (func1 arg1 arg2)
-  ...
-  ...)
-
-(begin
-  ...
-  ...)
-
-(begin ...)
+(lambda (arg1 arg2 . args)                 
+  ...                                      
+  ...)                                     
+                                           
+(lambda args ...)               ;;         _
+                                ;;   λ  -=(')
+(define var1 #f)                ;;        ;;
+                                ;;       //
+(define (func1 arg1 arg2)       ;;      //
+  ...                           ;;     : '.---.__
+  ...)                          ;;     |  --_-_)__)
+                                ;;     `.____,'
+(begin                          ;;        \  \
+  ...                           ;;      ___\  \
+  ...)                          ;;     (       \
+                                ;;              \
+(begin ...)                     ;;              /
 ```
+<!-- ostrich from http://ascii.co.uk/art/ostrich -->
 
 * Closing parentheses are usually stacked, but sometimes when the body of the current expression is vertically long, the parentheses may be hanging to more clearly delineate the extent of an expression. Follow the patterns currently used in the file wherever possible.
 
