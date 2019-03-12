@@ -8,10 +8,10 @@ serial-cache-setup setups a cache, which scan through serial data and look for g
 | char2 | Ending character to look for in the serial data |
 
 ### Example
-Example 1: Setup serial cache which captures stings starting with # and ending with newline 
+Example 1: Setup serial cache which captures strings starting with # and ending with newline 
 
     (serial-cache-setup dev #x23 #x0A)
 
-Example 2: Setup serial cache which a number (ASCII 48-57) and ends with newline
+Example 2: Setup serial cache which starts with a number (ASCII 48-57) and ends with newline
 
     (serial-cache-setup dev (lambda (l) (if (fx>= l 48) (fx<= 57))) #x0A) 
