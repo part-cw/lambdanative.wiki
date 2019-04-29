@@ -56,7 +56,7 @@ A number of tools are needed to support the framework. Please ensure that these 
 * `tgif` for editing vector artwork (optional)
 * `fruitstrap` for installing iOS apps (optional)
 
-The following command will install all necessary packages on a clean Ubuntu install: 
+For example, on a clean Ubuntu install, the following command will install all necessary packages: 
 ```bash 
 sudo apt install git autoconf build-essential libtool libgl1-mesa-dev libfreetype6-dev libasound2-dev netpbm imagemagick ghostscript ps2eps texlive-xetex
 ```
