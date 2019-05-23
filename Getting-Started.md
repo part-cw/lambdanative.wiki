@@ -52,6 +52,7 @@ A number of tools are needed to support the framework. Please ensure that these 
 * `netpbm` and `ImageMagick` for miscellaneous pixmap manipulation
 * `ghostscript` and `ps2eps` for converting vector artwork
 * `xelatex` (the unicode version of  `latex`) for generating string textures (optional, but _recommended_)
+* `bc` (if developing for android)
 * `cmake` for generating XCode projects (only if developing for iOS)
 * `tgif` for editing vector artwork (optional)
 * `fruitstrap` for installing iOS apps (optional)
@@ -68,7 +69,7 @@ If using MacPorts, xelatex is available under the package texlive-xetex, and Lam
 Cross-compilation requires installation of the appropriate environments:
 
 #### Android (macOS or Linux)
-1. Install Java (7 or 8).
+1. Install Java (7 or 8) JDK (on Debian based systems `default-jdk` is known to work).
 2. Download Android SDK Tools revision 25.2.5 for [macOS](http://dl-ssl.google.com/android/repository/tools_r25.2.5-macosx.zip) or [linux](http://dl-ssl.google.com/android/repository/tools_r25.2.5-linux.zip).
 3. Download Android NDK revision 13b for [macOS](https://dl.google.com/android/repository/android-ndk-r13b-darwin-x86_64.zip) or [linux](https://dl.google.com/android/repository/android-ndk-r13b-linux-x86_64.zip). (Other platforms and revisions are available [here](https://developer.android.com/ndk/downloads/older_releases).)
 4. Extract the contents of the SDK Tools archive to a new directory `/usr/local/android-sdk-r25.2.5/` (so that in it should be a `tools/` directory), and extract the contents of the NDK to `/usr/local/` (so that in it should be a `android-ndk-r13b/` directory). Then run the following to change the ownership of these directories to your current account `<username>`.
