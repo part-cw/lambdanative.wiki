@@ -55,7 +55,7 @@ Due to the long and varied history of LambdaNative and the lack of automated sty
   (begin
     ...
     ...)
-  (begin ...)
+  (begin ...))
 ```
 
 * In `lambda`, `define`, or `begin` expressions, the body is typically on separate lines with one level of indentation, but short bodies may be on the same line as the keyword.
