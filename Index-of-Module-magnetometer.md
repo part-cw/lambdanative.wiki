@@ -6,9 +6,9 @@ Access magnetic orientation sensor readings on Android and iOS devices.
 
 | Function | Short Description |
 |--------|-------------------|
-| [(magnetometer-x)](magnetometer-x) | Returns X magnetic field value (uT) |
-| [(magnetometer-y)](magnetometer-y) | Returns Y magnetic field value (uT) |
-| [(magnetometer-z)](magnetometer-z) | Returns Z magnetic field value (uT) |
+| [(magnetometer-x)](magnetometer-x-y-z) | Returns X magnetic field value (uT) |
+| [(magnetometer-y)](magnetometer-x-y-z) | Returns Y magnetic field value (uT) |
+| [(magnetometer-z)](magnetometer-x-y-z) | Returns Z magnetic field value (uT) |
 
 For more see:
  https://developer.android.com/reference/android/hardware/SensorEvent#values
