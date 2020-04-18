@@ -11,7 +11,7 @@ Provides platform orientation in quaternions on Android and iOS devices.
 | [(rotation-z)](rotation-x-y-z-w) | Returns z*sin(θ/2) |
 | [(rotation-w)](rotation-x-y-z-w) | Returns z*sin(θ/2) |
 | [(rotation-z)](rotation-x-y-z-w) | Returns cos(θ/2) |
-| [(rotation-accuracy)](rotation-accuracy) | Returns estimated heading accuracy (in radians) (-1 if unavailable) |
+| [(rotation-accuracy)](rotation-accuracy) | Returns estimated heading accuracy (in radians, only Android) (-1 if unavailable) |
 
 For more see: 
 
