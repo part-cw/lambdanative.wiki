@@ -49,6 +49,7 @@ A number of tools are needed to support the framework. Please ensure that these 
 
 #### Tools
 * `wget` for pulling library code from the net
+* `automake`(aclocal) and `autoconf` for generating build files
 * `netpbm` and `ImageMagick` for miscellaneous pixmap manipulation
 * `ghostscript` and `ps2eps` for converting vector artwork
 * `xelatex` (the unicode version of  `latex`) for generating string textures (optional, but _recommended_)
