@@ -8,7 +8,7 @@ glgui-dropdownbox create a dropdown box widget for choosing from a list of items
 | y | Lower left corner along the y-axis in pixels |
 | w | Width of the element in pixels |
 | h | Height of the element in pixels |
-| lst | List of procedures for drawing the items to choose from |
+| lst | List of procedures for drawing the items to choose from (**Note:** use runtime rendering functions like `glgui:draw-box` not widgets like `glgui-box` here) |
 | arrowcolor | Color of the arrow icon |
 | bgcolor | Widget background color |
 | bordercolor | Drop down list border color, also goes between items. If procedures for drawing list items have alpha and the bgcolor has alpha (or is false) than the border color will show through |
