@@ -11,4 +11,4 @@ uiform-register-legacy registers a new display element using legacy syntax, whic
 Example 1: Reuse the [(glgui-box g x y w h c)](glgui-box) widget as a uiform element, and call it. Note that the color argument is **NOT** optional in this case and will cause a segfault if omitted.
 
     (uiform-register-legacy 'box glgui:box-draw glgui:box-input)
-    `(box 'color ,Red)
+    (box color ,Red)
