@@ -14,7 +14,6 @@ Register a content substitution hook to serve a dynamic document.
   (lambda (args)
     (let ((data (cadr (assoc "DATA" args))))
       (website-substitute data))))
-      data)))
 
 (website-addhook #f "/index.html" "<h1>[TEXT]</h1>[PROC]")
 
