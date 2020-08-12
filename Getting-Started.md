@@ -87,7 +87,7 @@ export PATH="$PATH:/usr/local/android-sdk-r25.2.5/tools"
 * Tools > Android SDK Platform-tools
 * Tools > Android SDK Build-tools (Rev. 28.0.2 is known to work)
 * Extras > Android Support Library
-* The API for which you wish to develop (minimum supported API is API 19 (Android 4.4.2), according to issue [#196](https://github.com/part-cw/lambdanative/issues/196))
+* The API for which you wish to develop (minimum supported API is API 21 (Android 5.0), as it is the first one to support arm64.
 7. Optionally, if you do not have a physical Android device, run `android avd` to setup an Android virtual device with your desired API.
 8. In the `SETUP` file, set `ANDROIDAPI` to the API version you have installed.
 9. Edit `PROFILE` and in particular the fields `SYS_PROFILE`, `SYS_ORGTLD`, `SYS_ORGSLD`, and `SYS_ANDROIDPW`.
