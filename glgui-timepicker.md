@@ -40,3 +40,10 @@ Besides the parameters set in the above procedure, the widget has the following 
 Example 2: Retrieves the current time value of the timepicker created in Example 1. This is a Unix timestamp that assumes the date is Jan 1st, 1970 (so it is the number of seconds since midnight).
 
     (glgui-widget-get gui timep 'value)
+
+It can be converted to that time the current date like this:
+
+    (seconds->string
+     (string->seconds
+      (seconds->string 50400. "~H:~M")
+      "~H:~M"))
