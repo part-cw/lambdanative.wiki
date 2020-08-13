@@ -45,5 +45,5 @@ It can be converted to that time the current date like this:
 
     (seconds->string
      (string->seconds
-      (seconds->string 50400. "~H:~M")
+      (seconds->string (glgui-widget-get gui timep 'value) "~H:~M")
       "~H:~M"))
