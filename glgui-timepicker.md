@@ -43,7 +43,6 @@ Example 2: Retrieves the current time value of the timepicker created in Example
 
 It can be converted to that time the current date like this:
 
-    (seconds->string
-     (string->seconds
-      (seconds->string (glgui-widget-get gui timep 'value) "~H:~M")
-      "~H:~M"))
+    (string->seconds
+     (seconds->string (glgui-widget-get gui timep 'value) "~H:~M")
+     "~H:~M")
