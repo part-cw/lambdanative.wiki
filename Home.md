@@ -22,7 +22,7 @@ A slideshow describing the LambdaNative framework is available [here](https://gi
 
 ### Feedback and Contributions
 
-Please help contribute bug reports, code fixes, corrections and missing information about API calls. It is much appreciated!
+Please help contribute bug reports, code fixes, corrections and missing information about API calls. It is much appreciated! Please see [Making Contributions](../Making-Contributions) for more info and a step-by-step guide. 
 
 For LambdaNative specific issues and questions please use the repository [issue tracker](https://github.com/part-cw/lambdanative/issues?direction=desc&page=1&sort=created&state=open) interface, or submit pull requests. For more general discussion and Gambit Scheme related questions, please use the  [Gambit mailing list](https://webmail.iro.umontreal.ca/mailman/listinfo/gambit-list). We also recently added a [Spectrum community](https://spectrum.chat/lambdanative) for general discussions, where you might also find additional help. 
 
