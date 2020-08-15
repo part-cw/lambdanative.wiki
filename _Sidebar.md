@@ -10,6 +10,8 @@
 
 ### [[Style Guide|Style Guide]]
 
+### [[Making Contributions|Making Contributions]]
+
 ### [[Application Structure|Application Structure]]
   + #### [[Variable Substitutions|Variable Substitutions]] ####
   + #### [[File Substitutions|File Substitutions]] ####
