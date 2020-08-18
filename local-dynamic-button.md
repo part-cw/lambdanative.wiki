@@ -20,8 +20,8 @@ If (local-get-text) returns "[t]" then a texture will be used in the button inst
 The app below contains the following STRINGS and localization csv files. Note that the localization file will have to be listed in the app's [EMBED](EMBED) file. When the app is built, a texture is generated from each string in the STRINGS file, such that there will be restart3.img and exit3.img textures. When run, the csv file below is loaded and the index is set and then a dynamic button is created at position 10, 10. Since the localization file contains a "[t]" for the third language's translation of "exit", the app will look for texture exit3.img, and create a (glgui-button) using this texture.
 
     File STRINGS
-    Busra-R.ttf 20 'ចាប់ផ្តើមជាថ្មី' RESTART3 Script=Khmer
-    Busra-R.ttf 20 'ចាកចេញ' EXIT3 Script=Khmer
+    Busra-R.ttf 20 'ចាប់ផ្តើមជាថ្មី' restart3 Script=Khmer
+    Busra-R.ttf 20 'ចាកចេញ' exit3 Script=Khmer
 
     File localization.csv
     restart,Restart,Redémarrage,[t]
