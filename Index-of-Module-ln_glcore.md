@@ -36,6 +36,8 @@ _Note_: **Unless you are developing new widgets with special features, you will 
 | [(glPopMatrix)](glPopMatrix) | Pop the current matrix stack |
 | [(glEnable cap)](glEnable) | Enable server-side GL capabilities |
 | [(glDisable cap)](glDisable) | Disable server-side GL capabilities |
+| [(glIsEnabled cap)](glIsEnabled) | Check if server-side GL capability is enabled |
+| [(glGetError)](glGetError) | Get next available GL Error |
 | [(glBlendFunc sfactor dfactor)](glBlendFunc) | Specify pixel arithmetic |
 | [(glEnableClientState cap)](glEnableClientState) | Enable client-side capability |
 | [(glDisableClientState cap)](glDisableClientState) | Disable client-side capability |
