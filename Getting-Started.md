@@ -60,7 +60,7 @@ A number of tools are needed to support the framework. Please ensure that these 
 
 For example, on a clean Ubuntu install, the following command will install all necessary packages: 
 ```bash 
-sudo apt install git autoconf build-essential libtool libgl1-mesa-dev libfreetype6-dev libasound2-dev netpbm imagemagick ghostscript ps2eps texlive-xetex
+sudo apt install git autoconf build-essential libtool libgl1-mesa-dev libfreetype6-dev libasound2-dev netpbm imagemagick ghostscript ps2eps texlive-xetex  libxext-dev 
 ```
 
 ##### Note on using OSX to host builds
