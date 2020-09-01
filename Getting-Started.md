@@ -114,7 +114,9 @@ $ keytool -genkey -v -keystore android.keystore -alias "$SYS_ORGTLD.$SYS_ORGSLD"
 Install a linux cross-compiler under `/usr/local` to create linux binaries.
 
 #### Windows cross-compiler (macOS or Linux)
-Install a windows cross-compiler under `/usr/local` to create windows binaries. For macOS [CrossGCC](https://web.archive.org/web/20180625180913/http://crossgcc.rts-software.org/doku.php?id=start) works quite well.
+Install a windows cross-compiler under `/usr/local` to create windows binaries. For macOS [CrossGCC](https://web.archive.org/web/20180625180913/http://crossgcc.rts-software.org/doku.php?id=start) works quite well. For Ubuntu, install mingw:
+
+```$ sudo apt-get install mingw-w64 ```
 
 #### OpenWrt cross-compilers (Linux)
 Install the OpenWrt SDK for your target embedded platform and the system tools
