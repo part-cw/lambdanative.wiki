@@ -96,6 +96,7 @@ export PATH="$PATH:/usr/local/android-sdk-r25.2.5/tools"
 $ . PROFILE
 $ keytool -genkey -v -keystore android.keystore -alias "$SYS_ORGTLD.$SYS_ORGSLD" -dname "cn=Your Name, ou=YourOrgUnit, o=YourOrg, c=US"  -keypass "$SYS_ANDROIDPW" -storepass "$SYS_ANDROIDPW" -keyalg RSA -keysize 4096 -validity 1000000
 ```
+11. Install additional system requirements. On Ubuntu: ``` sudo apt install python ant clang ncurses5-compat-libs ```
 
 #### iOS (macOS)
 1. Install Xcode 9 or higher and the corresponding command line tools, found under [More Downloads for Apple Developers](https://developer.apple.com/download/more/).
