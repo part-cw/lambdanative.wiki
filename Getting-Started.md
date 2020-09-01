@@ -33,7 +33,7 @@ On a suitably configured platform, you can now do:
     ./configure DemoHelloWorld ios
     make
 
-and binaries for the specified platforms should be built and packaged. On the Mac, the packages will be placed in ``` ~/Library/Caches/lambdanative/packages/```.
+and binaries for the specified platforms should be built and packaged. On the Mac, the packages will be placed in ``` ~/Library/Caches/lambdanative/packages/``` and on linux in ``` ~/.cache/lambdanative/packages/```.
 
 ### Required SDKs
 The minimum requirement for developing applications is the presence of a **working gcc compiler**. 
