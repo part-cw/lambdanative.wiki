@@ -69,7 +69,9 @@ If using MacPorts, xelatex is available under the package texlive-xetex, and Lam
 ### Cross-compilation
 Cross-compilation requires installation of the appropriate environments:
 
-#### Android (macOS or Linux)
+#### Android
+
+##### macOS High Sierra or older (< 10.14) or Linux
 1. Install Java (7 or 8) JDK (on Debian based systems `default-jdk` is known to work).
 2. Download Android SDK Tools revision 25.2.5 for [macOS](http://dl-ssl.google.com/android/repository/tools_r25.2.5-macosx.zip) or [linux](http://dl-ssl.google.com/android/repository/tools_r25.2.5-linux.zip).
 3. Download Android NDK revision 13b for [macOS](https://dl.google.com/android/repository/android-ndk-r13b-darwin-x86_64.zip) or [linux](https://dl.google.com/android/repository/android-ndk-r13b-linux-x86_64.zip). (Other platforms and revisions are available [here](https://developer.android.com/ndk/downloads/older_releases).)
@@ -97,6 +99,35 @@ $ . PROFILE
 $ keytool -genkey -v -keystore android.keystore -alias "$SYS_ORGTLD.$SYS_ORGSLD" -dname "cn=Your Name, ou=YourOrgUnit, o=YourOrg, c=US"  -keypass "$SYS_ANDROIDPW" -storepass "$SYS_ANDROIDPW" -keyalg RSA -keysize 4096 -validity 1000000
 ```
 11. Install additional system requirements. On Ubuntu: ``` sudo apt install python ant clang ncurses5-compat-libs ```
+
+##### macOS Mojave or later (>= 10.15)
+On newer macOS machine, the android program that is part of the SDK build tools linked to above may crash or not launch properly, meaning the the other Android components cannot be installed. Follow the below instructions instead:
+
+1. Install Java (7 or 8) JDK.
+2. Download the "Command Line Tools only" for Mac from near the bottom of the [Android studio page](https://developer.android.com/studio).
+3. Download Android NDK revision 13b for [macOS](https://dl.google.com/android/repository/android-ndk-r13b-darwin-x86_64.zip).
+4. Extract the contents of the Command Line tools, which will give a tools directory. Move this to a new directory so that the path to it is `/usr/local/android-sdk-r25.2.5/cmdline-tools/` (so that in it should be a `tools/` directory), and extract the contents of the NDK to `/usr/local/` (so that in it should be a `android-ndk-r13b/` directory). Then run the following to change the ownership of these directories to your current account `<username>`.
+```bash
+$ cd /usr/local
+$ sudo chown -R <username> android-sdk-r25.2.5
+$ sudo chown -R <username> android-ndk-r13b
+```
+5. Navigate to folder `/usr/local/android-sdk-r25.2.5/cmdline-tools/tools/bin`.
+6. Run `./sdkmanager --list` to see all Android packages available for install. Install the following:
+* `./sdkmanager "platform-tools"`
+* `./sdkmanager "build-tools;28.0.2"`
+* `./sdkmanager "extras;android;m2repository"`
+* The API for which you wish to develop; minimum supported API is API 21 (Android 5.0), as it is the first one to support arm64. Example: `./sdkmanager "platforms;android-21"`
+7. Optionally, if you do not have a physical Android device, run `./avdmanager` to setup an Android virtual device with your desired API.
+8. In the `SETUP` file, set `ANDROIDAPI` to the API version you have installed.
+9. Edit `PROFILE` and in particular the fields `SYS_PROFILE`, `SYS_ORGTLD`, `SYS_ORGSLD`, and `SYS_ANDROIDPW`.
+10. If you have an existing `android.keystore` file matching the values above, copy it into the same directory as `PROFILE`. You can also generate one using the following:
+```bash
+$ . PROFILE
+$ keytool -genkey -v -keystore android.keystore -alias "$SYS_ORGTLD.$SYS_ORGSLD" -dname "cn=Your Name, ou=YourOrgUnit, o=YourOrg, c=US"  -keypass "$SYS_ANDROIDPW" -storepass "$SYS_ANDROIDPW" -keyalg RSA -keysize 4096 -validity 1000000
+```
+11. Install additional system requirements as they are asked for.
+12. When trying to `make` an app, you may get a dialog box that says a given tool (eg. clang) cannot be open because the developer cannot be verified. If there is an "Open" button, press it. Otherwise press "Cancel" and then open your System Preferences and then Security & Privacy. There should be a message about the same tool. Press the Allow Anyway button. Then `make` again. This time the "Open" button should appear in the dialog box. Keep the Security & Privacy window open as you may have to repeat this process many times (once per tool) over many attempts to build for Android.
 
 #### iOS (macOS)
 1. Install Xcode 9 or higher and the corresponding command line tools, found under [More Downloads for Apple Developers](https://developer.apple.com/download/more/).
