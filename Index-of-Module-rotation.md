@@ -12,10 +12,10 @@ Provides platform rotation and orientation in quaternions on Android and iOS dev
 | [(rotation-w)](rotation-x-y-z-w) | Returns cos(θ/2) |
 | [(rotation-accuracy)](rotation-accuracy) | Returns estimated heading accuracy (in radians, only Android) (-1 if unavailable) |
 | (rotation-vect) | Returns rotation /quarternions list `(list (rotation-x) (rotation-y) (rotation-z) (rotation-w))` |
-| (rotation-roll) | Returns roll angle in radians (derived from rotation)|
-| (rotation-yaw)  | Returns yaw angle in radians (derived from rotation)|
-| (rotation-pitch)| Returns pitch angle in radians (derived from rotation)|
-| (rotation-orientation)| Returns orientation angles as list in degrees  |
+| (rotation-roll . v) | Returns roll angle in radians (derived from sensors or rotation vect)|
+| (rotation-yaw . v)  | Returns yaw angle in radians (derived from sensors or rotation vect)|
+| (rotation-pitch . v)| Returns pitch angle in radians (derived from sensors or rotation vect)|
+| (rotation-orientation . v)| Returns orientation angles as list in degrees (derived from sensors or rotation vect) |
 
 | Support Functions | Short Description |
 |--------|-------------------|
