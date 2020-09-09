@@ -106,13 +106,13 @@ On newer macOS machine, the android program that is part of the SDK build tools 
 1. Install Java (7 or 8) JDK.
 2. Download the "Command Line Tools only" for Mac from near the bottom of the [Android studio page](https://developer.android.com/studio).
 3. Download Android NDK revision 13b for [macOS](https://dl.google.com/android/repository/android-ndk-r13b-darwin-x86_64.zip).
-4. Extract the contents of the Command Line tools, which will give a tools directory. Move this to a new directory so that the path to it is `/usr/local/android-sdk-r25.2.5/cmdline-tools/` (so that in it should be a `tools/` directory), and extract the contents of the NDK to `/usr/local/` (so that in it should be a `android-ndk-r13b/` directory). Then run the following to change the ownership of these directories to your current account `<username>`.
+4. Extract the contents of the Command Line tools, which will give a tools directory. Move this to a new directory so that the path to it is `/usr/local/android-sdk-macosx/cmdline-tools/` (so that in it should be a `tools/` directory), and extract the contents of the NDK to `/usr/local/` (so that in it should be a `android-ndk-r13b/` directory). Then run the following to change the ownership of these directories to your current account `<username>`.
 ```bash
 $ cd /usr/local
-$ sudo chown -R <username> android-sdk-r25.2.5
+$ sudo chown -R <username> android-sdk-macosx
 $ sudo chown -R <username> android-ndk-r13b
 ```
-5. Navigate to folder `/usr/local/android-sdk-r25.2.5/cmdline-tools/tools/bin`.
+5. Navigate to folder `/usr/local/android-sdk-macosx/cmdline-tools/tools/bin`.
 6. Run `./sdkmanager --list` to see all Android packages available for install. Install the following:
 * `./sdkmanager "platform-tools"`
 * `./sdkmanager "build-tools;28.0.2"`
