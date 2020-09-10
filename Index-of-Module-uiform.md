@@ -28,6 +28,8 @@ The uiform module provides a form-driven universal widget. Examples for its use 
 | [(xxclear location . args)](xxclear) | |
 | [(xxget location . args)](xxget) | |
 | [(xxset location . args)](xxset) | |
+| [(uiform-timer-reset)](uiform-timer)| Resets the uiform timer widget |
+| [(uiform-timer-start)](uiform-timer) | Starts the counter on the uiform timer widget |
 
 ### GUI elements in this module
 
@@ -44,7 +46,8 @@ The uiform module provides a form-driven universal widget. Examples for its use 
 | [(progress . args)](uiform-progress) | Progress bar |
 | [(dmencode . args)](uiform-dmencode) | Encode a data matrix |
 | [(dmdecode . args)](uiform-dmdecode) | Decode a picture of a data matrix |
-| [(camera . args)](uiform-camera) | Space to take and display a photo |
+| [(camera . args)](uiform-camera) | Space to take and display a photo |`
+| [(video . args)](uiform-video) | Space to take and display a video |
 | [(radiobox . args)](uiform-radiobox) | Single radiobox toggle |
 | [(checkbox . args)](uiform-checkbox) | Single checkbox |
 | [(dropdown . args)](uiform-dropdown) | Dropdown menu |
@@ -52,3 +55,4 @@ The uiform module provides a form-driven universal widget. Examples for its use 
 | [(checklist . args)](uiform-checklist) | List of checkboxes |
 | [(graph . args)](uiform-graph) | Line trace of data |
 | [(slider . args)](uiform-slider) | Slider to choose a numerical value from a range |
+| [(timer . args)](uiform-timer) | A timer (countdown or expired time) |
