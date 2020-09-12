@@ -96,7 +96,7 @@ export PATH="$PATH:/usr/local/android-sdk-r25.2.5/tools"
 10. If you have an existing `android.keystore` file matching the values above, copy it into the same directory as `PROFILE`, otherwise the build system will generate one for you. 
 11. Install additional system requirements. On Ubuntu: ``` sudo apt install python ant clang ncurses5-compat-libs ```
 
-##### macOS Mojave or later (>= 10.15)
+##### macOS Mojave or later (>= 10.14)
 On newer macOS machine, the android program that is part of the SDK build tools linked to above may crash or not launch properly, meaning the the other Android components cannot be installed. Follow the below instructions instead:
 
 1. Install Java (7 or 8) JDK.
