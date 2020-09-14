@@ -118,11 +118,7 @@ $ sudo chown -R <username> android-sdk-macosx
 8. Optionally, if you do not have a physical Android device, run `./avdmanager` to setup an Android virtual device with your desired API.
 9. In the `SETUP` file, set `ANDROIDAPI` to the API version you have installed.
 10. Edit `PROFILE` and in particular the fields `SYS_PROFILE`, `SYS_ORGTLD`, `SYS_ORGSLD`, and `SYS_ANDROIDPW`.
-11. If you have an existing `android.keystore` file matching the values above, copy it into the same directory as `PROFILE`. You can also generate one using the following:
-```bash
-$ . PROFILE
-$ keytool -genkey -v -keystore android.keystore -alias "$SYS_ORGTLD.$SYS_ORGSLD" -dname "cn=Your Name, ou=YourOrgUnit, o=YourOrg, c=US"  -keypass "$SYS_ANDROIDPW" -storepass "$SYS_ANDROIDPW" -keyalg RSA -keysize 4096 -validity 1000000
-```
+11. If you have an existing `android.keystore` file matching the values above, copy it into the same directory as `PROFILE`, otherwise one will be generated for you.
 12. Install additional system requirements as they are asked for.
 13. When trying to `make` an app, you may get a dialog box that says a given tool (eg. clang) cannot be open because the developer cannot be verified. If there is an "Open" button, press it. Otherwise press "Cancel" and then open your System Preferences and then Security & Privacy. There should be a message about the same tool. Press the Allow Anyway button. Then `make` again. This time the "Open" button should appear in the dialog box. Keep the Security & Privacy window open as you may have to repeat this process many times (once per tool) over many attempts to build for Android.
 
