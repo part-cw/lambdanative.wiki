@@ -74,7 +74,7 @@ Cross-compilation requires installation of the appropriate environments:
 1. Install Java (7 or 8) JDK.
 2. Download the "Command Line Tools only" from near the bottom of the [Android studio page](https://developer.android.com/studio).
 3. Download latest Android NDK from [Android developers NDK](https://developer.android.com/ndk/downloads). For Mac, choose "Mac App Bundle". 
-4. **Mac:** Open the NDK .dmg and and drag the file beginning with "AndroidNDK" to your Applications folder. <br><br>**Linux:** Extract the contents of the NDK to `/usr/local/` (so that in it should be a `android-ndk-[version]/` directory). Then run the following to change the ownership of these directories to your current account `[username]`.
+4. **Mac:** Open the NDK .dmg and and drag the file beginning with "AndroidNDK" to your Applications folder. <br>**Linux:** Extract the contents of the NDK to `/usr/local/` (so that in it should be a `android-ndk-[version]/` directory). Then run the following to change the ownership of these directories to your current account `[username]`.
 ```bash
 $ cd /usr/local
 $ sudo chown -R [username] android-ndk-[version]
