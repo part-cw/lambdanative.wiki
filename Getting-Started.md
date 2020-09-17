@@ -115,9 +115,9 @@ $ sudo chown -R [username] android-sdk-macosx
 Install a linux cross-compiler under `/usr/local` to create linux binaries.
 
 #### Windows cross-compiler (macOS or Linux)
-Install a windows cross-compiler under `/usr/local` to create windows binaries. For macOS [CrossGCC](https://web.archive.org/web/20180625180913/http://crossgcc.rts-software.org/doku.php?id=start) works quite well. For Ubuntu, install mingw:
-
-```$ sudo apt-get install mingw-w64 ```
+Install a windows cross-compiler under `/usr/local` to create windows binaries. 
+For **Ubuntu**, install mingw: `$ sudo apt-get install mingw-w64`
+For **macOS** [CrossGCC](https://web.archive.org/web/20180625180913/http://crossgcc.rts-software.org/doku.php?id=start) works quite well. On newer versions using homebrew `brew install mingw-w64` and 'mingw-64`WIN32SDK=/usr/local/Cellar/mingw-w64/7.0.0_2/toolchain-i686' in _SETUP_ also works.
 
 #### OpenWrt cross-compilers (Linux)
 Install the OpenWrt SDK for your target embedded platform and the system tools
