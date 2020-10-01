@@ -1,9 +1,9 @@
-# [(function-exists? func)](../blob/master/modules/ln_core/misc.scm)
-function-exists? tests if a function named func exists.
+# [(function-exists? obj)](../blob/master/modules/ln_core/misc.scm)
+function-exists? tests if a function named obj exists.
 
 |Parameter | Description |
 |:--------:|-------------|
-| func | String or symbol to test for existence |
+| obj | String or symbol to test for existence |
 
 ### Example
 Example 1: Check if a function "s5-init", which is declared in a different module, exists to add a new monitor driver to an existing list of supported drivers.
