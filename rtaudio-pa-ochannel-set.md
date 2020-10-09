@@ -10,6 +10,6 @@ Select the portaudio output channels. Must be called prior to initializing the a
 
 ### Example
 ```
-> (pa-ochannel-set! 2 3)
+> (rtaudio-pa-ochannel-set! 2 3)
 ```
 
