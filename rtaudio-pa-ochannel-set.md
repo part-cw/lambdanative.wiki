@@ -1,4 +1,4 @@
-# [(pa-ochannel-set! ch1 ch2)](../blob/master/modules/portaudio/portaudio.scm)
+# [(rtaudio-pa-ochannel-set! ch1 ch2)](../blob/master/modules/rtaudio/rtaudio.scm)
 
 Select the portaudio output channels. Must be called prior to initializing the audio system. Generally this is only necessary on devices that have more than two outputs (e.g. XLR and SPDIF).
 
