@@ -18,6 +18,3 @@ This module enables configuration of portaudio devices. This is only applicable 
 | [(pa-idev-exists? devname)](pa-idev-exists-) | Check for input audio device |
 | [(pa-idev-set! devno)](pa-idev-set-) | Select input device |
 | [(pa-odev-set! devno)](pa-odev-set-) | Select output device |
-| [(pa-ichannel-set! ch1 ch2)](pa-ichannel-set-) | Select input channels |
-| [(pa-ochannel-set! ch1 ch2)](pa-ochannel-set-) | Select output channels |
-
