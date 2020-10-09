@@ -1,4 +1,4 @@
-# [(pa-ichannel-set! ch1 ch2)](../blob/master/modules/portaudio/portaudio.scm)
+# [(rtaudio-pa-ichannel-set! ch1 ch2)](../blob/master/modules/rtaudio/rtaudio.scm)
 
 Select the portaudio input channels. Must be called prior to initializing the audio system. Generally this is only necessary on devices that have more than two inputs (e.g. XLR and SPDIF).
 
