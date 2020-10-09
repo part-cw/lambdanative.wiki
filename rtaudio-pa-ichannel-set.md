@@ -10,6 +10,6 @@ Select the portaudio input channels. Must be called prior to initializing the au
 
 ### Example
 ```
-> (pa-ichannel-set! 3 2)
+> (rtaudio-pa-ichannel-set! 3 2)
 ```
 
