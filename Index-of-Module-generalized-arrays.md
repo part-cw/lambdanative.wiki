@@ -11,10 +11,10 @@ The `generalized-arrays` module provides an implementation of [SRFI 179: Nonempt
 | [interval-dimension](https://srfi.schemers.org/srfi-179/srfi-179.html#interval-dimension) |
 | [interval-lower-bound](https://srfi.schemers.org/srfi-179/srfi-179.html#interval-lower-bound) |
 | [interval-upper-bound](https://srfi.schemers.org/srfi-179/srfi-179.html#interval-upper-bound) |
-| [interval-lower-bounds->list](https://srfi.schemers.org/srfi-179/srfi-179.html#interval-lower-bounds->list) |
-| [interval-upper-bounds->list](https://srfi.schemers.org/srfi-179/srfi-179.html#interval-upper-bounds->list) |
-| [interval-lower-bounds->vector](https://srfi.schemers.org/srfi-179/srfi-179.html#interval-lower-bounds->vector) |
-| [interval-upper-bounds->vector](https://srfi.schemers.org/srfi-179/srfi-179.html#interval-upper-bounds->vector) |
+| [interval-lower-bounds->list](https://srfi.schemers.org/srfi-179/srfi-179.html#interval-lower-bounds-rarrow-list) |
+| [interval-upper-bounds->list](https://srfi.schemers.org/srfi-179/srfi-179.html#interval-upper-bounds-rarrow-list) |
+| [interval-lower-bounds->vector](https://srfi.schemers.org/srfi-179/srfi-179.html#interval-lower-bounds-rarrow-vector) |
+| [interval-upper-bounds->vector](https://srfi.schemers.org/srfi-179/srfi-179.html#interval-upper-bounds-rarrow-vector) |
 | [interval=](https://srfi.schemers.org/srfi-179/srfi-179.html#interval=) |
 | [interval-volume](https://srfi.schemers.org/srfi-179/srfi-179.html#interval-volume) |
 | [interval-subset?](https://srfi.schemers.org/srfi-179/srfi-179.html#interval-subset?) |
@@ -71,8 +71,8 @@ The `generalized-arrays` module provides an implementation of [SRFI 179: Nonempt
 | [array-reduce](https://srfi.schemers.org/srfi-179/srfi-179.html#array-reduce) |
 | [array-any](https://srfi.schemers.org/srfi-179/srfi-179.html#array-any) |
 | [array-every](https://srfi.schemers.org/srfi-179/srfi-179.html#array-every) |
-| [array->list](https://srfi.schemers.org/srfi-179/srfi-179.html#array->list) |
-| [list->array](https://srfi.schemers.org/srfi-179/srfi-179.html#list->array) |
+| [array->list](https://srfi.schemers.org/srfi-179/srfi-179.html#array-rarrow-list) |
+| [list->array](https://srfi.schemers.org/srfi-179/srfi-179.html#list-rarrow-array) |
 | [array-assign!](https://srfi.schemers.org/srfi-179/srfi-179.html#array-assign!) |
 | [specialized-array-reshape](https://srfi.schemers.org/srfi-179/srfi-179.html#specialized-array-reshape) |
 | [array-ref](https://srfi.schemers.org/srfi-179/srfi-179.html#array-ref) |
