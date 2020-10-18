@@ -38,6 +38,7 @@
     + [[eventloop|Index-of-Module-eventloop]]
     + [[fcgi|Index-of-Module-fcgi]]
     + [[fft|Index-of-Module-fft]]
+    + [[generalized-arrays|Index-of-Module-generalized-arrays]]
     + [[gps|Index-of-Module-gps]]
     + [[graph|Index-of-Module-graph]]
     + [[gyro|Index-of-Module-gyro]]
