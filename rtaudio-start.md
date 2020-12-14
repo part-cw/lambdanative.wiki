@@ -13,15 +13,16 @@ Real-time audio example (straight echo of input to output):
 
 ```
 (c-declare  #<<end-of-c-declare
-void rtaudio_register(void (*)(int), void (*)(float), void (*)(float*,float*));
+void rtaudio_register(void (*)(int), void (*)(float), void (*)(float*,float*),void (*)(void));
 float buffer;
 void my_realtime_init(int flag) { buffer=0; }  
 void my_realtime_input(float v) { buffer=v; }  
 void my_realtime_output(float *v1,float *v2) { *v1=*v2=buffer; } 
+void my_realtime_close() { buffer=0; }
 end-of-c-declare
 )
 ..
-(c-initialize "rtaudio_register(my_realtime_init,my_realtime_input,my_realtime_output);")
+(c-initialize "rtaudio_register(my_realtime_init,my_realtime_input,my_realtime_output,my_realtime_close);")
 ..
 (rtaudio-start 8000 1.0)
 ..
