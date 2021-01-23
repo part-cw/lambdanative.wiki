@@ -4,7 +4,7 @@ This function starts the real-time audio subsystem. C-side real-time hooks must 
 
 | Parameter | Description |
 |--------|--------|
-| samplerate | Integer sampling rate (e.g. 8000 Hz) |
+| samplerate | Integer sampling rate (e.g. 8000 Hz)  On Android, only 8000, 11025, 16000, 22050, 24000, 32000, 44100,  48000, 64000, 88200, 96000, 192000, are valid  |
 | volume | normalized output volume (0.0-1.0) |
 
 ### Example
