@@ -79,13 +79,13 @@ Cross-compilation requires installation of the appropriate environments:
 $ cd /usr/local
 $ sudo chown -R [username] android-ndk-[version]
 ```
-5. Extract the contents of the Command Line tools, which will give a tools directory. Move this to a new directory so that the path to it is `/usr/local/android-sdk-macosx/cmdline-tools/` (so that in it should be a `tools/` directory), then run the following to change the ownership of this directory to your current account `[username]`.
+5. Extract the contents of the Command Line tools, which will give a tools directory. Move this to a new directory so that the path to it is `/usr/local/android-sdk-[platform]/cmdline-tools/` (so that in it should be a `tools/` directory), then run the following to change the ownership of this directory to your current account `[username]`.
 ```bash
 $ cd /usr/local
-$ sudo chown -R [username] android-sdk-macosx
+$ sudo chown -R [username] android-sdk-[platform]
 ```
 
-6. Navigate to folder `/usr/local/android-sdk-macosx/cmdline-tools/tools/bin`.
+6. Navigate to folder `/usr/local/android-sdk-[platform]/cmdline-tools/tools/bin`.
 7. Run `./sdkmanager --list` to see all Android packages available for install. Install the following:
 * `./sdkmanager "platform-tools"`
 * `./sdkmanager "build-tools;28.0.2"`
