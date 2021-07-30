@@ -23,9 +23,9 @@ By default, the following settings and flags have been set in `onCreate` before 
 * Orientation `ActivityInfo.SCREEN_ORIENTATION_PORTRAIT`;
 * Window feature `Window.FEATURE_NO_TITLE`;
 * Audio manager setting `AudioManager.STREAM_MUSIC`; and
-* Window flags `WindowManager.LayoutParams.FLAG_FULLSCREEN`, `WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON`.
+* Window flag `WindowManager.LayoutParams.FLAG_FULLSCREEN`.
 
-Code to override these settings and flags should therefore be located in `ANDROID_java_oncreate`. For instance, to disable keeping the screen on, call `getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);` in this file.
+Code to override these settings and flags should therefore be located in `ANDROID_java_oncreate`. For instance, to enable keeping the screen on, call `getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);` in this file.
 
 ## `ANDROID_java_onpause`
 Java code to be executed in the main Activity's override of `onPause`. This will be inserted before the call to trigger an `EVENT_SUSPEND` event in Scheme.
