@@ -7,6 +7,7 @@ The REDCap module allows data import and export to a Research Electronic Data Ca
 | [(redcap-port-set! port)](redcap-port-set!) | Set the REDCap port if server uses non-standard port |
 | [(redcap-export-metadata host token . xargs)](redcap-export-metadata) | Export the REDCap data dictionary |
 | [(redcap-export-instrument host token . xargs)](redcap-export-instrument) | Export all instruments for a REDCap project |
+| [(redcap-export-report host token report . xargs)](redcap-export-report) | Export a data report from a REDCap project |
 | [(redcap-import-record host token record data . xargs)](redcap-import-record) | Import record into REDCap using lists of data |
 | [(redcap-import-record-csv host token str . xargs)](redcap-import-record-csv) | Import record into REDCap using csv strings |
 | [(redcap-export-records host token . xargs)](redcap-export-records) | Export records from REDCap |
