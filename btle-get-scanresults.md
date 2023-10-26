@@ -1,4 +1,4 @@
-# [(btle-get-scanresults)](../blob/master/modules/bluetooth/bluetooth.scm)
+# [(btle-get-scanresults)](../blob/master/modules/btle-scan/bluetooth.scm)
 
 Gets the results of the current BTLE scan and returns them as a vector of JSON dictionaries.
 
