@@ -26,7 +26,7 @@
     + [[audio|Index-of-Module-audio]]
     + [[audioaux|Index-of-Module-audioaux]]
     + [[base64|Index-of-Module-base64]]
-    + [[bluetooth|Index-of-Module-bluetooth]]
+    + [[btle-scan|Index-of-Module-btle-scan]]
     + [[camera|Index-of-Module-camera]]
     + [[cdb|Index-of-Module-cdb]]
     + [[cgi|Index-of-Module-cgi]]
