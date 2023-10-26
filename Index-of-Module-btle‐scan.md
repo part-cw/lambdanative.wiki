@@ -1,6 +1,6 @@
-# Module: [bluetooth](../blob/master/modules/bluetooth)
+# Module: [btle-scan](../blob/master/modules/btle-scan)
 
-This module provides bluetooth scanning.
+This module provides Bluetooth LE scanning.
 
 ### Functions in this module:
 
