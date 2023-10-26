@@ -1,4 +1,4 @@
-# [(btle-startscan)](../blob/master/modules/bluetooth/bluetooth.scm)
+# [(btle-startscan)](../blob/master/modules/btle-scan/bluetooth.scm)
 
 Starts a BTLE scan and returns nothing.
 
