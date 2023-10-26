@@ -1,4 +1,4 @@
-# [(btle-stopscan)](../blob/master/modules/bluetooth/bluetooth.scm)
+# [(btle-stopscan)](../blob/master/modules/btle-scan/bluetooth.scm)
 
 Stops a BTLE scan and returns nothing.
 
