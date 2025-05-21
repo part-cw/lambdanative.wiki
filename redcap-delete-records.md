@@ -12,8 +12,8 @@ Optional parameters must come in pairs of `'symbol "string"` or `'symbol '("list
 
 | Optional Parameter | Description |
 |:------------------:|-------------|
-| 'event '("evt"&nbsp;...) | Deletes just this event for the records given. Mandatory for longitudinal projects. |
-| 'instrument '("instr"&nbsp;...) | Deletes just this instrument (form) for the records given. |
+| 'event "[evt]" | Deletes just this event for the records given. Mandatory for longitudinal projects. |
+| 'instrument "[instr]" | Deletes just this instrument (form) for the records given. |
 
 ### Examples
 **Example 1**: Deleting two records (IDs 1 and 2) from a project.
