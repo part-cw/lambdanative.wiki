@@ -1,4 +1,4 @@
-#[(unit-test-all)](../blob/master/modules/ln_core/unit-tests.scm)
+#[(unit-test-all)](https://github.com/part-cw/lambdanative/blob/master/modules/ln_core/unit-test.scm)
 unit-test-all runs all registered unit tests.
 
 ### Example
