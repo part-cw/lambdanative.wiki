@@ -48,6 +48,7 @@
     + [[html|Index-of-Module-html]]
     + [[httpsclient|Index-of-Module-httpsclient]]
     + [[hybridapp|Module-hybridapp]]
+    + [[irregexp|Index-of-Module-irregexp]]
     + [[json|Index-of-Module-json]]
     + [[lmdb|Index-of-Module-lmdb]]
     + [[ln_core|Index-of-Module-ln_core]]
