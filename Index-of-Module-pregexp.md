@@ -1,16 +1,16 @@
 # Module: [pregexp](../blob/master/modules/pregexp)
 
-The `pregexp` module contains Dorai Sitaram's portable library for regular expressions. Please refer to [http://www.ccs.neu.edu/home/dorai/pregexp/](http://www.ccs.neu.edu/home/dorai/pregexp/) for instructions on use. The functions in the module are listed below with relative links into the pregexp API documention:
+The `pregexp` module contains Dorai Sitaram's portable library for regular expressions. Please refer to [https://ds26gte.github.io/pregexp/index.html](https://ds26gte.github.io/pregexp/index.html) for instructions on use. The functions in the module are listed below with relative links into the pregexp API documention:
 
 | Function |
 |--------|
-| [pregexp](http://www.ccs.neu.edu/home/dorai/pregexp/index-Z-H-2.html#node_sec_2.1) |
-| [pregexp‑match‑positions](http://www.ccs.neu.edu/home/dorai/pregexp/index-Z-H-2.html#node_sec_2.2) |
-| [pregexp‑match](http://www.ccs.neu.edu/home/dorai/pregexp/index-Z-H-2.html#node_sec_2.3) |
-| [pregexp‑split](http://www.ccs.neu.edu/home/dorai/pregexp/index-Z-H-2.html#node_sec_2.4) |
-| [pregexp‑replace](http://www.ccs.neu.edu/home/dorai/pregexp/index-Z-H-2.html#node_sec_2.5) |
-| [pregexp‑replace*](http://www.ccs.neu.edu/home/dorai/pregexp/index-Z-H-2.html#node_sec_2.6) |
-| [pregexp‑quote](http://www.ccs.neu.edu/home/dorai/pregexp/index-Z-H-2.html#node_sec_2.7) |
+| [pregexp](https://ds26gte.github.io/pregexp/index-Z-H-2.html#TAG:__tex2page_sec_2.1) |
+| [pregexp‑match‑positions](https://ds26gte.github.io/pregexp/index-Z-H-2.html#TAG:__tex2page_sec_2.2) |
+| [pregexp‑match](https://ds26gte.github.io/pregexp/index-Z-H-2.html#TAG:__tex2page_sec_2.3) |
+| [pregexp‑split](https://ds26gte.github.io/pregexp/index-Z-H-2.html#TAG:__tex2page_sec_2.4) |
+| [pregexp‑replace](https://ds26gte.github.io/pregexp/index-Z-H-2.html#TAG:__tex2page_sec_2.5) |
+| [pregexp‑replace*](https://ds26gte.github.io/pregexp/index-Z-H-2.html#TAG:__tex2page_sec_2.6) |
+| [pregexp‑quote](https://ds26gte.github.io/pregexp/index-Z-H-2.html#TAG:__tex2page_sec_2.7) |
 
 ### Examples
 Example from [modules/sanestring/sanestring.scm](../blob/master/modules/sanestring/sanestring.scm) to check a date following the ISO format
