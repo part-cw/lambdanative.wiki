@@ -8,6 +8,6 @@ will pack the files `config/settings` and `config/database` in the app directory
 
 To have a file always be extracted, even if it exists, put an exclamation mark before the filename. For example, an EMBED file the content
 ```
-config/settings config/database config/localizations.csv
+config/settings config/database !config/localizations.csv
 ```
-will extract the `config/settings` and `!config/database` only if they don't already exist, but will always extract the config/localizations.csv every run. This means that any local changes to this file will be overwritten, but also that changes can be bundled with your app and even if you app is already installed (the file exists), your changes will take effect.
+will extract the `config/settings` and `config/database` only if they don't already exist, but will always extract the config/localizations.csv every run. This means that any local changes to this file will be overwritten, but also that changes can be bundled with your app and even if you app is already installed (the file exists), your changes will take effect.
