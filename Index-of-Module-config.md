@@ -9,6 +9,7 @@ The config module provides information about the application version, name, dire
 | [(system-pathseparator)](system-pathseparator) | Returns the platform path separator |
 | [(system-directory)](system-directory) | Returns the applications working directory |
 | [(system-appdirectory)](system-appdirectory) | Returns iOS application directory |
+| [(system-shareddirectory)](system-shareddirectory) | Returns folder for files meant to be exchanged with the user or companion apps |
 | [(system-platform)](system-platform) | Returns platform OS identifier |
 | [(system-appname)](system-appname) | Returns application name |
 | [(system-appversion)](system-appversion) | Returns application version string |
