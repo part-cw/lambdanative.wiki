@@ -1,8 +1,6 @@
 # Module: [zip](../blob/master/zip)
 The zip module provides minimal bindings for the libzip archive library.
 
-**Note** Only reading is implemented at the moment
-
 ### Functions in this module:
 
 | Function | Short Description |
@@ -20,3 +18,14 @@ The zip module provides minimal bindings for the libzip archive library.
 | [(zip-dir zipfile)](zip-dir) | Get list of files in zip archive | 
 | [(zipentry->u8vector zipfile filename)](zipentry->u8vector) | Load contents of file in zip archive as u8vector | 
 | [(zipentry->file zipfile zipfilename . dstfile)](zipentry->file) | Extract file from zip archive | 
+| [(zip-source-file fptr fname start len)](zip-source-file) | create zip data source from file |
+| [(zip-source-buffer fptr u8vec)](zip-source-buffer) | create zip data source from u8vector |
+| [(zip-source-free sptr)](zip-source-free) | free zip data source |
+| [(zip-file-add fptr fname sptr flags)](zip-file-add) | add file to zip archive |
+| [(zip-dir-add fptr dirname flags)](zip-dir-add) | add directory to zip archive |
+| [(zip-delete fptr idx)](zip-delete) | delete entry from zip archive by index |
+| [(file->zip zipfile srcfile . arcname)](file->zip) | Add or overwrite a file in a zip archive |
+| [(u8vector->zip zipfile u8vec arcname)](u8vector->zip) | Add or overwrite a u8vector buffer in a zip archive |
+| [(zip-list->zip zipfile filelist)](zip-list->zip) | Archive a list of files into a zip archive |
+| [(dir->zip zipfile srcdir . prefix)](dir->zip) | Recursively archive a directory into a zip archive |
+
