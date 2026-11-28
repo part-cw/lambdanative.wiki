@@ -13,7 +13,7 @@ The zip module provides minimal bindings for the libzip archive library.
 | [(zip-fopen-index fname flags idx)](zip-fopen-index) | open file in zip archive for reading |
 | [(zip-fread fptr u8vec)](zip-fread) | read from file |
 | [(zip-fclose fptr idx)](zip-fclose) | close file in zip archive | 
-| [(zip-close fptr flags)](zip-close) | close zip archive |
+| [(zip-close fptr)](zip-close) | close zip archive |
 | [(zip-discard fptr)](zip-discard) | close zip archive and discard changes |
 | [(zip-dir zipfile)](zip-dir) | Get list of files in zip archive | 
 | [(zipentry->u8vector zipfile filename)](zipentry->u8vector) | Load contents of file in zip archive as u8vector | 
