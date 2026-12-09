@@ -15,4 +15,4 @@ glgui-image draws an image texture with given dimensions. The image is converted
 ### Example
 Example 1: Create a splash screen widget with x=0, y=0, width=60, height=50, and specified image file
 
-    (glgui-image gui 0 0 60 50 splash White)
+    (glgui-image gui 0 0 60 50 splash.img White)
