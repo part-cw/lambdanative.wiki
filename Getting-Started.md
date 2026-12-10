@@ -89,8 +89,8 @@ Install the required SDK components, replacing the NDK version with the version 
 
 Alternatively, configure an existing SDK and NDK in `SETUP`:
 ```
-ANDROIDSDK=/absolute/path/to/android-sdk`
-ANDROIDNDK=/absolute/path/to/android-ndk`
+ANDROIDSDK=/absolute/path/to/android-sdk
+ANDROIDNDK=/absolute/path/to/android-ndk
 ANDROIDAPI=35
 ```
 
